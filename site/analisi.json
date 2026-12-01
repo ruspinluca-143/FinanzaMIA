@@ -1,61 +1,310 @@
 {
- "app":"finanze-analisi","versione":1,"generato":"2026-11-30T15:55:00+01:00","data":"2026-11-30",
- "titolo":"Rally di venerdì guidato dalla tecnologia, ma rendimenti USA in salita e Fed in agguato",
- "sintesi":"Venerdì Wall Street ha chiuso in rialzo con la tecnologia in testa (settore tech USA +2,8% nei dati del progetto) e i titoli di Borsa asiatici guardano a un rimbalzo legato all'intelligenza artificiale. Allo stesso tempo il rendimento USA a 10 anni è salito al 4,94% e i mercati aspettano i dati sul lavoro per capire se la Fed alzerà i tassi il 9 dicembre. Il clima migliora ma l'S&P 500 resta in correzione: calma, acquisti a rate e un cuscinetto di liquidità.",
- "umore":{"valore":-1,"etichetta":"Cauto, rimbalzo da confermare"},
- "classi":[
-  {"classe":"Azioni","giudizio":-1,"etichetta":"Rimbalzo, da confermare","perche":"Venerdì i listini USA sono saliti con la tecnologia in forte recupero (XLK +2,8%, consumi ciclici +2,1%, comunicazioni +2,0% nei dati del progetto) e Il Sole 24 Ore parla di Nasdaq che rialza la testa; Cramer (CNBC) lo definisce un possibile punto di svolta. Però CNBC ricorda che l'S&P 500 è in correzione e i rendimenti USA sono saliti, un freno per le valutazioni elevate. Giudizio invariato a -1: un solo giorno non cambia il quadro. Caso contrario: se i dati sul lavoro non spaventano la Fed e l'AI continua a trainare, il rimbalzo può proseguire.","mossa":"Continua con acquisti a rate su ETF globali diversificati, senza inseguire il rimbalzo.","fonti":[0,1,2,3,4]},
-  {"classe":"Obbligazioni","giudizio":0,"etichetta":"Rendimenti alti, ma rischio tassi","perche":"Il rendimento USA a 10 anni è salito al 4,94% (era 4,85%), il 2 anni al 4,69% e il 30 anni al 5,33%: rendimenti attraenti ma in crescita, cioè prezzi in calo. Bloomberg segnala che gli operatori guardano ai dati sul lavoro per capire il percorso di rialzi della Fed, e la BOJ sembra pronta ad alzare i tassi a dicembre (Investing.com). Giudizio portato da +1 a 0 perché il rialzo dei rendimenti aumenta il rischio sui titoli lunghi. Caso contrario: rendimenti così alti offrono un buon reddito e un dato debole sul lavoro li farebbe scendere.","mossa":"Preferisci scadenze brevi e medie e aggiungi con calma, a rate.","fonti":[5,6]},
-  {"classe":"Crypto","giudizio":-2,"etichetta":"Prudenza massima","perche":"Capitalizzazione totale circa 2.032 miliardi di dollari (-4,14% in 24 ore), dominanza bitcoin 58,6%, indice paura/avidità a 11 (paura estrema), stablecoin -5,5% in 30 giorni: i soldi continuano a uscire. Giudizio invariato a -2. Caso contrario: la paura estrema precede spesso rimbalzi e il recupero dei titoli tech potrebbe trascinare anche le crypto; ma con la Fed possibile al rialzo gli asset rischiosi restano vulnerabili.","mossa":"Non rincorrere i ribassi; se proprio, quote piccole e a rate.","fonti":[13]},
-  {"classe":"Materie prime","giudizio":0,"etichetta":"Energia sotto osservazione","perche":"L'Opec+ è orientata a lasciare invariati gli obiettivi di produzione nel primo trimestre (Handelsblatt, ANSA) e la BBC avverte che un inverno rigido in Europa potrebbe spingere i prezzi dell'energia 'ancora più in alto'. Nei dati del progetto materiali +1,8% ed energia +1,3% venerdì. I prezzi aggiornati di petrolio e oro non li ho letti. I grandi fondi sono molto lunghi sull'oro (+40,7% degli interessi aperti al 17/11): posizione affollata, rischio di vendite. Giudizio invariato a 0. Caso contrario: escalation in Medio Oriente o freddo intenso spingerebbero l'energia; un dollaro forte frenerebbe i metalli.","mossa":"Oro come piccola quota di protezione, non come previsione di breve.","fonti":[7,8,10]},
-  {"classe":"Liquidità","giudizio":1,"etichetta":"Cuscinetto prezioso","perche":"Con Fed il 9 dicembre (rialzo possibile), BCE il 17, BOJ in rialzo probabile e rendimenti in salita, la liquidità remunerata evita vendite in perdita e beneficia di tassi alti. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d'acquisto e lascia fuori dai rimbalzi.","mossa":"Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.","fonti":[5,6]}
- ],
- "temi":[
-  {"titolo":"Rally tech di venerdì","giudizio":1,"perche":"La tecnologia guida il rialzo di Wall Street e anche l'Asia guarda a un rimbalzo legato all'AI (Bloomberg, Handelsblatt, Il Sole 24 Ore). Resta da vedere se regge alla riapertura.","fonti":[0,2,3,4]},
-  {"titolo":"Dati sul lavoro e Fed","giudizio":-1,"perche":"Gli operatori attendono i dati sul lavoro USA per capire se la Fed alzerà i tassi il 9 dicembre; il 10 anni è al 4,94% (Bloomberg).","fonti":[5]},
-  {"titolo":"S&P 500 in correzione","giudizio":-1,"perche":"CNBC ricorda che l'indice è in correzione, ma che bear market e recessioni non sempre seguono.","fonti":[1]},
-  {"titolo":"Nvidia sotto la lente","giudizio":-1,"perche":"Seeking Alpha parla di attenzione del Congresso USA su Nvidia e di dubbi sui chip verso la Cina: un rischio per il settore che guida i listini.","fonti":[11]},
-  {"titolo":"Giappone: BOJ verso il rialzo","giudizio":0,"perche":"Secondo un membro del board la BOJ potrebbe alzare i tassi a dicembre e arrivare al 2,25% l'anno prossimo (Investing.com): può influire sui rendimenti globali.","fonti":[6]},
-  {"titolo":"Spagna: voto e destra radicale","giudizio":0,"perche":"Sánchez ammette la sconfitta e l'estrema destra potrebbe entrare nel governo (FT, CNBC): per ora impatto limitato sui mercati, da seguire.","fonti":[9]}
- ],
- "attenzione":[
-  {"titolo":"Fed del 9 dicembre","perche":"Un rialzo dei tassi farebbe soffrire azioni e obbligazioni lunghe; i dati sul lavoro sono il primo indizio."},
-  {"titolo":"Rendimenti in salita","perche":"Con il 10 anni USA vicino al 5% le valutazioni delle azioni sono più fragili."},
-  {"titolo":"Nvidia e bolla AI","perche":"Esami politici, restrizioni sulla Cina e valutazioni alte rendono fragile il settore trainante."},
-  {"titolo":"Crypto in paura estrema","perche":"Movimenti bruschi possibili in entrambe le direzioni."},
-  {"titolo":"Energia e inverno","perche":"Un inverno rigido e le tensioni in Medio Oriente possono far salire i prezzi dell'energia."}
- ],
- "idee":[
-  {"classe":"Azioni","isin":"IE00B4L5Y983","perche":"ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate."},
-  {"classe":"Azioni","isin":"IE00BK5BQT80","perche":"ETF sull'intero mondo, adatto a un piano regolare senza puntare su un solo tema."},
-  {"classe":"Obbligazioni","isin":"LU1437018598","perche":"Titoli di Stato dell'area euro: da comprare a rate con cautela."},
-  {"classe":"Obbligazioni","isin":"LU1437024729","perche":"Obbligazioni globali miste, più diversificate di un singolo Paese."},
-  {"classe":"Liquidità","isin":"FR0010510800","perche":"ETF monetario: segue i tassi a breve, utile come cuscinetto."},
-  {"classe":"Materie prime","isin":"IE00B4ND3602","perche":"Oro fisico: piccola quota come protezione, non come previsione."}
- ],
- "indicatori":[
-  {"nome":"Rendimento USA 10 anni","valore":"4,94%","nota":"27/11; prima 4,85%; 2 anni 4,69%, 30 anni 5,33%"},
-  {"nome":"Tecnologia USA (XLK)","valore":"+2,8%","nota":"variazione di venerdì 27/11"},
-  {"nome":"Paura/avidità crypto","valore":"11 (paura estrema)","nota":"ieri 10"},
-  {"nome":"Capitalizzazione crypto","valore":"circa 2.032 miliardi di dollari","nota":"-4,14% in 24 ore; dominanza bitcoin 58,6%"},
-  {"nome":"Stablecoin totali","valore":"280,8 miliardi di dollari","nota":"-5,53% in 30 giorni"},
-  {"nome":"Posizione grandi fondi sull'oro","valore":"+40,7% degli interessi aperti","nota":"dato al 17/11: molto affollata"}
- ],
- "fonti":[
-  {"testata":"CNBC","titolo":"Why Friday's market rally, which even lifted Nvidia, looks like a turning point","url":"https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html","data":"2026-11-29"},
-  {"testata":"CNBC","titolo":"The S&P 500 is in a correction. Bear markets and recessions don't always follow","url":"https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html","data":"2026-11-27"},
-  {"testata":"Handelsblatt","titolo":"Wall Street: US-Börsen schließen im Plus – Nvidia-Aktie sackt zwischenzeitlich ab","url":"https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html","data":"2026-11-27"},
-  {"testata":"Il Sole 24 Ore","titolo":"Borse, il Nasdaq rialza la testa. Anthropic (+11%) torna sopra il prezzo Ipo","url":"https://www.ilsole24ore.com/art/volano-borse-cinesi-shanghai-32percento-shenzhen-63percento-AJro4PUC","data":"2026-11-27"},
-  {"testata":"Bloomberg","titolo":"Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap","url":"https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates","data":"2026-11-29"},
-  {"testata":"Bloomberg","titolo":"Bond Traders Look to Jobs Data for Clues on Fed's Rate-Hike Path","url":"https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path","data":"2026-11-29"},
-  {"testata":"Investing.com","titolo":"BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says","url":"https://www.investing.com/news/economy-news/boj-likely-to-raise-rates-in-december-may-reach-225-next-year-maeda-says-5054733","data":"2026-11-29"},
-  {"testata":"Handelsblatt","titolo":"Öl: Opec plus will Förderziele im ersten Quartal unverändert lassen","url":"https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/oel-opec-plus-will-foerderziele-im-ersten-quartal-unveraendert-lassen/100273527.html","data":"2026-11-29"},
-  {"testata":"ANSA","titolo":"Petrolio: Opec+, proseguono consultazioni per definire livelli di produzione","url":"https://www.ansa.it/sito/notizie/economia/2026/11/29/petrolio-opec-proseguono-consultazioni-per-definire-livelli-di-produzione_2584fc8c-89ca-4ed8-9d66-bff62f7fcb89.html","data":"2026-11-29"},
-  {"testata":"Financial Times","titolo":"Far right wins chance to join Spanish government as Sánchez concedes defeat","url":"https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d","data":"2026-11-29"},
-  {"testata":"BBC","titolo":"Harsh winter in Europe could drive energy prices 'even higher', agency boss warns","url":"https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo","data":"2026-11-29"},
-  {"testata":"Seeking Alpha","titolo":"Nvidia faces congressional scrutiny as Huang returns, China chip questions persist","url":"https://seekingalpha.com/news/4677144-nvidia-faces-congressional-scrutiny-as-huang-returns-china-chip-questions-persist","data":"2026-11-29"},
-  {"testata":"Handelsblatt","titolo":"Märkte Insight: Was der größte Zinsschock für die Märkte wäre","url":"https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/zinsen-was-der-groesste-zinsschock-fuer-die-maerkte-waere/100271554.html","data":"2026-11-29"},
-  {"testata":"CoinDesk","titolo":"Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption","url":"https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption","data":"2026-11-29"}
- ],
- "limiti":"Letti solo titoli e sommari dei feed (molti articoli a pagamento; WebFetch non disponibile in questa esecuzione). Non trovati: chiusure numeriche di venerdì di indici USA e FTSE MIB, spread BTP-Bund, prezzi aggiornati di petrolio e oro; WSJ, Barron's, Reuters non letti. Oggi (lunedì) i dati di apertura non erano disponibili."
+    "app":  "finanze-analisi",
+    "versione":  1,
+    "generato":  "2026-12-01T14:50:00+01:00",
+    "data":  "2026-12-01",
+    "titolo":  "Dicembre parte bene in Europa, ma crypto in paura estrema e Fed del 9 dicembre all\u0027orizzonte",
+    "sintesi":  "Le Borse europee aprono dicembre in rialzo (Milano oltre +1% verso quota 50mila punti) dopo un novembre in cui Wall Street ha perso per il terzo mese di fila con l\u0027AI sotto esame. Il rendimento USA a 10 anni resta vicino al 4,93% e gli operatori aspettano i dati sul lavoro e la Fed del 9 dicembre. Il clima è meno teso ma fragile: continua con acquisti graduali e tieni un cuscinetto di liquidità.",
+    "umore":  {
+                  "valore":  -1,
+                  "etichetta":  "Cauto, rimbalzo fragile"
+              },
+    "classi":  [
+                   {
+                       "classe":  "Azioni",
+                       "giudizio":  -1,
+                       "etichetta":  "Rimbalzo fragile",
+                       "perche":  "Le Borse europee salgono in apertura di dicembre (Milano +1,1%, Dax in rialzo) e nei dati del progetto comunicazioni e tecnologia USA guadagnano +1,7% e +1,1%. Però il New York Times ricorda che Wall Street ha chiuso il terzo mese di fila in calo con l\u0027AI trade in difficoltà, e Seeking Alpha segnala server Nvidia invenduti e noli in calo. Giudizio invariato a -1. Caso contrario: se i dati sul lavoro sono rassicuranti, il tradizionale rialzo di fine anno può continuare.",
+                       "mossa":  "Continua con acquisti a rate su ETF globali diversificati, senza inseguire il rimbalzo.",
+                       "fonti":  [
+                                     1,
+                                     2,
+                                     3,
+                                     11
+                                 ]
+                   },
+                   {
+                       "classe":  "Obbligazioni",
+                       "giudizio":  0,
+                       "etichetta":  "Rendimenti alti, cautela",
+                       "perche":  "Il rendimento USA a 10 anni è al 4,93% (4,94% prima), il 2 anni al 4,74% (era 4,69%) e il 30 anni al 5,31%: la curva resta poco inclinata (differenza 2-10 anni 0,19 punti). I grandi fondi sono molto corti sui titoli di Stato USA, segno di attese di tassi alti. Giudizio invariato a 0. Caso contrario: un dato debole sul lavoro farebbe scendere i rendimenti e salire i prezzi.",
+                       "mossa":  "Preferisci scadenze brevi e medie e aggiungi con calma.",
+                       "fonti":  [
+                                     0
+                                 ]
+                   },
+                   {
+                       "classe":  "Crypto",
+                       "giudizio":  -2,
+                       "etichetta":  "Prudenza massima",
+                       "perche":  "L\u0027indice paura/avidità è a 12 (paura estrema, ieri 19), capitalizzazione totale circa 2.082 miliardi di dollari (-0,67% in 24 ore) e le stablecoin calano del 5,2% in 30 giorni: i capitali escono. CoinDesk riporta che il bitcoin ha ripreso quota 60.000 dollari dopo il timore, rivelatosi teorico, sulla crittografia. Giudizio invariato a -2. Caso contrario: la paura estrema precede spesso rimbalzi, e il recupero tech può trascinare anche le crypto.",
+                       "mossa":  "Non rincorrere i ribassi; se proprio, quote piccole e a rate.",
+                       "fonti":  [
+                                     6
+                                 ]
+                   },
+                   {
+                       "classe":  "Materie prime",
+                       "giudizio":  0,
+                       "etichetta":  "Oro affollato, energia incerta",
+                       "perche":  "Il gas europeo scende grazie al recupero dei flussi nonostante le previsioni di freddo (Investing.com), mentre i grandi fondi sono molto lunghi sull\u0027oro (+42,1% degli interessi aperti al 24/11): posizione affollata, rischio vendite. Il dollaro è vicino ai massimi da 20 mesi, un freno per i metalli, ma ritraccia prima dei dati sul lavoro. FT: i grandi minerari perdono 500 miliardi di dollari con l\u0027AI che si raffredda. Giudizio invariato a 0. Caso contrario: tensioni in Medio Oriente o un dollaro più debole spingerebbero oro ed energia.",
+                       "mossa":  "Oro come piccola quota di protezione, non come previsione di breve.",
+                       "fonti":  [
+                                     7,
+                                     8,
+                                     10,
+                                     15
+                                 ]
+                   },
+                   {
+                       "classe":  "Liquidità",
+                       "giudizio":  1,
+                       "etichetta":  "Cuscinetto prezioso",
+                       "perche":  "Con Fed il 9 dicembre, BCE il 17 e rendimenti alti, la liquidità remunerata evita vendite in perdita e rende bene. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d\u0027acquisto e lascia fuori dai rimbalzi.",
+                       "mossa":  "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+                       "fonti":  [
+                                     0
+                                 ]
+                   }
+               ],
+    "temi":  [
+                 {
+                     "titolo":  "Dicembre in rialzo in Europa",
+                     "giudizio":  1,
+                     "perche":  "Milano sale oltre l\u00271% con banche, Saipem e Tim e l\u0027Europa è tonica in attesa dell\u0027inflazione (ANSA, Il Sole 24 Ore, Handelsblatt).",
+                     "fonti":  [
+                                   2,
+                                   3,
+                                   4
+                               ]
+                 },
+                 {
+                     "titolo":  "Novembre negativo per Wall Street",
+                     "giudizio":  -1,
+                     "perche":  "Terzo mese consecutivo in calo con l\u0027AI trade che si sgonfia (New York Times); MarketWatch nota che la media a 200 giorni non è più un segnale affidabile di bear market.",
+                     "fonti":  [
+                                   1,
+                                   14
+                               ]
+                 },
+                 {
+                     "titolo":  "Tensione USA-Cina su Nvidia e imprese",
+                     "giudizio":  -1,
+                     "perche":  "Gli USA avvertono di \u0027rischi accresciuti\u0027 per le imprese che operano in Cina (CNBC, BBC) e Nvidia affronta domande del Congresso: rischio per il settore trainante.",
+                     "fonti":  [
+                                   5,
+                                   11
+                               ]
+                 },
+                 {
+                     "titolo":  "Dollaro vicino ai massimi, ma stanco",
+                     "giudizio":  0,
+                     "perche":  "Il dollaro arretra dal massimo da 20 mesi prima dei dati sul lavoro (Investing.com) e le opzioni dubitano che il rally duri (Bloomberg); l\u0027euro resta vicino ai minimi da un anno e mezzo (Handelsblatt).",
+                     "fonti":  [
+                                   7,
+                                   13
+                               ]
+                 },
+                 {
+                     "titolo":  "Italia: PIL rivisto al rialzo",
+                     "giudizio":  1,
+                     "perche":  "Istat rivede il PIL del terzo trimestre a +0,1%: crescita lieve ma meglio del previsto.",
+                     "fonti":  [
+                                   12
+                               ]
+                 },
+                 {
+                     "titolo":  "Crypto: spavento crittografia rientrato",
+                     "giudizio":  0,
+                     "perche":  "Il bitcoin torna sopra 60.000 dollari dopo la notizia, giudicata teorica, di un metodo di attacco alla crittografia trovato dall\u0027AI (CoinDesk), ma il sentiment resta di paura estrema.",
+                     "fonti":  [
+                                   6
+                               ]
+                 }
+             ],
+    "attenzione":  [
+                       {
+                           "titolo":  "Dati sul lavoro e Fed del 9 dicembre",
+                           "perche":  "Un rialzo dei tassi farebbe soffrire azioni e obbligazioni lunghe."
+                       },
+                       {
+                           "titolo":  "Rendimenti USA vicini al 5%",
+                           "perche":  "Rendono più fragili le valutazioni delle azioni."
+                       },
+                       {
+                           "titolo":  "AI e Nvidia",
+                           "perche":  "Valutazioni alte, server invenduti e tensioni USA-Cina rendono fragile il settore trainante."
+                       },
+                       {
+                           "titolo":  "Crypto in paura estrema",
+                           "perche":  "Movimenti bruschi possibili in entrambe le direzioni."
+                       },
+                       {
+                           "titolo":  "Medio Oriente ed energia",
+                           "perche":  "Il conflitto resta un rischio per i prezzi di petrolio e gas."
+                       }
+                   ],
+    "idee":  [
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00B4L5Y983",
+                     "perche":  "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate."
+                 },
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00BK5BQT80",
+                     "perche":  "ETF sull\u0027intero mondo, adatto a un piano regolare senza puntare su un solo tema."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437018598",
+                     "perche":  "Titoli di Stato dell\u0027area euro: da comprare a rate con cautela."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437024729",
+                     "perche":  "Obbligazioni globali miste, più diversificate di un singolo Paese."
+                 },
+                 {
+                     "classe":  "Liquidità",
+                     "isin":  "FR0010510800",
+                     "perche":  "ETF monetario: segue i tassi a breve, utile come cuscinetto."
+                 },
+                 {
+                     "classe":  "Materie prime",
+                     "isin":  "IE00B4ND3602",
+                     "perche":  "Oro fisico: piccola quota come protezione, non come previsione."
+                 }
+             ],
+    "indicatori":  [
+                       {
+                           "nome":  "Rendimento USA 10 anni",
+                           "valore":  "4,93%",
+                           "nota":  "30/11; prima 4,94%; 2 anni 4,74%, 30 anni 5,31%"
+                       },
+                       {
+                           "nome":  "Comunicazioni USA (XLC)",
+                           "valore":  "+1,66%",
+                           "nota":  "ultima seduta; tecnologia XLK +1,06%, consumi di base -1,59%"
+                       },
+                       {
+                           "nome":  "Paura/avidità crypto",
+                           "valore":  "12 (paura estrema)",
+                           "nota":  "ieri 19"
+                       },
+                       {
+                           "nome":  "Capitalizzazione crypto",
+                           "valore":  "circa 2.082 miliardi di dollari",
+                           "nota":  "-0,67% in 24 ore; dominanza bitcoin 58,7%"
+                       },
+                       {
+                           "nome":  "Stablecoin totali",
+                           "valore":  "279,8 miliardi di dollari",
+                           "nota":  "-5,2% in 30 giorni"
+                       },
+                       {
+                           "nome":  "Posizione grandi fondi sull\u0027oro",
+                           "valore":  "+42,1% degli interessi aperti",
+                           "nota":  "dato al 24/11: molto affollata"
+                       }
+                   ],
+    "fonti":  [
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "Treasury yields inch higher as investors await jobs data",
+                      "url":  "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "New York Times",
+                      "titolo":  "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
+                      "url":  "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+                      "data":  "2026-11-30"
+                  },
+                  {
+                      "testata":  "Il Sole 24 Ore",
+                      "titolo":  "Borse, dicembre parte bene. Milano torna verso 50mila punti",
+                      "url":  "https://www.ilsole24ore.com/art/borse-asia-contrastata-i-guadagni-titoli-tech-wall-street-il-petrolio-AJ5TS3XC",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Borsa: l\u0027Europa tonica in attesa dell\u0027inflazione, svetta Milano (+1,1%)",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-leuropa-tonica-in-attesa-dellinflazione-svetta-milano-11_a56de5b5-99d9-47a2-b748-711acf433a01.html",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Dax aktuell: Dax eröffnet den Dezember im Plus – MDax-Titel gefragt",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-eroeffnet-den-dezember-im-plus-mdax-titel-gefragt/100273989.html",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "U.S. warns new Chinese rules pose \u0027heightened risks\u0027 for businesses",
+                      "url":  "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "CoinDesk",
+                      "titolo":  "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic\u0027s encryption scare proves theoretical",
+                      "url":  "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "Dollar retreats from 20-month high before US labour data",
+                      "url":  "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "European gas eases on recovering flows; global supply offset cold forecasts",
+                      "url":  "https://www.investing.com/news/commodities-news/european-gas-eases-on-recovering-flows-global-supply-offset-cold-forecasts-5057610",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "Bloomberg",
+                      "titolo":  "This Year-End Rally Will Be Volatile: 3-Minutes MLIV",
+                      "url":  "https://www.bloomberg.com/news/videos/2026-12-01/his-year-end-rally-will-be-volatile-3-minutes-mliv-video",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "Financial Times",
+                      "titolo":  "World\u0027s biggest miners suffer $500bn hit as AI boom fades",
+                      "url":  "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "Seeking Alpha",
+                      "titolo":  "Nvidia faces new test as unsold servers rise, rental rates slide: report",
+                      "url":  "https://seekingalpha.com/news/4677589-nvidia-faces-new-test-as-unsold-servers-rise-rental-rates-slide-report",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Istat, Pil terzo trimestre rivisto al rialzo a +0,1%",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/01/istat-pil-terzo-trimestre-rivisto-al-rialzo-a-01_5708c943-3768-4f3f-9d06-8831bfef1c4a.html",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Devisen: Eurokurs verharrt nahe dem Tiefstand seit anderthalb Jahren",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisen-eurokurs-verharrt-nahe-dem-tiefstand-seit-anderthalb-jahren/100273999.html",
+                      "data":  "2026-12-01"
+                  },
+                  {
+                      "testata":  "MarketWatch",
+                      "titolo":  "The S\u0026P 500\u0027s 200-day moving average used to predict bear markets. Not anymore",
+                      "url":  "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34",
+                      "data":  "2026-11-30"
+                  },
+                  {
+                      "testata":  "Bloomberg",
+                      "titolo":  "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War",
+                      "url":  "https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war",
+                      "data":  "2026-12-01"
+                  }
+              ],
+    "limiti":  "Letti solo titoli e sommari dei feed (molti articoli a pagamento; la ricerca web non ha restituito notizie di oggi). Non trovati: chiusure numeriche degli indici, spread BTP-Bund, prezzi aggiornati di petrolio e oro, VIX; WSJ, Barron\u0027s, Reuters non letti."
 }
