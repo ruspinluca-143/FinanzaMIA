@@ -1,8 +1,8 @@
 {
   "app": "finanze-prezzi",
   "versione": 1,
-  "generato": "2026-12-02T22:07:11+00:00",
-  "cambi": {"USD": 0.922773, "JPY": 0.005738, "GBP": 1.200826, "CHF": 1.086531, "AUD": 0.612967, "CAD": 0.648365},
+  "generato": "2026-12-02T22:34:56+00:00",
+  "cambi": {"USD": 0.922611, "JPY": 0.005737, "GBP": 1.200985, "CHF": 1.086354, "AUD": 0.613049, "CAD": 0.648248},
   "prezzi": [
     {"nome":"iShares Core MSCI World UCITS ETF USD (Acc)","id":"IE00B4L5Y983","prezzo":130.52,"valuta":"EUR","data":"2026-12-02","ter":0.2,"bench":"MSCI TRN WORLD INDEX","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"Amundi Core Nasdaq-100 Swap UCITS ETF Acc","id":"LU1829221024","prezzo":102.66,"valuta":"EUR","data":"2026-12-02","ter":0.3,"bench":"NASDAQ-100 Notional Net Total Return","div":"CAPITALIZED","fonte":"borsa_italiana"},
@@ -28,12 +28,12 @@
     {"nome":"Apple","id":"aapl","prezzo":350.95,"valuta":"USD","data":"2026-12-02","fonte":"stockanalysis"},
     {"nome":"Alumis Inc","id":"alms","prezzo":4.85,"valuta":"USD","data":"2026-12-02","fonte":"stockanalysis"},
     {"nome":"Accenture","id":"acn","prezzo":235.43,"valuta":"USD","data":"2026-12-02","fonte":"stockanalysis"},
-    {"nome":"Bitcoin","id":"bitcoin","prezzo":54699,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
-    {"nome":"XRP","id":"ripple","prezzo":0.861523,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
-    {"nome":"Ether","id":"ethereum","prezzo":1532.64,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
-    {"nome":"Solana","id":"solana","prezzo":66.12,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
-    {"nome":"Cardano","id":"cardano","prezzo":0.134426,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
-    {"nome":"Cosmos","id":"cosmos","prezzo":1.082,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
+    {"nome":"Bitcoin","id":"bitcoin","prezzo":54670,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
+    {"nome":"XRP","id":"ripple","prezzo":0.860966,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
+    {"nome":"Ether","id":"ethereum","prezzo":1531.4,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
+    {"nome":"Solana","id":"solana","prezzo":65.96,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
+    {"nome":"Cardano","id":"cardano","prezzo":0.134324,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
+    {"nome":"Cosmos","id":"cosmos","prezzo":1.083,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
     {"nome":"iShares Core MSCI Europe UCITS ETF EUR (Acc)","id":"IE00B4K48X80","prezzo":107.2,"valuta":"EUR","data":"2026-12-02","ter":0.12,"bench":"MSCI DAILY NET TR E","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"WisdomTree Physical Gold EUR Daily Hedged","id":"JE00B8DFY052","prezzo":18.926,"valuta":"EUR","data":"2026-12-02","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"WisdomTree Physical Solana","id":"GB00BNGJ9G01","prezzo":9.416,"valuta":"EUR","data":"2026-12-02","div":"CAPITALIZED","fonte":"borsa_italiana"},
@@ -58,7 +58,7 @@
     {"nome":"BTP Valore ott 2031","id":"IT0005735201","prezzo":101.66,"valuta":"EUR","data":"2026-12-02","fonte":"borsa_italiana"},
     {"nome":"T-Bond USA 4,75% nov 2053","id":"US912810TV08","prezzo":89.91,"valuta":"USD","data":"2026-12-02","fonte":"borsa_italiana"},
     {"nome":"Innodata Inc.","id":"inod","prezzo":33.11,"valuta":"USD","data":"2026-12-02","fonte":"stockanalysis"},
-    {"nome":"USD Coin (USDC)","id":"usd-coin","prezzo":0.922212,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
+    {"nome":"USD Coin (USDC)","id":"usd-coin","prezzo":0.921985,"valuta":"EUR","data":"2026-12-02","fonte":"coingecko"},
     {"nome":"Xtrackers MSCI Korea UCITS ETF (riferimento)","id":"LU0292100046","prezzo":172.15,"valuta":"EUR","data":"2026-12-02","ter":0.45,"bench":"MSCI KOREA 20/35 CUS","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"Xtrackers MSCI World Value UCITS ETF (riferimento)","id":"IE00BL25JM42","prezzo":72.42,"valuta":"EUR","data":"2026-12-02","ter":0.25,"bench":"DB EQUITY VALUE FACT","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"Amundi Core Stoxx Europe 600 UCITS ETF Acc (riferimento)","id":"LU0908500753","prezzo":324.7,"valuta":"EUR","data":"2026-12-02","ter":0.1,"bench":"Stoxx Europe 600 NTR","div":"CAPITALIZED","fonte":"borsa_italiana"},
@@ -71,9 +71,9 @@
     {"nome":"Apple 2045 (riferimento)","id":"US037833BH21","prezzo":81.075,"valuta":"USD","data":"2026-12-02","fonte":"onvista"},
     {"nome":"McDonald's 2052 (riferimento)","id":"US58013MFT62","prezzo":84.922,"valuta":"USD","data":"2026-12-02","fonte":"onvista"},
     {"nome":"Goldman Sachs 4,75% 2045 (riferimento)","id":"US38148LAF31","prezzo":85.355,"valuta":"USD","data":"2026-12-02","fonte":"onvista"},
-    {"nome":"Sunrise Energy Metals Ltd.","id":"AU0000143729","prezzo":9.2,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
+    {"nome":"Sunrise Energy Metals Ltd.","id":"AU0000143729","prezzo":9.12,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
     {"nome":"Apollo Global Private Markets ELTIF","id":"LU3170240538","prezzo":115.9142,"valuta":"EUR","data":"2026-10-30","fonte":"onvista"},
-    {"nome":"Corning Inc.","id":"US2193501051","prezzo":106.48,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
+    {"nome":"Corning Inc.","id":"US2193501051","prezzo":115.73,"valuta":"USD","data":"2026-12-02","fonte":"onvista"},
     {"nome":"Marvell Technology Inc.","id":"US5738741041","prezzo":141.38,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
     {"nome":"Xtrackers MSCI Japan UCITS ETF 1C","id":"LU0274209740","prezzo":105.58,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
     {"nome":"iShares Core EURO STOXX 50 UCITS ETF (Acc)","id":"IE00B53L3W79","prezzo":243.35,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
@@ -83,6 +83,6 @@
     {"nome":"Invesco EQQQ NASDAQ-100 UCITS ETF Acc","id":"IE00BFZXGZ54","prezzo":430.3,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
     {"nome":"iShares NASDAQ 100 UCITS ETF EUR Hedged (Acc)","id":"IE00BYVQ9F29","prezzo":15.712,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"},
     {"nome":"Amundi Nasdaq-100 UCITS ETF Acc","id":"LU1681038243","prezzo":263.95,"valuta":"EUR","data":"2026-11-20","fonte":"onvista"},
-    {"nome":"Leonardo SpA","id":"IT0003856405","prezzo":53.56,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"}
+    {"nome":"Leonardo SpA","id":"IT0003856405","prezzo":53.57,"valuta":"EUR","data":"2026-12-02","fonte":"onvista"}
   ]
 }
