@@ -1,1 +1,134 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-02T04:32:59","data":"2026-12-02","titolo":"Dicembre parte bene in Europa, ma le incertezze su tassi e tech frenano gli entusiasmi","sintesi":"Il mese di dicembre si apre con segnali contrastanti per i mercati finanziari, tra il buon andamento delle Borse europee e di Milano e i timori legati al settore tecnologico e alle prossime decisioni delle banche centrali. L'umore generale resta prudente mentre si guarda con attenzione alla riunione della Fed prevista per il 9 dicembre 2026. Nel frattempo, il mondo finanza piange la scomparsa dello storico investitore Warren Buffett, morto all'età di 96 anni. I piani di accumulo in ETF richiedono calma e costanza per affrontare questa fase di transizione e volatilità.","umore":{"valore":-1,"etichetta":"Cauto"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Prudente","perche":"Le borse registrano segnali di ripresa, come Milano che riaggancia quota 50.000 punti grazie a un più 1,3% [10], ma pesano le tensioni sui titoli tecnologici e le incertezze normative e giudiziarie su Nvidia [82, 85]. Il BlackRock ha comunque espresso maggiore ottimismo dopo le vendite recenti [60].","mossa":"Procedi con i piani di accumulo senza farti prendere dalla fretta, privilegiando la diversificazione globale.","fonti":[1,2,3,4]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Neutrale","perche":"I costi di indecrescita e i rendimenti dei titoli di stato USA salgono [63], mentre lo spread tra Btp e Bund chiude in rialzo a 103 punti con il rendimento decennale al 4,35% [8].","mossa":"Mieni la rotta sui titoli a reddito fisso di qualità senza stravolgere la composizione del portafoglio.","fonti":[5,6]},{"classe":"Liquidita","giudizio":1,"etichetta":"Favorevole","perche":"Il totale delle stablecoin si attesta a 280,6 miliardi di dollari e la liquidità garantisce una riserva di sicurezza ideale in attesa di maggiore chiarezza macroeconomica.","mossa":"Conserva una quota di liquidità per eventuali necessità impreviste o per sfruttare cali di prezzo futuri.","fonti":null},{"classe":"Crypto","giudizio":-2,"etichetta":"Molto prudente","perche":"L'indicatore di paura e avidità si trova a quota 12 in pieno 'Extreme Fear', confermando un clima di forte tensione e una variazione negativa del mercato nelle 24 ore del 3,5%.","mossa":"Evita esposizioni impulsive in un comparto caratterizzato da paura estrema e altissima volatilità.","fonti":null},{"classe":"Materie prime","giudizio":0,"etichetta":"Neutrale","perche":"Il petrolio WTI ha chiuso in forte rialzo a 86,41 dollari con un incremento del 4,87% [1], mentre l'oro estende le perdite a causa delle attese sui tassi della Fed [47].","mossa":"Mantieni un'esposizione equilibrata e marginale senza inseguire i singoli picchi di prezzo delle commodities.","fonti":[7,8]}],"temi":[{"titolo":"Decisione Fed all'orizzonte","giudizio":-1,"perche":"Il mercato guarda con apprensione all'appuntamento del 9 dicembre 2026 per capire le mosse sui tassi d'interesse.","fonti":null},{"titolo":"Il futuro dell'Intelligenza Artificiale","giudizio":0,"perche":"Tra le audizioni al Congresso di Nvidia [66], le difficoltà nei nuovi round di finanziamento per alcune startup [9] e la nuova normativa sui contenuti fake [17], il settore vive una fase di profonda verifica.","fonti":[9,10,11]},{"titolo":"Addio a Warren Buffett","giudizio":0,"perche":"La scomparsa del leggendario investitore a 96 anni [23] segna la fine di un'era per la finanza globale e per il valore dell'investimento di lungo termine.","fonti":12}],"attenzione":[{"titolo":"Volatilità del comparto tech","perche":"Le pressioni normative e le inchieste legate a Nvidia e ai semiconduttori possono generare oscillazioni improvvise nei mercati azionari."},{"titolo":"Clima di paura nelle criptovalute","perche":"Il livello di Extreme Fear a quota 12 impone la massima cautela ed evita decisioni emotive."}],"idee":[{"classe":"Azioni","isin":"IE00B4L5Y983","perche":"Permette un'esposizione globale diversificata ideale per piani di accumulo a lungo termine."},{"classe":"Obbligazioni","isin":"LU0378818131","perche":"Offre una copertura obbligazionaria globale con copertura in euro per stabilizzare il portafoglio."}],"indicatori":[{"nome":"Paura e Avidità Crypto","valore":"12","nota":"Classe Extreme Fear"},{"nome":"Capitalizzazione Crypto","valore":"2077 mld USD","nota":"Variazione giornaliera -3.5%"},{"nome":"Spread Btp-Bund","valore":"103 punti","nota":"In rialzo rispetto alla seduta precedente"},{"nome":"Petrolio WTI","valore":"86.41 USD","nota":"In forte rialzo del 4.87%"},{"nome":"Gas naturale Amsterdam","valore":"83.10 EUR/MWh","nota":"In flessione del 3.2%"}],"fonti":[{"testata":"Il Sole 24 Ore","titolo":"Borse, Milano (+1,3%) riaggancia quota 50.000 punti. Wall Street chiude positiva","url":"https://www.ilsole24ore.com/art/borse-asia-contrastata-i-guadagni-titoli-tech-wall-street-il-petrolio-AJ5TS3XC","data":"2026-12-01"},{"testata":"Financial Times","titolo":"BlackRock turns bullish on US stocks following tech sell-off","url":"https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1","data":"2026-12-01"},{"testata":"Investing.com","titolo":"US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, Bloomberg News reports","url":"https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216","data":"2026-12-02"},{"testata":"Investing.com","titolo":"Explainer-Nvidia faces new congressional push to curb China’s access to AI chips","url":"https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215","data":"2026-12-02"},{"testata":"ANSA","titolo":"Lo spread tra Btp e Bund chiude in rialzo a 103 punti","url":"https://www.ansa.it/sito/notizie/economia/2026/12/01/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-103-punti_b661ed2f-8dd8-4077-b684-34cf53ba51ac.html","data":"2026-12-01"},{"testata":"Financial Times","titolo":"US borrowing costs rise to highest level in two weeks","url":"https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1","data":"2026-12-01"},{"testata":"ANSA","titolo":"Il petrolio chiude in forte rialzo a New York a 86,41 dollari","url":"https://www.ansa.it/sito/notizie/economia/2026/12/01/il-petrolio-chiude-in-forte-rialzo-a-new-york-a-8641-dollari_e5923ee3-62ee-4203-b0b2-0909f3aeb6e8.html","data":"2026-12-01"},{"testata":"Investing.com Italia","titolo":"L’oro estende le perdite mentre i dati sul lavoro USA rafforzano le attese sui rialzi Fed","url":"https://it.investing.com/news/commodities-news/loro-estende-le-perdite-mentre-i-dati-sul-lavoro-usa-rafforzano-le-attese-sui-rialzi-fed-3671689","data":"2026-12-02"},{"testata":"Il Sole 24 Ore","titolo":"OpenAI fatica a chiudere un round da 20 miliardi","url":"https://www.ilsole24ore.com/art/openai-fatica-chiudere-round-20-miliardi-AJfNTYYC","data":"2026-12-01"},{"testata":"la Repubblica","titolo":"IA, più tutele contro i contenuti fake. Simboli dedicati per video e foto creati artificialmente","url":"https://www.repubblica.it/economia/2026/12/02/news/ia_tutela_contenuti_fake_video_foto_intelligenza_artificiale-425764700/?rss","data":"2026-12-02"},{"testata":"BBC Business","titolo":"Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy","url":"https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss","data":"2026-12-01"},{"testata":"la Repubblica","titolo":"Warren Buffett, è morto l’Oracolo di Omaha: miliardario che guidò Wall Street","url":"https://www.repubblica.it/economia/2026/12/02/news/morto_warren_buffett_oracolo_omaha_miliardario_wall_street-425764847/?rss","data":"2026-12-01"}],"limiti":"Non ho potuto leggere i dettagli completi dei bilanci aziendali non inclusi nei dati e le decisioni non ancora ufficializzate delle banche centrali. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+  "app": "finanze-analisi",
+  "versione": 1,
+  "generato": "2026-12-02T14:50:00+01:00",
+  "data": "2026-12-02",
+  "titolo": "Tech in rimbalzo e petrolio forte, ma Nvidia sotto inchiesta e Fed del 9 dicembre in vista",
+  "sintesi": "Wall Street ha chiuso l'ultima seduta in rialzo con la tecnologia in testa (circa +2%) e le Borse asiatiche oggi rimbalzano, ma il dollaro sale sulle attese di una Fed severa e il petrolio americano è balzato a 86 dollari. Pesano le inchieste su Nvidia per i chip finiti in Cina e la morte di Warren Buffett, che non muove i mercati ma ricorda la lezione degli indici a basso costo. Il clima resta fragile: continua con acquisti graduali e tieni un cuscinetto di liquidità.",
+  "umore": { "valore": -1, "etichetta": "Cauto, rimbalzo fragile" },
+  "classi": [
+    {
+      "classe": "Azioni",
+      "giudizio": -1,
+      "etichetta": "Rimbalzo fragile",
+      "perche": "Nell'ultima seduta USA tecnologia +2,3%, industriali +1,8% e comunicazioni +1,5%, mentre la salute ha perso l'1,4%; FT segnala che le Borse asiatiche risalgono con la domanda AI e MarketWatch nota che i dirigenti aziendali stanno comprando le azioni dopo il calo. Restano però le inchieste su Nvidia (DOJ, Congresso) e il dollaro forte sulle attese Fed. Giudizio invariato a -1. Caso contrario: dati sul lavoro rassicuranti e la solita spinta di fine anno potrebbero estendere il rialzo.",
+      "mossa": "Continua con acquisti a rate su ETF globali diversificati, senza inseguire il rimbalzo.",
+      "fonti": [0, 1, 2, 3, 4]
+    },
+    {
+      "classe": "Obbligazioni",
+      "giudizio": 0,
+      "etichetta": "Rendimenti alti, cautela",
+      "perche": "MarketWatch titola che rendimenti dei titoli di Stato e petrolio stanno salendo, e le posizioni dei grandi fondi sono molto corte sui Treasury a 10 anni (-16,6% degli interessi aperti) e a 2 anni (-22,7%): il mercato si aspetta tassi alti. Il dato esatto di oggi sui rendimenti USA non è stato letto. Giudizio invariato a 0. Caso contrario: un dato debole sul lavoro farebbe scendere i rendimenti e salire i prezzi.",
+      "mossa": "Preferisci scadenze brevi e medie e aggiungi con calma.",
+      "fonti": [5, 8]
+    },
+    {
+      "classe": "Crypto",
+      "giudizio": -2,
+      "etichetta": "Prudenza massima",
+      "perche": "L'indice paura/avidità è a 12 (paura estrema, uguale a ieri), la capitalizzazione totale è di circa 2.077 miliardi di dollari (-3,5% in 24 ore) e le stablecoin calano del 4,7% in 30 giorni: i capitali escono. CoinDesk riporta anche un'inchiesta su un dirigente Binance per fondi legati ai narcotrafficanti. Giudizio invariato a -2. Caso contrario: la paura estrema precede spesso rimbalzi e il recupero della tecnologia può trascinare anche le crypto.",
+      "mossa": "Non rincorrere i ribassi; se proprio, quote piccole e a rate.",
+      "fonti": [10, 11]
+    },
+    {
+      "classe": "Materie prime",
+      "giudizio": 0,
+      "etichetta": "Energia forte, oro affollato",
+      "perche": "ANSA: il petrolio americano chiude in forte rialzo a 86,41 dollari mentre il gas europeo scende a 83,10 euro al megawattora. I grandi fondi sono molto lunghi sull'oro (+42,1% degli interessi aperti al 24/11): posizione affollata, rischio vendite. Il dollaro forte è un freno per i metalli. Giudizio invariato a 0. Caso contrario: tensioni in Medio Oriente o un dollaro più debole spingerebbero oro ed energia.",
+      "mossa": "Oro come piccola quota di protezione, non come previsione di breve.",
+      "fonti": [6, 7, 9]
+    },
+    {
+      "classe": "Liquidità",
+      "giudizio": 1,
+      "etichetta": "Cuscinetto prezioso",
+      "perche": "Con Fed il 9 dicembre, BCE il 17 e rendimenti alti, la liquidità remunerata evita vendite in perdita e rende bene. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d'acquisto e lascia fuori dai rimbalzi.",
+      "mossa": "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+      "fonti": [5]
+    }
+  ],
+  "temi": [
+    {
+      "titolo": "Tecnologia in rimbalzo, Asia segue",
+      "giudizio": 1,
+      "perche": "Wall Street ha chiuso in rialzo con Nvidia al centro dell'attenzione (Handelsblatt) e le azioni asiatiche risalgono con la domanda AI (Financial Times, Investing.com).",
+      "fonti": [2, 3, 0]
+    },
+    {
+      "titolo": "Nvidia sotto inchiesta per i chip in Cina",
+      "giudizio": -1,
+      "perche": "Il DOJ ha mandato richieste di documenti a Nvidia (Bloomberg via Investing.com), Jensen Huang è stato ascoltato dal Congresso e il NYT parla di segnali d'allarme ignorati; il direttore finanziario dice che 'tutto è a posto'.",
+      "fonti": [12, 13, 14]
+    },
+    {
+      "titolo": "Dollaro forte sulle attese di una Fed severa",
+      "giudizio": -1,
+      "perche": "Investing.com: il dollaro sale su scommesse di una Fed più dura; Bloomberg segnala lo yen oltre quota 160 per dollaro con i trader in attesa della Fed.",
+      "fonti": [0, 8]
+    },
+    {
+      "titolo": "Petrolio in forte rialzo",
+      "giudizio": 0,
+      "perche": "Il greggio americano chiude a 86,41 dollari (ANSA); per MarketWatch rendimenti e petrolio in salita questa volta potrebbero anche segnalare un'economia più solida.",
+      "fonti": [5, 6]
+    },
+    {
+      "titolo": "Morto Warren Buffett: il lascito degli indici a basso costo",
+      "giudizio": 0,
+      "perche": "Il celebre investitore è morto a 96 anni (CNBC). Il NYT ricorda che voleva la maggior parte delle persone investita in fondi indicizzati: nessun effetto di mercato noto, ma un buon promemoria sul metodo.",
+      "fonti": [16, 17]
+    },
+    {
+      "titolo": "Esperti tornano a guardare alle azioni AI",
+      "giudizio": 0,
+      "perche": "Handelsblatt si chiede se convenga essere avidi quando gli altri hanno paura, con diversi esperti che puntano di nuovo sull'intelligenza artificiale; è un'opinione, non una certezza.",
+      "fonti": [18]
+    }
+  ],
+  "attenzione": [
+    { "titolo": "Dati sul lavoro e Fed del 9 dicembre", "perche": "Una Fed severa farebbe soffrire azioni e obbligazioni lunghe e rafforzerebbe ancora il dollaro." },
+    { "titolo": "Nvidia e settore AI", "perche": "Inchieste e tensioni USA-Cina possono colpire il titolo trainante dei listini." },
+    { "titolo": "Petrolio sopra 85 dollari", "perche": "Rialzi dell'energia alimentano l'inflazione e le attese di tassi alti." },
+    { "titolo": "Crypto in paura estrema", "perche": "Movimenti bruschi possibili in entrambe le direzioni." },
+    { "titolo": "Yen debole oltre 160", "perche": "Un intervento di Tokyo o una svolta della banca centrale giapponese può muovere i mercati globali." }
+  ],
+  "idee": [
+    { "classe": "Azioni", "isin": "IE00B4L5Y983", "perche": "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate." },
+    { "classe": "Azioni", "isin": "IE00BK5BQT80", "perche": "ETF sull'intero mondo, adatto a un piano regolare senza puntare su un solo tema." },
+    { "classe": "Obbligazioni", "isin": "LU1437018598", "perche": "Titoli di Stato dell'area euro: da comprare a rate con cautela." },
+    { "classe": "Obbligazioni", "isin": "LU1437024729", "perche": "Obbligazioni globali miste, più diversificate di un singolo Paese." },
+    { "classe": "Liquidità", "isin": "FR0010510800", "perche": "ETF monetario: segue i tassi a breve, utile come cuscinetto." },
+    { "classe": "Materie prime", "isin": "IE00B4ND3602", "perche": "Oro fisico: piccola quota come protezione, non come previsione." }
+  ],
+  "indicatori": [
+    { "nome": "Petrolio WTI (chiusura NY)", "valore": "86,41 dollari", "nota": "in forte rialzo, 01/12 (ANSA)" },
+    { "nome": "Gas europeo", "valore": "83,10 euro/MWh", "nota": "in calo, 01/12 (ANSA)" },
+    { "nome": "Tecnologia USA (XLK)", "valore": "+2,28%", "nota": "ultima seduta; sanità XLV -1,37%" },
+    { "nome": "Paura/avidità crypto", "valore": "12 (paura estrema)", "nota": "uguale a ieri" },
+    { "nome": "Capitalizzazione crypto", "valore": "circa 2.077 miliardi di dollari", "nota": "-3,5% in 24 ore; dominanza bitcoin 57,7%" },
+    { "nome": "Stablecoin totali", "valore": "280,6 miliardi di dollari", "nota": "-4,7% in 30 giorni" }
+  ],
+  "fonti": [
+    { "testata": "Investing.com", "titolo": "Asian stocks bounce while dollar climbs on hawkish Fed bets", "url": "https://www.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-5060229", "data": "2026-12-02" },
+    { "testata": "MarketWatch", "titolo": "Corporate insiders are buying the dip again — and that's a good sign for the stock market", "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories", "data": "2026-12-02" },
+    { "testata": "Handelsblatt", "titolo": "Wall Street: US-Börsen schließen im Plus – Nvidia-Aktie im Fokus", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-nvidia-aktie-im-fokus/100274166.html", "data": "2026-12-01" },
+    { "testata": "Financial Times", "titolo": "Asian stocks pick up as AI demand resumes", "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410", "data": "2026-12-02" },
+    { "testata": "Handelsblatt", "titolo": "Dax aktuell: Dax schließt im Plus – MDax-Aktie steigt um fast zwölf Prozent", "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html", "data": "2026-12-01" },
+    { "testata": "MarketWatch", "titolo": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy", "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories", "data": "2026-12-02" },
+    { "testata": "ANSA", "titolo": "Il petrolio chiude in forte rialzo a New York a 86,41 dollari", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/il-petrolio-chiude-in-forte-rialzo-a-new-york-a-8641-dollari_e5923ee3-62ee-4203-b0b2-0909f3aeb6e8.html", "data": "2026-12-01" },
+    { "testata": "ANSA", "titolo": "Il prezzo del gas in calo a 83,10 euro al megawattora", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/01/il-prezzo-del-gas-in-calo-a-8310-euro-al-megawattora_1bb4860d-0f80-4002-941e-7dd9d14f7d4b.html", "data": "2026-12-01" },
+    { "testata": "Bloomberg", "titolo": "Yen's Slide Past 160 Tests Tokyo as Traders Eye Fed Decision", "url": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision", "data": "2026-12-02" },
+    { "testata": "Bloomberg", "titolo": "Soybean Spread Flips to Premium on China Sales, US Crush Pickup", "url": "https://www.bloomberg.com/news/articles/2026-12-02/soybean-spread-flips-to-premium-on-china-sales-us-crush-pickup", "data": "2026-12-02" },
+    { "testata": "CoinDesk", "titolo": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report", "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement", "data": "2026-12-01" },
+    { "testata": "CoinDesk", "titolo": "Ripple's dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead", "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead", "data": "2026-12-01" },
+    { "testata": "Investing.com", "titolo": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, Bloomberg News reports", "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216", "data": "2026-12-02" },
+    { "testata": "New York Times", "titolo": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose", "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html", "data": "2026-12-01" },
+    { "testata": "Investing.com", "titolo": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets", "url": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377", "data": "2026-12-02" },
+    { "testata": "Bloomberg", "titolo": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields", "url": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields", "data": "2026-12-02" },
+    { "testata": "CNBC", "titolo": "Warren Buffett, the billionaire sage of investing, dies at age 96", "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html", "data": "2026-12-02" },
+    { "testata": "New York Times", "titolo": "Warren Buffett Wanted Most People Investing in Index Funds", "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html", "data": "2026-12-02" },
+    { "testata": "Handelsblatt", "titolo": "Geldanlage: Gierig sein, wenn andere ängstlich sind? Warum Experten wieder auf KI-Aktien setzen", "url": "https://www.handelsblatt.com/finanzen/maerkte/geldanlage-warum-experten-jetzt-wieder-an-ki-aktien-glauben/100274062.html", "data": "2026-12-02" }
+  ],
+  "limiti": "La ricerca web non ha restituito notizie di oggi: usati solo titoli e sommari dei feed di mercati.json (molti articoli a pagamento non aperti). Non letti: rendimenti USA di oggi (curva tassi non disponibile), VIX, chiusure numeriche degli indici, spread BTP-Bund, prezzo dell'oro; WSJ, Barron's, Reuters, Milano Finanza e testate italiane non lette oggi."
+}
