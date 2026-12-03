@@ -1,1 +1,133 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-03T09:14:32","data":"2026-12-03","titolo":"Mercati cauti tra debolezza del tech ed estrema paura sul comparto crypto","sintesi":"Le Borse europee mostrano un andamento cauto dopo diverse sessioni di rialzi, mentre l'Asia guadagna grazie al recupero del comparto tecnologico. Sul settore tech pesa l'incertezza legata alle audizioni del CEO di Nvidia Jensen Huang e ai timori sulla sostenibilità degli investimenti nell'IA. Sul fronte obbligazionario lo spread BTP-Bund si attesta a 97 punti base con il decennale italiano al 4,283%, in attesa della riunione della Fed del 9 dicembre. Il comparto delle criptovalute subisce una marcata flessione con l'indice di paura che scende a quota 13 ('Extreme Fear'). Tra le materie prime si registra un rialzo dell'oro a 3.679 dollari l'oncia, mentre petrolio e gas mostrano quotazioni in calo.","umore":{"valore":-1,"etichetta":"Cauto e incerto"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Prudenza sui tech","perche":"I listini azionari europei rallentano la corsa dopo cinque sedute consecutive di rialzi [41]. Sul settore tecnologico pesano i timori legati ai finanziamenti dell'IA e le audizioni del CEO di Nvidia [15, 62, 66], nonostante l'Asia abbia registrato spunti positivi [3]. Sui futures dell'S&P 500 prevalgono le posizioni nette corte (-52.246 contratti).","mossa":"Mantenere i versamenti periodici (PAC) ben diversificati su indici globali senza concentrarsi sui singoli titoli tecnologici.","fonti":[1,2,3,4,5]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Rendimenti stabili","perche":"Lo spread BTP-Bund apre in lieve calo a 97 punti base con il rendimento del decennale italiano al 4,283% [2]. Negli USA i rendimenti dei Treasury 10 anni si mantengono sopra il 5% [39], mentre sui futures sui titoli di Stato USA a 10 anni i grandi investitori mantengono una posizione netta corta (-1.096.582 contratti).","mossa":"Mantenere in portafoglio la quota obbligazionaria a supporto della stabilità complessiva.","fonti":[6,7]},{"classe":"Liquidita","giudizio":1,"etichetta":"Riserva prudenziale","perche":"L'euro scambia debole a 1,0825 dollari [5], mentre l'indice del dollaro mostra un posizionamento netto lungo nei futures pari a 13.151 contratti. Con i principali appuntamenti delle banche centrali alle porte (Fed il 9 dicembre), detenere flessibilità è opportuno.","mossa":"Conservare una scorta monetaria per sostenere con serenità il piano di accumulo.","fonti":8},{"classe":"Crypto","giudizio":-2,"etichetta":"Forte negatività","perche":"La capitalizzazione di mercato è diminuita del 7,94% in 24 ore a 1.981 miliardi di dollari, con Bitcoin scivolato verso i 56.000 dollari [10]. L'indice Crypto Fear & Greed evidenzia una situazione di 'Extreme Fear' a quota 13.","mossa":"Evitare la componente speculativa e attendere che si stabilizzi il sentiment di mercato.","fonti":9},{"classe":"Materie prime","giudizio":0,"etichetta":"Oro forte, energia in calo","perche":"L'oro spot sale dello 0,58% fino a 3.679 dollari l'oncia [6], supportato da un posizionamento netto lungo nei futures (+157.349 contratti). Al contrario, il petrolio WTI flette a 86,82 dollari [7] e il gas ad Amsterdam scende del 2% a 85,76 euro/MWh [4].","mossa":"Valutare la presenza di materie prime solo con finalità di diversificazione dal rischio inflattivo.","fonti":[10,11,12]}],"temi":[{"titolo":"Tensioni sul settore AI e vicende Nvidia","giudizio":-1,"perche":"I dubbi sulla solidità delle valutazioni legate all'intelligenza artificiale e le testimonianze pubbliche del CEO di Nvidia generano volatilità sui titoli tecnologici.","fonti":[9,2,4,5]},{"titolo":"Rendimenti USA elevati prima della Fed","giudizio":0,"perche":"I rendimenti dei Treasury USA decennali scambiano sopra il 5%, condizionando il posizionamento degli investitori in vista delle decisioni sui tassi del 9 dicembre.","fonti":7},{"titolo":"Correzione delle materie prime energetiche","giudizio":0,"perche":"Quotazioni del petrolio WTI e del gas naturale in calo contribuiscono ad allentare temporaneamente le pressioni sui prezzi dell'energia.","fonti":[10,12]}],"attenzione":[{"titolo":"Audizioni del CEO di Nvidia Jensen Huang","perche":"La testimonianza pubblica davanti ai legislatori statunitensi può provocare oscillazioni accentuate sui mercati azionari tecnologici."},{"titolo":"Fase di estrema paura sul mercato crypto","perche":"L'indice Crypto Fear & Greed a quota 13 indica il rischio di ulteriori liquidazioni e forte instabilità sui prezzi."},{"titolo":"Riunione Fed del 9 dicembre","perche":"La prossimità della decisione sui tassi d'interesse statunitensi induce i mercati a una posizione attesa e prudente."}],"idee":[{"classe":"Azioni","isin":"IE00B4L5Y983","perche":"Fornisce una copertura diversificata globale sui mercati sviluppati per un piano di accumulo di lungo periodo."},{"classe":"Obbligazioni","isin":"LU0378818131","perche":"Permette di esporsi alle obbligazioni governative globali mantenendo la copertura dal rischio di cambio in euro."},{"classe":"Monetario","isin":"LU0290358497","perche":"Offre uno strumento per gestire la liquidità di breve termine ottenendo rendimenti allineati ai tassi monetari in euro."}],"indicatori":[{"nome":"Spread BTP-Bund","valore":"97 bps","nota":"Rendimento del BTP 10Y al 4,283%"},{"nome":"Oro Spot","valore":"3.679 USD","nota":"Variazione dello +0,58%"},{"nome":"Petrolio WTI","valore":"86,82 USD","nota":"Quotazione in calo"},{"nome":"Gas TTF Amsterdam","valore":"85,76 €/MWh","nota":"In calo del 2%"},{"nome":"Crypto Fear & Greed","valore":"13","nota":"Classe: Extreme Fear"}],"fonti":[{"testata":"ANSA","titolo":"Borsa: l'Asia sale con i tecnologici, corre Seul (+3,2%)","url":"https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-lasia-sale-con-i-tecnologici-corre-seul-32_1bb8da1c-8577-408d-afe8-6ca523251eb6.html","data":"2026-12-03"},{"testata":"Il Sole 24 Ore","titolo":"Borse: il valzer di Nvidia fa ballare l’Europa. Wall Street in rialzo. A novembre Milano -0,4%","url":"https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-lunedi-30-novembre-2026-AJ9GhqWC","data":"2026-11-30"},{"testata":"Investing.com Italia","titolo":"Le azioni europee si fermano dopo cinque sessioni consecutive di rialzi","url":"https://it.investing.com/news/stock-market-news/le-azioni-europee-si-fermano-dopo-cinque-sessioni-consecutive-di-rialzi-3674093","data":"2026-12-03"},{"testata":"Financial Times","titolo":"Nvidia CEO Jensen Huang to publicly testify about spy scandal","url":"https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1","data":"2026-12-03"},{"testata":"BBC Business","titolo":"US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing","url":"https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss","data":"2026-12-03"},{"testata":"ANSA","titolo":"Lo spread Btp-Bund apre in lieve calo a 97 punti base","url":"https://www.ansa.it/sito/notizie/economia/2026/12/03/lo-spread-btp-bund-apre-in-lieve-calo-a-97-punti-base_32c3cde0-1e9f-4f9c-b9aa-41afd1132391.html","data":"2026-12-03"},{"testata":"Money.it","titolo":"Treasury sopra il 5%, Wall Street regge: la lettura di Anthilia","url":"https://www.money.it/treasury-sopra-5-wall-street-regge-anthilia-lampi-di-colore","data":""},{"testata":"ANSA","titolo":"Euro in lieve calo, scambiato a 1,0825 dollari","url":"https://www.ansa.it/sito/notizie/economia/2026/12/03/euro-in-lieve-calo-scambiato-a-10825-dollari_8d996dbb-9cd4-4eaf-96ed-7971a532682d.html","data":"2026-12-03"},{"testata":"Il Sole 24 Ore","titolo":"Borse europee poco mosse. A Milano tech in prima fila","url":"https://www.ilsole24ore.com/art/borsa-ultime-notizie-l-andamento-indici-giovedi-3-dicembre-2026-AJqSsUaC","data":"2026-12-03"},{"testata":"ANSA","titolo":"Il gas apre in calo sul mercato di Amsterdam (-2%)","url":"https://www.ansa.it/sito/notizie/economia/2026/12/03/il-gas-apre-in-calo-sul-mercato-di-amsterdam-2_7c2dfc7e-d1b3-4023-aaf0-85e67b79104b.html","data":"2026-12-03"},{"testata":"ANSA","titolo":"Prezzo oro in rialzo, Spot scambiato a 3.679 dollari","url":"https://www.ansa.it/sito/notizie/economia/2026/12/03/prezzo-oro-in-rialzo-spot-scambiato-a-3.679-dollari_45984c64-34e2-4e60-9b91-c2237c39cc37.html","data":"2026-12-03"},{"testata":"ANSA","titolo":"Prezzo del petrolio in calo, Wti scambiato a 86,82 dollari","url":"https://www.ansa.it/sito/notizie/economia/2026/12/03/prezzo-del-petrolio-in-calo-wti-scambiato-a-8682-dollari_08b8f47a-b339-450b-aeee-2322f3a3467b.html","data":"2026-12-03"}],"limiti":"Non è stato possibile consultare i dettagli specifici dei bilanci societari oltre alle brevi notizie riassunte nei titoli di giornata. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+  "app": "finanze-analisi",
+  "versione": 1,
+  "generato": "2026-12-03T14:30:00+01:00",
+  "data": "2026-12-03",
+  "titolo": "Borse europee in pausa dopo cinque rialzi, crypto in picchiata e Fed del 9 dicembre sotto i riflettori",
+  "sintesi": "Le Borse europee si fermano dopo cinque sedute di rialzo per la stanchezza sulla tecnologia, mentre Londra tocca un record e Milano apre quasi ferma. Le crypto scendono forte (bitcoin verso 56.000 dollari) tra timori su una Fed più severa e dollaro in rafforzamento. Nvidia resta in primo piano per le audizioni al Congresso e Iran minaccia ritorsioni se saranno colpiti i suoi siti energetici. Il clima resta cauto: continua con acquisti graduali e tieni un cuscinetto di liquidità.",
+  "umore": { "valore": -1, "etichetta": "Cauto, mercati in pausa" },
+  "classi": [
+    {
+      "classe": "Azioni",
+      "giudizio": -1,
+      "etichetta": "Pausa, rotazione",
+      "perche": "Investing.com parla di Borse europee ferme dopo cinque rialzi di fila per la stanchezza sulla tecnologia; ANSA dà Francoforte a +0,31% e Milano a +0,09% in apertura, mentre il Guardian segnala il record dell'FTSE 100. Nell'ultimo dato sui settori USA la tecnologia ha perso lo 0,89% e la sanità ha guadagnato l'1,69%, segno di rotazione verso settori difensivi; Salesforce crolla sui timori per la crescita legata all'IA mentre Snowflake sale. Giudizio invariato a -1. Caso contrario: la spinta di fine anno e gli acquisti dei dirigenti aziendali potrebbero estendere il rialzo.",
+      "mossa": "Continua con acquisti a rate su ETF globali diversificati, senza inseguire i rimbalzi.",
+      "fonti": [0, 1, 2, 12, 10, 11]
+    },
+    {
+      "classe": "Obbligazioni",
+      "giudizio": 0,
+      "etichetta": "Attesa della Fed",
+      "perche": "Lo spread Btp-Bund è aperto in lieve calo a 97 punti base (ANSA): il rischio Italia resta contenuto. Le posizioni dei grandi fondi sono molto corte sui Treasury a 10 anni (-16,6% degli interessi aperti) e a 2 anni (-22,7%) secondo i dati al 24/11, cioè il mercato scommette su tassi alti. I rendimenti USA di oggi non sono stati letti. Giudizio invariato a 0. Caso contrario: un dato debole sul lavoro o una Fed meno dura farebbe scendere i rendimenti e salire i prezzi.",
+      "mossa": "Preferisci scadenze brevi e medie e aggiungi con calma.",
+      "fonti": [3, 6]
+    },
+    {
+      "classe": "Crypto",
+      "giudizio": -2,
+      "etichetta": "Prudenza massima",
+      "perche": "Il bitcoin scende verso 56.000 dollari (Handelsblatt, Seeking Alpha) tra timori sulla sicurezza crittografica legata a IA e calcolo quantistico e nuove voci su una Fed più severa (CoinDesk). La capitalizzazione totale è circa 1.979 miliardi di dollari (-8% in 24 ore), l'indice paura/avidità è a 13 (paura estrema) e le stablecoin calano del 4,5% in 30 giorni. Giudizio invariato a -2. Caso contrario: la paura estrema precede spesso rimbalzi tecnici e un dollaro che si indebolisce aiuterebbe le crypto.",
+      "mossa": "Non rincorrere i ribassi; se proprio, quote piccole e a rate.",
+      "fonti": [5, 7, 18]
+    },
+    {
+      "classe": "Materie prime",
+      "giudizio": 0,
+      "etichetta": "Energia incerta, oro affollato",
+      "perche": "CNBC riporta che l'Iran minaccia ritorsioni in tutta la regione se i suoi siti energetici saranno colpiti: rischio per il petrolio. Intanto il gas di Amsterdam apre in calo del 2% (ANSA). I grandi fondi sono molto lunghi sull'oro (+42,1% degli interessi aperti al 24/11): posizione affollata, e il dollaro forte è un freno. Il prezzo del petrolio e dell'oro di oggi non è stato letto. Giudizio invariato a 0. Caso contrario: un'escalation in Medio Oriente spingerebbe energia e oro.",
+      "mossa": "Oro come piccola quota di protezione, non come previsione di breve.",
+      "fonti": [9, 4, 6]
+    },
+    {
+      "classe": "Liquidità",
+      "giudizio": 1,
+      "etichetta": "Cuscinetto prezioso",
+      "perche": "Con la Fed il 9 dicembre, la BCE il 17 e il dollaro in rafforzamento mentre la liquidità si fa più scarsa (CoinDesk), un cuscinetto remunerato evita vendite in perdita. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d'acquisto e lascia fuori dai rimbalzi.",
+      "mossa": "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+      "fonti": [6]
+    }
+  ],
+  "temi": [
+    {
+      "titolo": "Europa in pausa, Londra al record",
+      "giudizio": 0,
+      "perche": "Dopo cinque sedute in rialzo le Borse europee rifiatano per la stanchezza sulla tecnologia (Investing.com); Il Sole 24 Ore vede Milano poco mossa con il tech in prima fila e il Guardian segnala il record dell'FTSE 100.",
+      "fonti": [0, 1, 12]
+    },
+    {
+      "titolo": "Nvidia tra Congresso e inchieste",
+      "giudizio": -1,
+      "perche": "I parlamentari USA dicono che il legale di Nvidia ha contraddetto Jensen Huang nell'audizione a porte chiuse (NYT) e Huang parla in pubblico oggi (CNBC); Seeking Alpha riporta però una dichiarazione secondo cui Nvidia non sarebbe sotto inchiesta per vendite illegali di chip.",
+      "fonti": [13, 14, 8]
+    },
+    {
+      "titolo": "Crypto sotto pressione",
+      "giudizio": -2,
+      "perche": "Bitcoin sotto 57.000 dollari per timori quantistici e voci su una Fed più dura (CoinDesk); il crollo coinvolge l'intero mercato, con paura estrema.",
+      "fonti": [5, 7, 18]
+    },
+    {
+      "titolo": "Dollaro in rafforzamento, liquidità scarsa",
+      "giudizio": -1,
+      "perche": "CoinDesk segnala che il denaro torna a scarseggiare e l'indice del dollaro sale: condizioni più dure per gli asset rischiosi.",
+      "fonti": [6]
+    },
+    {
+      "titolo": "Esperti: la correzione dell'IA come occasione?",
+      "giudizio": 0,
+      "perche": "Handelsblatt riporta esperti che vedono la correzione sulle azioni IA come un'opportunità, mentre CNBC ricorda che l'S&P 500 è stato in correzione e che non sempre seguono mercati orso o recessioni. Sono opinioni, non certezze.",
+      "fonti": [15, 16]
+    },
+    {
+      "titolo": "Iran e rischio energia",
+      "giudizio": -1,
+      "perche": "L'Iran minaccia ritorsioni in tutta la regione se i suoi siti energetici saranno colpiti (CNBC): rischio di nuovi balzi del petrolio.",
+      "fonti": [9]
+    }
+  ],
+  "attenzione": [
+    { "titolo": "Fed del 9 dicembre", "perche": "Voci di una Fed più severa: una sorpresa farebbe soffrire azioni, obbligazioni lunghe e crypto e rafforzerebbe il dollaro." },
+    { "titolo": "Nvidia e settore IA", "perche": "Audizioni al Congresso e tensioni USA-Cina possono colpire il titolo trainante dei listini; Salesforce mostra i timori sulla crescita legata all'IA." },
+    { "titolo": "Medio Oriente ed energia", "perche": "Minacce iraniane sui siti energetici possono far impennare il petrolio e riaccendere l'inflazione." },
+    { "titolo": "Crypto in paura estrema", "perche": "Movimenti bruschi possibili in entrambe le direzioni; i timori sulla sicurezza crittografica sono un fattore nuovo." },
+    { "titolo": "BCE del 17 dicembre", "perche": "Un messaggio severo potrebbe pesare su titoli di Stato europei e spread." }
+  ],
+  "idee": [
+    { "classe": "Azioni", "isin": "IE00B4L5Y983", "perche": "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate." },
+    { "classe": "Azioni", "isin": "IE00BK5BQT80", "perche": "ETF sull'intero mondo, adatto a un piano regolare senza puntare su un solo tema." },
+    { "classe": "Obbligazioni", "isin": "LU1437018598", "perche": "Titoli di Stato dell'area euro: da comprare a rate con cautela." },
+    { "classe": "Obbligazioni", "isin": "LU1437024729", "perche": "Obbligazioni globali miste, più diversificate di un singolo Paese." },
+    { "classe": "Liquidità", "isin": "FR0010510800", "perche": "ETF monetario: segue i tassi a breve, utile come cuscinetto." },
+    { "classe": "Materie prime", "isin": "IE00B4ND3602", "perche": "Oro fisico: piccola quota come protezione, non come previsione." }
+  ],
+  "indicatori": [
+    { "nome": "Spread Btp-Bund", "valore": "97 punti base", "nota": "apertura in lieve calo, 03/12 (ANSA)" },
+    { "nome": "Borsa di Francoforte", "valore": "+0,31%", "nota": "apertura 03/12 (ANSA)" },
+    { "nome": "Borsa di Milano", "valore": "+0,09%", "nota": "apertura 03/12 (ANSA)" },
+    { "nome": "Paura/avidità crypto", "valore": "13 (paura estrema)", "nota": "ieri 12" },
+    { "nome": "Capitalizzazione crypto", "valore": "circa 1.979 miliardi di dollari", "nota": "-8% in 24 ore; dominanza bitcoin 57%" },
+    { "nome": "Settori USA", "valore": "Salute +1,69%, Tecnologia -0,89%", "nota": "ultimo dato disponibile nel feed" }
+  ],
+  "fonti": [
+    { "testata": "Investing.com", "titolo": "European shares pause after five-day streak on tech fatigue", "url": "https://www.investing.com/news/stock-market-news/european-shares-pause-after-fiveday-streak-on-tech-fatigue-5063440", "data": "2026-12-03" },
+    { "testata": "Il Sole 24 Ore", "titolo": "Borse europee poco mosse. A Milano tech in prima fila", "url": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-l-andamento-indici-giovedi-3-dicembre-2026-AJqSsUaC", "data": "2026-12-03" },
+    { "testata": "ANSA", "titolo": "Borsa: l'Europa apre cauta, Francoforte sale dello 0,31%", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-leuropa-apre-cauta-francoforte-sale-dello-031_e65ea329-2f69-4b97-a4fc-d7843cdc1d56.html", "data": "2026-12-03" },
+    { "testata": "ANSA", "titolo": "Lo spread Btp-Bund apre in lieve calo a 97 punti base", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/lo-spread-btp-bund-apre-in-lieve-calo-a-97-punti-base_32c3cde0-1e9f-4f9c-b9aa-41afd1132391.html", "data": "2026-12-03" },
+    { "testata": "ANSA", "titolo": "Il gas apre in calo sul mercato di Amsterdam (-2%)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/il-gas-apre-in-calo-sul-mercato-di-amsterdam-2_7c2dfc7e-d1b3-4023-aaf0-85e67b79104b.html", "data": "2026-12-03" },
+    { "testata": "CoinDesk", "titolo": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk", "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces", "data": "2026-12-03" },
+    { "testata": "CoinDesk", "titolo": "Cash is getting tight again and the Dollar Index is rallying", "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying", "data": "2026-12-03" },
+    { "testata": "Handelsblatt", "titolo": "Kryptowährung: Bitcoin fällt auf 56.000 Dollar", "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-faellt-auf-56.000-dollar/100274676.html", "data": "2026-12-03" },
+    { "testata": "Seeking Alpha", "titolo": "Nvidia not under investigation over potential illegal chip sales, Blanche says", "url": "https://seekingalpha.com/news/4678981-nvidia-not-under-investigation-over-potential-illegal-chip-sales-blanche-says", "data": "2026-12-03" },
+    { "testata": "CNBC", "titolo": "Iran threatens to retaliate regionwide if its energy sites are hit", "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html", "data": "2026-12-03" },
+    { "testata": "MarketWatch", "titolo": "Salesforce's stock sinks as earnings stoke Wall Street's fears about AI growth", "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438", "data": "2026-12-03" },
+    { "testata": "MarketWatch", "titolo": "Snowflake's stock pops as blowout sales forecast outweighs earnings miss", "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983", "data": "2026-12-03" },
+    { "testata": "The Guardian", "titolo": "Asian shares rise after FTSE 100 hits record high; US tech giants urge switch to advanced encryption", "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates", "data": "2026-12-03" },
+    { "testata": "New York Times", "titolo": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say", "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html", "data": "2026-12-03" },
+    { "testata": "CNBC", "titolo": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing", "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html", "data": "2026-12-03" },
+    { "testata": "Handelsblatt", "titolo": "KI-Aktien: Gierig, wenn andere ängstlich sind: Lohnt sich jetzt der Einstieg am Aktienmarkt?", "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/ki-aktien-warum-experten-die-korrektur-als-chance-sehen/100274062.html", "data": "2026-12-03" },
+    { "testata": "CNBC", "titolo": "The S&P 500 is in a correction. Bear markets and recessions don't always follow", "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html", "data": "2026-11-27" },
+    { "testata": "Seeking Alpha", "titolo": "Bitcoin drifts toward $56,000 as crypto selloff deepens", "url": "https://seekingalpha.com/news/4678996-bitcoin-drifts-toward-56000-as-crypto-selloff-deepens", "data": "2026-12-03" }
+  ],
+  "limiti": "La ricerca web non ha restituito notizie di oggi: usati solo titoli e sommari dei feed di mercati.json (molti articoli a pagamento non aperti, nessun articolo letto per intero). Non letti: rendimenti USA (curva tassi non disponibile), VIX, chiusure numeriche degli indici USA, prezzo di petrolio e oro di oggi; WSJ, Barron's, Reuters, Milano Finanza e altre testate italiane non lette. La notizia sulle voci di rialzo dei tassi di 50 punti base viene dal solo titolo CoinDesk."
+}
