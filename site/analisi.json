@@ -1,1 +1,131 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-05T16:56:53","data":"2026-12-05","titolo":"Tech e crypto travolti dalle vendite, lavoro Usa in frenata e tassi alti","sintesi":"La sessione evidenzia forti tensioni sul comparto tecnologico, con il settore Tech USA in calo del 3,76% appesantito dalle difficoltà e dalle audizioni parlamentari legate a Nvidia. Il mercato del lavoro statunitense mostra un inatteso deterioramento con la perdita di 6.000 posti a novembre, complicando il quadro a pochi giorni dalla riunione Fed del 9 dicembre. I rendimenti obbligazionari americani restano tesi con il decennale al 5,08% e il biennale al 4,86%. Il mondo delle criptovalute precipita in una fase di panico acuto, con Bitcoin scivolato sotto i 42.000 dollari per timori sulla sicurezza crittografica e l'indice Fear & Greed a quota 9. In questo scenario difensivo tengono i settori tradizionali come salute (+1,57%) e consumi di base (+1,00%), mentre l'oro attira massicci posizionamenti lunghi sui derivati.","umore":{"valore":-1,"etichetta":"Cauto"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Prudente","perche":"Il comparto tecnologico guida i ribassi con il settore XLK che perde il 3,76% e il Nasdaq sotto pressione a causa delle incertezze su Nvidia e sui piani dell'intelligenza artificiale. I dati macro USA registrano un calo a sorpresa di 6.000 occupati a novembre con disoccupazione al 4,0%, mentre tengono solo i segmenti difensivi come salute e beni primari. I contratti futures sullo S&P 500 evidenziano un saldo netto negativo di 41.410 contratti.","mossa":"Mantenere attivi i piani di accumulo azionari globali senza accelerare gli acquisti sui titoli tecnologici più volatili.","fonti":[1,2,3,4]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Neutrale","perche":"I tassi dei titoli di Stato USA restano elevati con il biennale al 4,86% e il decennale al 5,08%, mantenendo lo spread a 0,22 punti. Sui futures governativi USA a 10 anni prevalgono ampiamente le posizioni corte con un saldo netto di -880.046 contratti, riflettendo cautela in vista del meeting FOMC del 9 dicembre.","mossa":"Preservare la componente obbligazionaria privilegiando scadenze brevi ed emissioni governative solide.","fonti":[3,5]},{"classe":"Liquidita","giudizio":1,"etichetta":"Favorevole","perche":"In una fase contrassegnata da turbolenze su azioni e collasso delle criptovalute, conservare liquidità garantisce protezione e flessibilità. I rendimenti del mercato monetario rimangono interessanti grazie al livello dei tassi ufficiali, permettendo di attendere chiarimenti dalle banche centrali.","mossa":"Impiegare la liquidità eccedente su strumenti monetari a basso rischio in attesa di punti di ingresso più stabili.","fonti":[3,6]},{"classe":"Crypto","giudizio":-2,"etichetta":"Molto prudente","perche":"Il mercato registra una violenta flessione con la capitalizzazione complessiva crollata del 16,78% in 24 ore a 1.594 miliardi di dollari. Bitcoin è sceso sotto i 42.000 dollari in scia ai timori su crittografia e intelligenza artificiale, spingendo l'indice di sentiment a un livello di 'Extreme Fear' pari a 9 su 100.","mossa":"Astenersi dall'acquistare durante la caduta e limitare al minimo l'esposizione a questa classe di attivo.","fonti":[7,8,9,10]},{"classe":"Materie prime","giudizio":0,"etichetta":"Neutrale","perche":"I posizionamenti sui futures sull'oro mostrano un netto ottimismo con un saldo lungo di 151.238 contratti (43,2% dell'open interest) come bene rifugio. Di contro, il gas europeo segna il terzo ribasso settimanale a 80,2 euro ad Amsterdam e il petrolio WTI registra una posizione netta corta di 12.838 contratti.","mossa":"Mantenere un'esposizione bilanciata e contenuta senza farsi trainare da acquisti speculativi sui rialzi dei metalli preziosi.","fonti":[11,12,9]}],"temi":[{"titolo":"Scivolone del settore tech e caso Nvidia","giudizio":-1,"perche":"Le audizioni al Congresso del CEO di Nvidia e i timori sul settore spingono al ribasso l'indice XLK (-3,76%), appesantendo i listini americani.","fonti":[13,1,2,4,14]},{"titolo":"Panico crittografico e timori sulla sicurezza","giudizio":-2,"perche":"Voci e approfondimenti sulla tenuta degli standard crittografici a fronte dei progressi dell'AI innescano un tracollo generalizzato su Bitcoin sotto i 42.000 dollari.","fonti":[7,8,9,10]},{"titolo":"Rallentamento del mercato del lavoro statunitense","giudizio":-1,"perche":"La perdita inattesa di 6.000 buste paga a novembre accende i riflettori sulla tenuta economica americana prima del vertice Fed del 9 dicembre.","fonti":[3,5]}],"attenzione":[{"titolo":"Decisione sui tassi della Federal Reserve il 9 dicembre","perche":"I dati sull'occupazione negativa (-6.000 posti) e i rendimenti dei Treasury sopra il 5% renderanno cruciale la riunione FOMC alle porte."},{"titolo":"Volatilità estrema e liquidazioni sulle criptovalute","perche":"La perdita di quasi il 17% di capitalizzazione in 24 ore e l'indice di paura a 9 segnalano una fase di grave stress sistemico nel comparto."},{"titolo":"Sicurezza delle rotte marittime petrolifere","perche":"Il secondo attacco a una petroliera presso il porto di Fujairah potrebbe riaccendere tensioni logistiche sull'energia."}],"idee":[{"classe":"Monetario","isin":"LU0290358497","perche":"Consente di remunerare la liquidità a tassi interbancari di breve periodo riducendo la volatilità in una fase di turbolenza di mercato."},{"classe":"Obbligazioni","isin":"FR0010754200","perche":"Focalizzato su titoli governativi dell'Eurozona a scadenza brevissima (0-6 mesi), protegge dal rischio di tasso in attesa delle banche centrali."},{"classe":"Azioni","isin":"IE00B4L5Y983","perche":"Garantisce una diversificazione globale per i piani di accumulo evitando la concentrazione su singoli titoli o mercati in forte oscillazione."}],"indicatori":[{"nome":"Tasso USA 10 Anni","valore":"5,08%","nota":"In leggera salita dal 5,07% precedente"},{"nome":"Tasso USA 2 Anni","valore":"4,86%","nota":"Invariato rispetto alla rilevazione precedente"},{"nome":"Variazione 24h Mercato Crypto","valore":"-16,78%","nota":"Forte contrazione della capitalizzazione complessiva"},{"nome":"Indice Paura e Avidità Crypto","valore":"9","nota":"Condizione di 'Extreme Fear', in peggioramento rispetto a 6 di ieri"},{"nome":"Settore Tecnologia USA (XLK)","valore":"-3,76%","nota":"Flessione giornaliera più marcata tra i settori USA"},{"nome":"Futures Oro (Grandi posizioni nette)","valore":"151.238 contratti","nota":"Posizionamento netto lungo pari al 43,2% dell'open interest"}],"fonti":[{"testata":"Il Sole 24 Ore","titolo":"Borse, nuova tempesta sull’AI: il Nasdaq cede il 2,37%, bitcoin sotto 50.000 dollari","url":"https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC","data":"2026-12-04"},{"testata":"Wall Street Italia","titolo":"Wall Street in calo: Nasdaq sotto pressione tra OpenAI e Nvidia","url":"https://www.wallstreetitalia.com/news/wall-street-in-calo-nasdaq-sotto-pressione-tra-openai-e-nvidia/","data":"2026-12-04"},{"testata":"Wall Street Italia","titolo":"Stati Uniti, persi 6.000 posti di lavoro a novembre: disoccupazione al 4%","url":"https://www.wallstreetitalia.com/news/stati-uniti-persi-6-000-posti-di-lavoro-a-novembre-disoccupazione-al-4/","data":"2026-12-04"},{"testata":"BBC Business","titolo":"Nvidia shares tumble and US markets slide on ongoing AI concerns","url":"https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss","data":"2026-12-04"},{"testata":"BBC Business","titolo":"Surprise 6,000 fall in US jobs in November ahead of Fed rate decision","url":"https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss","data":"2026-12-04"},{"testata":"Financial Times","titolo":"Does the AI panic mean it’s time to stash cash under the mattress?","url":"https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1","data":"2026-12-05"},{"testata":"ANSA","titolo":"Bitcoin ancora in calo, scende sotto i 42.000 dollari","url":"https://www.ansa.it/sito/notizie/economia/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_4a95ba2d-a1d4-4701-9e8f-6cfb3a8d5b73.html","data":"2026-12-05"},{"testata":"Financial Times","titolo":"Bitcoin plunges below $42,000 on fears AI could crack its security","url":"https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1","data":"2026-12-05"},{"testata":"CNBC","titolo":"Gold jumps almost 3% as bitcoin slides on latest encryption panic","url":"https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html","data":"2026-12-03"},{"testata":"Investing.com","titolo":"Google, Mozilla move to ditch widely used cryptographic standard after NSA warning","url":"https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358","data":"2026-12-05"},{"testata":"ANSA","titolo":"Per il gas 3/o ribasso settimanale consecutivo a 80,2 euro ad Amsterdam","url":"https://www.ansa.it/sito/notizie/economia/2026/12/05/per-il-gas-3o-ribasso-settimanale-consecutivo-a-802-euro-ad-amsterdam_8965e156-595d-434a-a9e4-aa64fbcb98ca.html","data":"2026-12-05"},{"testata":"Money.it","titolo":"Seconda petroliera colpita a Fujairah in due giorni: nel mirino la rotta che aggira Hormuz","url":"https://www.money.it/petroliera-colpita-fujairah-desh-viraat-rotta-hormuz-05-12-2026","data":""},{"testata":"Il Sole 24 Ore","titolo":"Nvidia, il ceo Huang di nuovo sotto torchio per la sexy story e lo spionaggio","url":"https://www.ilsole24ore.com/art/nvidia-ceo-huang-nuovo-sotto-torchio-la-sexy-story-e-spionaggio-AJyUz8cC","data":"2026-12-05"},{"testata":"CNBC","titolo":"Odds that Jensen Huang departs Nvidia again rise after congressional testimony","url":"https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html","data":"2026-12-04"}],"limiti":"Non sono disponibili i dati completi sulle chiusure degli indici europei odierni né dettagli specifici sulle posizioni delle banche centrali emergenti. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+  "app": "finanze-analisi",
+  "versione": 1,
+  "generato": "2026-12-05T17:55:00+01:00",
+  "data": "2026-12-05",
+  "titolo": "Nasdaq in forte calo, bitcoin sotto i 42.000 dollari: settimana di paura su IA e crypto, Fed il 9 dicembre",
+  "sintesi": "Venerdì Wall Street ha perso terreno per i timori sulla tecnologia (Nasdaq -2,37% secondo Il Sole 24 Ore) e il bitcoin è crollato sotto i 42.000 dollari, dimezzato in un mese. Il mercato del lavoro USA è debole ma la Fed resta concentrata sull'inflazione, quindi la riunione del 9 dicembre è il prossimo snodo. Oggi i mercati azionari sono chiusi (sabato): nessun nuovo prezzo. Resta una giornata di cautela: acquisti graduali, niente fretta e un cuscinetto di liquidità.",
+  "umore": { "valore": -1, "etichetta": "Cauto, tensione alta" },
+  "classi": [
+    {
+      "classe": "Azioni",
+      "giudizio": -1,
+      "etichetta": "Tecnologia sotto pressione",
+      "perche": "Secondo Il Sole 24 Ore il Nasdaq ha ceduto il 2,37% venerdì e il NYT parla di Borse in calo per le preoccupazioni sul settore tecnologico; la BBC segnala il tonfo di Nvidia. Nell'ultimo dato sui settori USA la tecnologia perde il 3,76% mentre salute (+1,57%), immobiliare e consumi di base salgono: è una rotazione verso settori difensivi. Giudizio invariato a -1. Caso contrario: dopo un calo brusco sono frequenti rimbalzi e i settori difensivi tengono in piedi gli indici.",
+      "mossa": "Continua con acquisti a rate su ETF globali diversificati, senza inseguire né i cali né i rimbalzi.",
+      "fonti": [0, 1, 2, 10]
+    },
+    {
+      "classe": "Obbligazioni",
+      "giudizio": 0,
+      "etichetta": "Tassi alti, Fed in vista",
+      "perche": "Gli ultimi rendimenti letti (03/12) sono 4,86% a 2 anni, 5,08% a 10 anni e 5,42% a 30 anni: curva positiva ma tassi elevati. Il NYT scrive che, nonostante un mercato del lavoro fiacco, la Fed resta focalizzata sull'inflazione. I grandi fondi sono molto corti sui Treasury (-14% a 10 anni, -26% a 2 anni): il mercato scommette su tassi che restano alti. Giudizio invariato a 0. Caso contrario: dati deboli sul lavoro potrebbero far scendere i rendimenti e salire i prezzi.",
+      "mossa": "Preferisci scadenze brevi e medie e aggiungi con calma dopo la riunione della Fed.",
+      "fonti": [3, 4]
+    },
+    {
+      "classe": "Crypto",
+      "giudizio": -2,
+      "etichetta": "Prudenza massima",
+      "perche": "Il bitcoin è sceso sotto i 41.000-42.000 dollari, circa metà del valore di un mese fa, per i timori che IA e calcolo quantistico minino la sicurezza crittografica (CNBC, Investing.com, Handelsblatt). Secondo CoinDesk arrivano richieste di margine su tutto il settore e chi ha prestiti garantiti da bitcoin è esposto. La capitalizzazione totale è circa 1.594 miliardi di dollari (-16,8% in 24 ore) e l'indice paura/avidità è a 9 (paura estrema). Giudizio invariato a -2. Caso contrario: la paura estrema segna spesso minimi tecnici e i rimbalzi possono essere violenti, ma i timori sulla sicurezza sono un rischio nuovo e poco misurabile.",
+      "mossa": "Non rincorrere i ribassi; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
+      "fonti": [5, 6, 7, 11, 13]
+    },
+    {
+      "classe": "Materie prime",
+      "giudizio": 0,
+      "etichetta": "Oro in rialzo, energia incerta",
+      "perche": "CNBC segnala che l'oro è balzato di quasi il 3% il 3 dicembre mentre il bitcoin scivolava: parte del denaro cerca rifugio. Sul fronte energia, Iran e USA restano in tensione (Investing.com) e il Qatar potrebbe estendere di 3 anni la forza maggiore sul GNL (ANSA); The Economist si chiede se l'OPEC rischi di spaccarsi. I grandi fondi sono molto lunghi sull'oro (+43% degli interessi aperti): posizione affollata. Prezzi di petrolio e oro di oggi non letti. Giudizio invariato a 0. Caso contrario: un'escalation in Medio Oriente spingerebbe energia e oro.",
+      "mossa": "Oro come piccola quota di protezione, non come previsione di breve.",
+      "fonti": [8, 9, 12, 14]
+    },
+    {
+      "classe": "Liquidità",
+      "giudizio": 1,
+      "etichetta": "Cuscinetto prezioso",
+      "perche": "Con volatilità alta su tecnologia e crypto, Fed il 9 dicembre e BCE il 17 dicembre, un cuscinetto remunerato evita vendite forzate in perdita. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d'acquisto e lascia fuori dai rimbalzi.",
+      "mossa": "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+      "fonti": [4]
+    }
+  ],
+  "temi": [
+    {
+      "titolo": "Nuova ondata di vendite sulla tecnologia",
+      "giudizio": -1,
+      "perche": "Nasdaq in calo del 2,37% secondo Il Sole 24 Ore, Nvidia in forte ribasso (BBC) e il NYT parla di timori sul settore.",
+      "fonti": [0, 1, 2]
+    },
+    {
+      "titolo": "Nvidia e il Congresso",
+      "giudizio": -1,
+      "perche": "Dopo le audizioni di Jensen Huang, CNBC scrive che aumentano le probabilità di un suo addio a Nvidia; la BBC riporta però che Trump lo difende. Incertezza su un titolo che pesa molto sugli indici.",
+      "fonti": [10, 2]
+    },
+    {
+      "titolo": "Crypto: crollo da paura sulla sicurezza",
+      "giudizio": -2,
+      "perche": "Bitcoin sotto 42.000 dollari, richieste di margine e liquidazioni a catena (CoinDesk, Investing.com); anche Binance lancia un programma per proteggersi dai rischi legati all'IA (Handelsblatt).",
+      "fonti": [5, 6, 7, 13]
+    },
+    {
+      "titolo": "Lavoro USA fiacco, Fed sull'inflazione",
+      "giudizio": 0,
+      "perche": "Il NYT descrive un mercato del lavoro che 'galleggia' con meno assunzioni e forza lavoro in calo, ma la Fed resta concentrata sull'inflazione: i tagli dei tassi non sono scontati.",
+      "fonti": [3, 4]
+    },
+    {
+      "titolo": "Iran, energia e GNL",
+      "giudizio": -1,
+      "perche": "Tensioni USA-Iran ancora aperte (Investing.com); il Qatar valuta di prolungare la forza maggiore sul GNL (ANSA): rischio per i prezzi dell'energia in Europa.",
+      "fonti": [9, 12]
+    },
+    {
+      "titolo": "Morte di Warren Buffett e futuro di Berkshire",
+      "giudizio": 0,
+      "perche": "MarketWatch analizza cosa attende Berkshire Hathaway dopo la scomparsa di Warren Buffett: è una notizia di rilievo simbolico, senza effetti diretti letti sugli ETF diversificati.",
+      "fonti": [15]
+    }
+  ],
+  "attenzione": [
+    { "titolo": "Fed del 9 dicembre", "perche": "Una Fed più severa del previsto farebbe soffrire azioni, obbligazioni lunghe e crypto." },
+    { "titolo": "Titoli tecnologici e IA", "perche": "Pochi grandi titoli pesano molto sugli indici: nuove audizioni o tensioni USA-Cina possono amplificare i cali." },
+    { "titolo": "Liquidazioni nelle crypto", "perche": "Richieste di margine e prestiti garantiti da bitcoin possono innescare vendite a catena." },
+    { "titolo": "Medio Oriente ed energia", "perche": "Tensioni su Iran e GNL possono far salire energia e inflazione." },
+    { "titolo": "BCE del 17 dicembre", "perche": "Un messaggio severo potrebbe pesare su titoli di Stato europei e spread." }
+  ],
+  "idee": [
+    { "classe": "Azioni", "isin": "IE00B4L5Y983", "perche": "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate." },
+    { "classe": "Azioni", "isin": "IE00BK5BQT80", "perche": "ETF sull'intero mondo, adatto a un piano regolare senza puntare su un solo tema." },
+    { "classe": "Obbligazioni", "isin": "LU1437018598", "perche": "Titoli di Stato dell'area euro: da comprare a rate con cautela." },
+    { "classe": "Obbligazioni", "isin": "LU1437024729", "perche": "Obbligazioni globali miste, più diversificate di un singolo Paese." },
+    { "classe": "Liquidità", "isin": "FR0010510800", "perche": "ETF monetario: segue i tassi a breve, utile come cuscinetto." },
+    { "classe": "Materie prime", "isin": "IE00B4ND3602", "perche": "Oro fisico: piccola quota come protezione, non come previsione." }
+  ],
+  "indicatori": [
+    { "nome": "Rendimento Treasury USA 10 anni", "valore": "5,08%", "nota": "dato del 03/12 (feed mercati)" },
+    { "nome": "Rendimento Treasury USA 2 anni", "valore": "4,86%", "nota": "dato del 03/12; spread 2-10 anni +0,22" },
+    { "nome": "Nasdaq", "valore": "-2,37%", "nota": "seduta del 04/12 (Il Sole 24 Ore)" },
+    { "nome": "Paura/avidità crypto", "valore": "9 (paura estrema)", "nota": "ieri 6" },
+    { "nome": "Capitalizzazione crypto", "valore": "circa 1.594 miliardi di dollari", "nota": "-16,8% in 24 ore; dominanza bitcoin 52,9%" },
+    { "nome": "Settori USA", "valore": "Salute +1,57%, Tecnologia -3,76%", "nota": "ultimo dato disponibile nel feed" }
+  ],
+  "fonti": [
+    { "testata": "New York Times", "titolo": "Stock Market Today: Stocks Drop on Tech Sector Worries", "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html", "data": "2026-12-04" },
+    { "testata": "Il Sole 24 Ore", "titolo": "Borse, nuova tempesta sull'AI: il Nasdaq cede il 2,37%, bitcoin sotto 50.000 dollari", "url": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC", "data": "2026-12-04" },
+    { "testata": "BBC", "titolo": "Nvidia shares tumble and US markets slide on ongoing AI concerns", "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o", "data": "2026-12-04" },
+    { "testata": "New York Times", "titolo": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring", "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html", "data": "2026-12-04" },
+    { "testata": "New York Times", "titolo": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation", "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html", "data": "2026-12-04" },
+    { "testata": "CNBC", "titolo": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears", "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html", "data": "2026-12-05" },
+    { "testata": "Investing.com", "titolo": "Bitcoin tumbles 16% to lowest since Jan 2024 on quantum fears, liquidations", "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655", "data": "2026-12-05" },
+    { "testata": "CoinDesk", "titolo": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed", "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed", "data": "2026-12-04" },
+    { "testata": "CNBC", "titolo": "Gold jumps almost 3% as bitcoin slides on latest encryption panic", "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html", "data": "2026-12-03" },
+    { "testata": "Investing.com", "titolo": "Iran says U.S. achieved none of its war aims, claims F-16 downed by own side", "url": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681", "data": "2026-12-05" },
+    { "testata": "CNBC", "titolo": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony", "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html", "data": "2026-12-04" },
+    { "testata": "Handelsblatt", "titolo": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar", "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html", "data": "2026-12-05" },
+    { "testata": "ANSA", "titolo": "Al Kaabi, 'il Qatar potrebbe estendere di 3 anni la forza maggiore sul Gnl'", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/al-kaabi-il-qatar-potrebbe-estendere-di-3-anni-la-forza-maggiore-sul-gnl_4e189fcc-9f8b-4e89-a392-6e3e109accb9.html", "data": "2026-12-05" },
+    { "testata": "CoinDesk", "titolo": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says", "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says", "data": "2026-12-04" },
+    { "testata": "The Economist", "titolo": "Is OPEC about to implode?", "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode", "data": "2026-12-03" },
+    { "testata": "MarketWatch", "titolo": "Here's what lies ahead for Berkshire Hathaway after the passing of Warren Buffett", "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f", "data": "2026-12-05" }
+  ],
+  "limiti": "Oggi è sabato: Borse chiuse, nessun nuovo prezzo. La ricerca web non ha restituito le chiusure del 04/12 né i prezzi di petrolio e oro; usati solo titoli e sommari dei feed di mercati.json (articoli a pagamento non aperti, nessun articolo letto per intero). I rendimenti USA sono del 03/12. Non letti: VIX (dati insufficienti), WSJ, Barron's, Reuters, Milano Finanza e altre testate italiane. Il dato sul Nasdaq viene dal solo titolo de Il Sole 24 Ore; il titolo cita bitcoin sotto 50.000 ma poi è sceso sotto 42.000 (CNBC, CoinDesk)."
+}
