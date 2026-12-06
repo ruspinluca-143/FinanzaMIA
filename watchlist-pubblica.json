@@ -80,6 +80,8 @@
     {"nome":"Invesco EQQQ NASDAQ-100 UCITS ETF Acc","classe":"Azioni","fonte":"onvista","id":"IE00BFZXGZ54","tipo":"FUND","onvista":"143547251"},
     {"nome":"iShares NASDAQ 100 UCITS ETF EUR Hedged (Acc)","classe":"Azioni","fonte":"onvista","id":"IE00BYVQ9F29","tipo":"FUND","onvista":"141569521"},
     {"nome":"Amundi Nasdaq-100 UCITS ETF Acc","classe":"Azioni","fonte":"onvista","id":"LU1681038243","tipo":"FUND","onvista":"129545851"},
-    {"nome":"Leonardo SpA","classe":"Azioni","fonte":"onvista","id":"IT0003856405","tipo":"STOCK","onvista":"12547456"}
+    {"nome":"Leonardo SpA","classe":"Azioni","fonte":"onvista","id":"IT0003856405","tipo":"STOCK","onvista":"12547456"},
+    {"nome":"Vanguard FTSE All-World UCITS ETF USD Acc (VWCE)","classe":"Azioni","fonte":"borsa_italiana","id":"IE00BK5BQT80","tipo":"etf"},
+    {"nome":"Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Dist (VGWD)","classe":"Azioni","fonte":"borsa_italiana","id":"IE00B8GKDB10","tipo":"etf"}
   ]
 }

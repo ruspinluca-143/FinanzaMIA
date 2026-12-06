@@ -5,7 +5,7 @@ self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.add
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin || u.searchParams.has('nc')) return;        // solo file di questo sito; con ?nc= (controllo versione) sempre dalla rete
+  if (e.request.method !== 'GET' || u.origin !== location.origin || u.searchParams.has('nc') || u.pathname.indexOf('/anteprima/') >= 0) return;          // l'anteprima passa sempre dalla rete e non finisce mai nella copia        // solo file di questo sito; con ?nc= (controllo versione) sempre dalla rete
   const nome = u.pathname.split('/').pop(), pagina = e.request.mode === 'navigate' || nome === '' || nome === 'index.html', chiave = pagina ? 'index.html' : e.request;
   const rete = () => fetch(e.request, { cache: 'no-store' }).then(r => { if (!r.ok) return r; const cp = r.clone(); return caches.open(V).then(c => c.put(chiave, cp)).then(() => r, () => r); });          // la copia si scrive PRIMA di chiudere il lavoro in sottofondo
   const copia = () => caches.match(chiave).then(m => m || (pagina ? caches.match('index.html') : null));
