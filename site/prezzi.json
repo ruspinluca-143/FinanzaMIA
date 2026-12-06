@@ -1,7 +1,7 @@
 {
   "app": "finanze-prezzi",
   "versione": 1,
-  "generato": "2026-12-06T07:29:14+00:00",
+  "generato": "2026-12-06T07:55:18+00:00",
   "cambi": {"USD": 0.923788, "JPY": 0.005772, "GBP": 1.199544, "CHF": 1.083306, "AUD": 0.608162, "CAD": 0.648929},
   "prezzi": [
     {"nome":"iShares Core MSCI World UCITS ETF USD (Acc)","id":"IE00B4L5Y983","prezzo":129.66,"valuta":"EUR","data":"2026-12-04","ter":0.2,"bench":"MSCI TRN WORLD INDEX","div":"CAPITALIZED","fonte":"borsa_italiana"},
@@ -28,12 +28,12 @@
     {"nome":"Apple","id":"aapl","prezzo":345.87,"valuta":"USD","data":"2026-12-04","fonte":"stockanalysis"},
     {"nome":"Alumis Inc","id":"alms","prezzo":4.29,"valuta":"USD","data":"2026-12-04","fonte":"stockanalysis"},
     {"nome":"Accenture","id":"acn","prezzo":256.63,"valuta":"USD","data":"2026-12-04","fonte":"stockanalysis"},
-    {"nome":"Bitcoin","id":"bitcoin","prezzo":40256,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
-    {"nome":"XRP","id":"ripple","prezzo":0.68575,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
-    {"nome":"Ether","id":"ethereum","prezzo":1280.64,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
-    {"nome":"Solana","id":"solana","prezzo":54.22,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
-    {"nome":"Cardano","id":"cardano","prezzo":0.113119,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
-    {"nome":"Cosmos","id":"cosmos","prezzo":0.906273,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
+    {"nome":"Bitcoin","id":"bitcoin","prezzo":40515,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
+    {"nome":"XRP","id":"ripple","prezzo":0.689637,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
+    {"nome":"Ether","id":"ethereum","prezzo":1289.86,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
+    {"nome":"Solana","id":"solana","prezzo":54.53,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
+    {"nome":"Cardano","id":"cardano","prezzo":0.113763,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
+    {"nome":"Cosmos","id":"cosmos","prezzo":0.906455,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
     {"nome":"iShares Core MSCI Europe UCITS ETF EUR (Acc)","id":"IE00B4K48X80","prezzo":107.36,"valuta":"EUR","data":"2026-12-04","ter":0.12,"bench":"MSCI DAILY NET TR E","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"WisdomTree Physical Gold EUR Daily Hedged","id":"JE00B8DFY052","prezzo":19.458,"valuta":"EUR","data":"2026-12-04","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"WisdomTree Physical Solana","id":"GB00BNGJ9G01","prezzo":8.436,"valuta":"EUR","data":"2026-12-04","div":"CAPITALIZED","fonte":"borsa_italiana"},
@@ -58,7 +58,7 @@
     {"nome":"BTP Valore ott 2031","id":"IT0005735201","prezzo":101.94,"valuta":"EUR","data":"2026-12-04","fonte":"borsa_italiana"},
     {"nome":"T-Bond USA 4,75% nov 2053","id":"US912810TV08","prezzo":90.88,"valuta":"USD","data":"2026-12-04","fonte":"borsa_italiana"},
     {"nome":"Innodata Inc.","id":"inod","prezzo":31.355,"valuta":"USD","data":"2026-12-04","fonte":"stockanalysis"},
-    {"nome":"USD Coin (USDC)","id":"usd-coin","prezzo":0.923081,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
+    {"nome":"USD Coin (USDC)","id":"usd-coin","prezzo":0.923015,"valuta":"EUR","data":"2026-12-06","fonte":"coingecko"},
     {"nome":"Xtrackers MSCI Korea UCITS ETF (riferimento)","id":"LU0292100046","prezzo":173.65,"valuta":"EUR","data":"2026-12-04","ter":0.45,"bench":"MSCI KOREA 20/35 CUS","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"Xtrackers MSCI World Value UCITS ETF (riferimento)","id":"IE00BL25JM42","prezzo":72.53,"valuta":"EUR","data":"2026-12-04","ter":0.25,"bench":"DB EQUITY VALUE FACT","div":"CAPITALIZED","fonte":"borsa_italiana"},
     {"nome":"Amundi Core Stoxx Europe 600 UCITS ETF Acc (riferimento)","id":"LU0908500753","prezzo":325.1,"valuta":"EUR","data":"2026-12-04","ter":0.1,"bench":"Stoxx Europe 600 NTR","div":"CAPITALIZED","fonte":"borsa_italiana"},
@@ -83,6 +83,8 @@
     {"nome":"Invesco EQQQ NASDAQ-100 UCITS ETF Acc","id":"IE00BFZXGZ54","prezzo":424.4,"valuta":"EUR","data":"2026-12-04","fonte":"onvista"},
     {"nome":"iShares NASDAQ 100 UCITS ETF EUR Hedged (Acc)","id":"IE00BYVQ9F29","prezzo":15.468,"valuta":"EUR","data":"2026-12-04","fonte":"onvista"},
     {"nome":"Amundi Nasdaq-100 UCITS ETF Acc","id":"LU1681038243","prezzo":263.95,"valuta":"EUR","data":"2026-11-20","fonte":"onvista"},
-    {"nome":"Leonardo SpA","id":"IT0003856405","prezzo":55.45,"valuta":"EUR","data":"2026-12-04","fonte":"onvista"}
+    {"nome":"Leonardo SpA","id":"IT0003856405","prezzo":55.45,"valuta":"EUR","data":"2026-12-04","fonte":"onvista"},
+    {"nome":"Vanguard FTSE All-World UCITS ETF USD Acc (VWCE)","id":"IE00BK5BQT80","prezzo":168.88,"valuta":"EUR","data":"2026-12-04","ter":0.19,"bench":"FTSE ALL WORLD NETTX","div":"CAPITALIZED","fonte":"borsa_italiana"},
+    {"nome":"Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Dist (VGWD)","id":"IE00B8GKDB10","prezzo":84.48,"valuta":"EUR","data":"2026-12-04","ter":0.29,"bench":"FTSE ALL-WORLD HIGHY","div":"QUATERLY","fonte":"borsa_italiana"}
   ]
 }
