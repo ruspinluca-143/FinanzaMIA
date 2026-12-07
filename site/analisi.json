@@ -1,151 +1,148 @@
 {
     "app":  "finanze-analisi",
     "versione":  1,
-    "generato":  "2026-12-06T08:40:00+01:00",
-    "data":  "2026-12-06",
-    "titolo":  "Domenica di attesa: dopo il crollo di tecnologia e bitcoin, tutti guardano alla Fed del 9 dicembre",
-    "sintesi":  "Oggi e\u0027 domenica: le Borse sono chiuse e non ci sono nuovi prezzi, quindi il quadro resta quello di venerdi\u0027 (Nasdaq -2,37% secondo Il Sole 24 Ore, bitcoin sotto i 42.000 dollari e paura estrema sulle crypto). Il prossimo snodo e\u0027 la riunione della Fed del 9 dicembre, seguita dalla BCE del 17. Giudizi invariati rispetto a ieri: cautela, acquisti graduali e un cuscinetto di liquidita\u0027.",
+    "generato":  "2026-12-07T08:31:12+01:00",
+    "data":  "2026-12-07",
+    "titolo":  "Lunedì di cautela: tech ancora debole, bitcoin rimbalza, tutti in attesa della Fed del 9 dicembre",
+    "sintesi":  "Si apre la settimana con i timori sull\u0027intelligenza artificiale ancora vivi: Londra e i mercati emergenti sono in calo e Nvidia scende nel primo giorno di Wall Street quasi h24. Il bitcoin rimbalza oltre i 46.000 dollari dopo il crollo, ma la paura resta estrema. Mercoledì 9 la Fed: un sondaggio FT indica che gli economisti si aspettano nuovi rialzi dei tassi. Tieni la calma, acquisti graduali e un cuscinetto di liquidità.",
     "umore":  {
                   "valore":  -1,
-                  "etichetta":  "Cauto, tensione alta"
+                  "etichetta":  "Cauto"
               },
     "classi":  [
                    {
                        "classe":  "Azioni",
                        "giudizio":  -1,
-                       "etichetta":  "Tecnologia sotto pressione",
-                       "perche":  "(Aggiornamento di domenica: nessun nuovo dato di mercato, valgono le letture di ieri.) Secondo Il Sole 24 Ore il Nasdaq ha ceduto il 2,37% venerdì e il NYT parla di Borse in calo per le preoccupazioni sul settore tecnologico; la BBC segnala il tonfo di Nvidia. Nell\u0027ultimo dato sui settori USA la tecnologia perde il 3,76% mentre salute (+1,57%), immobiliare e consumi di base salgono: è una rotazione verso settori difensivi. Giudizio invariato a -1. Caso contrario: dopo un calo brusco sono frequenti rimbalzi e i settori difensivi tengono in piedi gli indici.",
-                       "mossa":  "Continua con acquisti a rate su ETF globali diversificati, senza inseguire né i cali né i rimbalzi.",
+                       "etichetta":  "Tecnologia ancora fragile",
+                       "perche":  "Bloomberg segnala Londra pronta a unirsi al calo dei listini per i timori sull\u0027IA e i mercati emergenti scendono per il secondo giorno; in Asia le borse sono per lo più in calo e Nvidia cede (Handelsblatt). Fa eccezione Tokyo, in apertura +1,04% (ANSA). Il settore tecnologico USA aveva perso il 3,76% nell\u0027ultimo dato del feed, con salute e consumi di base in salita. The Economist ricorda che il mercato è diventato difficilissimo da valutare. Giudizio invariato a -1. Caso contrario: dopo cali bruschi i rimbalzi sono frequenti e la Cina promette più stimoli per il 2027.",
+                       "mossa":  "Continua con acquisti a rate su ETF globali diversificati, senza inseguire cali o rimbalzi.",
                        "fonti":  [
-                                     0,
-                                     1,
                                      2,
-                                     10
+                                     3,
+                                     4,
+                                     5,
+                                     10,
+                                     11,
+                                     12
                                  ]
                    },
                    {
                        "classe":  "Obbligazioni",
                        "giudizio":  0,
                        "etichetta":  "Tassi alti, Fed in vista",
-                       "perche":  "(Aggiornamento di domenica: nessun nuovo dato di mercato, valgono le letture di ieri.) Gli ultimi rendimenti letti (03/12) sono 4,86% a 2 anni, 5,08% a 10 anni e 5,42% a 30 anni: curva positiva ma tassi elevati. Il NYT scrive che, nonostante un mercato del lavoro fiacco, la Fed resta focalizzata sull\u0027inflazione. I grandi fondi sono molto corti sui Treasury (-14% a 10 anni, -26% a 2 anni): il mercato scommette su tassi che restano alti. Giudizio invariato a 0. Caso contrario: dati deboli sul lavoro potrebbero far scendere i rendimenti e salire i prezzi.",
+                       "perche":  "Gli ultimi rendimenti USA letti (03/12) sono 4,86% a 2 anni, 5,08% a 10 anni e 5,42% a 30 anni. Il sondaggio FT indica che gli economisti si aspettano due rialzi dei tassi consecutivi della Fed: il rischio è che i rendimenti salgano ancora e i prezzi dei titoli lunghi scendano. I grandi fondi restano molto corti sui Treasury (-14% a 10 anni, -26% a 2 anni). Giudizio invariato a 0. Caso contrario: un segnale più morbido della Fed farebbe scendere i rendimenti.",
                        "mossa":  "Preferisci scadenze brevi e medie e aggiungi con calma dopo la riunione della Fed.",
                        "fonti":  [
-                                     3,
-                                     4
+                                     0
                                  ]
                    },
                    {
                        "classe":  "Crypto",
                        "giudizio":  -2,
-                       "etichetta":  "Prudenza massima",
-                       "perche":  "(Aggiornamento di domenica: nessun nuovo dato di mercato, valgono le letture di ieri.) Il bitcoin è sceso sotto i 41.000-42.000 dollari, circa metà del valore di un mese fa, per i timori che IA e calcolo quantistico minino la sicurezza crittografica (CNBC, Investing.com, Handelsblatt). Secondo CoinDesk arrivano richieste di margine su tutto il settore e chi ha prestiti garantiti da bitcoin è esposto. La capitalizzazione totale è circa 1.594 miliardi di dollari (-16,8% in 24 ore) e l\u0027indice paura/avidità è a 9 (paura estrema). Giudizio invariato a -2. Caso contrario: la paura estrema segna spesso minimi tecnici e i rimbalzi possono essere violenti, ma i timori sulla sicurezza sono un rischio nuovo e poco misurabile.",
-                       "mossa":  "Non rincorrere i ribassi; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
+                       "etichetta":  "Rimbalzo fragile",
+                       "perche":  "Il bitcoin torna sopra i 46.000 dollari dopo che i laboratori di IA hanno calmato il panico sulla crittografia, ma CNBC avverte che gli scambi resteranno agitati; CoinDesk parla del calo settimanale più ripido dai tempi del crollo di Three Arrows. La capitalizzazione totale è circa 1.753 miliardi di dollari (+2,4% in 24 ore) e l\u0027indice paura/avidità è a 6 (paura estrema); le stablecoin calano del 4% in 30 giorni. Giudizio invariato a -2. Caso contrario: la paura estrema segna spesso minimi tecnici e i rimbalzi possono essere violenti.",
+                       "mossa":  "Non rincorrere il rimbalzo; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
                        "fonti":  [
-                                     5,
                                      6,
-                                     7,
-                                     11,
-                                     13
+                                     7
                                  ]
                    },
                    {
                        "classe":  "Materie prime",
                        "giudizio":  0,
-                       "etichetta":  "Oro in rialzo, energia incerta",
-                       "perche":  "(Aggiornamento di domenica: nessun nuovo dato di mercato, valgono le letture di ieri.) CNBC segnala che l\u0027oro è balzato di quasi il 3% il 3 dicembre mentre il bitcoin scivolava: parte del denaro cerca rifugio. Sul fronte energia, Iran e USA restano in tensione (Investing.com) e il Qatar potrebbe estendere di 3 anni la forza maggiore sul GNL (ANSA); The Economist si chiede se l\u0027OPEC rischi di spaccarsi. I grandi fondi sono molto lunghi sull\u0027oro (+43% degli interessi aperti): posizione affollata. Prezzi di petrolio e oro di oggi non letti. Giudizio invariato a 0. Caso contrario: un\u0027escalation in Medio Oriente spingerebbe energia e oro.",
+                       "etichetta":  "Oro e petrolio sotto tensione",
+                       "perche":  "CNBC riporta che gli USA hanno bloccato una petroliera che tentava di forzare il blocco dell\u0027Iran mentre i colloqui su Hormuz si bloccano; il NYT descrive l\u0027Arabia Saudita sotto attacco degli Houthi su obiettivi petroliferi e finanziari: rischio per l\u0027energia. I grandi fondi sono molto lunghi sull\u0027oro (+43% degli interessi aperti), posizione affollata. Prezzi di oro e petrolio di oggi non letti. Giudizio invariato a 0. Caso contrario: una distensione sull\u0027Iran farebbe calare petrolio e premio di rischio.",
                        "mossa":  "Oro come piccola quota di protezione, non come previsione di breve.",
                        "fonti":  [
                                      8,
-                                     9,
-                                     12,
-                                     14
+                                     9
                                  ]
                    },
                    {
                        "classe":  "Liquidità",
                        "giudizio":  1,
                        "etichetta":  "Cuscinetto prezioso",
-                       "perche":  "(Aggiornamento di domenica: nessun nuovo dato di mercato, valgono le letture di ieri.) Con volatilità alta su tecnologia e crypto, Fed il 9 dicembre e BCE il 17 dicembre, un cuscinetto remunerato evita vendite forzate in perdita. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d\u0027acquisto e lascia fuori dai rimbalzi.",
+                       "perche":  "Con volatilità alta su tecnologia e crypto, la Fed il 9 dicembre e la BCE il 17, un cuscinetto remunerato evita vendite forzate in perdita. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d\u0027acquisto e lascia fuori dai rimbalzi.",
                        "mossa":  "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
                        "fonti":  [
-                                     4
+                                     0
                                  ]
                    }
                ],
     "temi":  [
                  {
-                     "titolo":  "Nuova ondata di vendite sulla tecnologia",
+                     "titolo":  "Timori sull\u0027IA ancora in primo piano",
                      "giudizio":  -1,
-                     "perche":  "Nasdaq in calo del 2,37% secondo Il Sole 24 Ore, Nvidia in forte ribasso (BBC) e il NYT parla di timori sul settore.",
+                     "perche":  "Londra e i mercati emergenti in calo (Bloomberg), Asia debole e Nvidia in ribasso (Handelsblatt, Seeking Alpha); Bernstein avverte che il vantaggio di Micron nei chip di memoria potrebbe svanire (MarketWatch).",
                      "fonti":  [
-                                   0,
-                                   1,
-                                   2
-                               ]
-                 },
-                 {
-                     "titolo":  "Nvidia e il Congresso",
-                     "giudizio":  -1,
-                     "perche":  "Dopo le audizioni di Jensen Huang, CNBC scrive che aumentano le probabilità di un suo addio a Nvidia; la BBC riporta però che Trump lo difende. Incertezza su un titolo che pesa molto sugli indici.",
-                     "fonti":  [
-                                   10,
-                                   2
-                               ]
-                 },
-                 {
-                     "titolo":  "Crypto: crollo da paura sulla sicurezza",
-                     "giudizio":  -2,
-                     "perche":  "Bitcoin sotto 42.000 dollari, richieste di margine e liquidazioni a catena (CoinDesk, Investing.com); anche Binance lancia un programma per proteggersi dai rischi legati all\u0027IA (Handelsblatt).",
-                     "fonti":  [
+                                   2,
+                                   3,
+                                   4,
                                    5,
-                                   6,
-                                   7,
                                    13
                                ]
                  },
                  {
-                     "titolo":  "Lavoro USA fiacco, Fed sull\u0027inflazione",
+                     "titolo":  "Wall Street apre quasi tutta la notte",
                      "giudizio":  0,
-                     "perche":  "Il NYT descrive un mercato del lavoro che \u0027galleggia\u0027 con meno assunzioni e forza lavoro in calo, ma la Fed resta concentrata sull\u0027inflazione: i tagli dei tassi non sono scontati.",
+                     "perche":  "Parte il trading di 23 ore al giorno sui listini USA, con il primo test in Asia (FT, Handelsblatt). Più ore di scambio possono significare più volatilità fuori orario, ma nessun cambio per chi investe a lungo termine.",
                      "fonti":  [
-                                   3,
+                                   1,
                                    4
                                ]
                  },
                  {
-                     "titolo":  "Iran, energia e GNL",
+                     "titolo":  "Fed: attesi nuovi rialzi",
                      "giudizio":  -1,
-                     "perche":  "Tensioni USA-Iran ancora aperte (Investing.com); il Qatar valuta di prolungare la forza maggiore sul GNL (ANSA): rischio per i prezzi dell\u0027energia in Europa.",
+                     "perche":  "Il sondaggio FT tra economisti indica rialzi consecutivi dei tassi: pesa su azioni, obbligazioni lunghe e crypto se confermato il 9 dicembre.",
                      "fonti":  [
-                                   9,
-                                   12
+                                   0
                                ]
                  },
                  {
-                     "titolo":  "Morte di Warren Buffett e futuro di Berkshire",
-                     "giudizio":  0,
-                     "perche":  "MarketWatch analizza cosa attende Berkshire Hathaway dopo la scomparsa di Warren Buffett: è una notizia di rilievo simbolico, senza effetti diretti letti sugli ETF diversificati.",
+                     "titolo":  "Crypto: rimbalzo dopo il panico",
+                     "giudizio":  -1,
+                     "perche":  "Bitcoin sopra 46.000 dollari ma incertezza alta; il calo settimanale è stato il peggiore da anni (CoinDesk, CNBC).",
                      "fonti":  [
-                                   15
+                                   6,
+                                   7
+                               ]
+                 },
+                 {
+                     "titolo":  "Iran, Hormuz e Arabia Saudita",
+                     "giudizio":  -1,
+                     "perche":  "Colloqui bloccati su Hormuz, petroliera fermata dagli USA e attacchi degli Houthi a obiettivi sauditi: rischio per i prezzi dell\u0027energia.",
+                     "fonti":  [
+                                   8,
+                                   9
+                               ]
+                 },
+                 {
+                     "titolo":  "Cina: più stimoli per il 2027",
+                     "giudizio":  1,
+                     "perche":  "Il Politburo promette politiche fiscali e monetarie più attive; Tokyo apre in rialzo (+1,04%).",
+                     "fonti":  [
+                                   11,
+                                   12
                                ]
                  }
              ],
     "attenzione":  [
                        {
                            "titolo":  "Fed del 9 dicembre",
-                           "perche":  "Una Fed più severa del previsto farebbe soffrire azioni, obbligazioni lunghe e crypto."
+                           "perche":  "Un rialzo dei tassi o toni più severi del previsto farebbe soffrire azioni, obbligazioni lunghe e crypto."
                        },
                        {
                            "titolo":  "Titoli tecnologici e IA",
-                           "perche":  "Pochi grandi titoli pesano molto sugli indici: nuove audizioni o tensioni USA-Cina possono amplificare i cali."
+                           "perche":  "Pochi grandi titoli pesano molto sugli indici: notizie su Nvidia o sui chip possono amplificare i cali."
                        },
                        {
                            "titolo":  "Liquidazioni nelle crypto",
-                           "perche":  "Richieste di margine e prestiti garantiti da bitcoin possono innescare vendite a catena."
+                           "perche":  "Il rimbalzo è fragile e leve elevate possono innescare nuove vendite a catena."
                        },
                        {
                            "titolo":  "Medio Oriente ed energia",
-                           "perche":  "Tensioni su Iran e GNL possono far salire energia e inflazione."
+                           "perche":  "Hormuz e attacchi alle infrastrutture petrolifere possono far salire energia e inflazione."
                        },
                        {
                            "titolo":  "BCE del 17 dicembre",
@@ -196,19 +193,19 @@
                            "nota":  "dato del 03/12; spread 2-10 anni +0,22"
                        },
                        {
-                           "nome":  "Nasdaq",
-                           "valore":  "-2,37%",
-                           "nota":  "seduta del 04/12 (Il Sole 24 Ore)"
-                       },
-                       {
                            "nome":  "Paura/avidità crypto",
-                           "valore":  "9 (paura estrema)",
-                           "nota":  "ieri 6"
+                           "valore":  "6 (paura estrema)",
+                           "nota":  "ieri 8"
                        },
                        {
                            "nome":  "Capitalizzazione crypto",
-                           "valore":  "circa 1.594 miliardi di dollari",
-                           "nota":  "-16,8% in 24 ore; dominanza bitcoin 52,9%"
+                           "valore":  "circa 1.753 miliardi di dollari",
+                           "nota":  "+2,4% in 24 ore; dominanza bitcoin 55,3%"
+                       },
+                       {
+                           "nome":  "Tokyo in apertura",
+                           "valore":  "+1,04%",
+                           "nota":  "ANSA, 07/12"
                        },
                        {
                            "nome":  "Settori USA",
@@ -218,101 +215,89 @@
                    ],
     "fonti":  [
                   {
-                      "testata":  "New York Times",
-                      "titolo":  "Stock Market Today: Stocks Drop on Tech Sector Worries",
-                      "url":  "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-                      "data":  "2026-12-04"
+                      "testata":  "Financial Times",
+                      "titolo":  "Economists expect back-to-back rate hikes from Fed, FT poll shows",
+                      "url":  "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+                      "data":  "2026-12-07"
                   },
                   {
-                      "testata":  "Il Sole 24 Ore",
-                      "titolo":  "Borse, nuova tempesta sull\u0027AI: il Nasdaq cede il 2,37%, bitcoin sotto 50.000 dollari",
-                      "url":  "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-venerdi-4-dicembre-2026-AJtEtpbC",
-                      "data":  "2026-12-04"
+                      "testata":  "Financial Times",
+                      "titolo":  "Wall Street begins 23-hour trading",
+                      "url":  "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+                      "data":  "2026-12-07"
                   },
                   {
-                      "testata":  "BBC",
-                      "titolo":  "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-                      "url":  "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-                      "data":  "2026-12-04"
+                      "testata":  "Bloomberg",
+                      "titolo":  "FTSE 100 Live: UK Stocks Poised to Join Equity Drop on AI Worries",
+                      "url":  "https://www.bloomberg.com/news/live-blog/2026-12-07/ftse-100-live-updates-us-trading-hours-ai-stocks-standard-chart-what-s-moving-uk-markets-right-now-markets-today-mxcx01ns",
+                      "data":  "2026-12-07"
                   },
                   {
-                      "testata":  "New York Times",
-                      "titolo":  "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-                      "url":  "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-                      "data":  "2026-12-04"
-                  },
-                  {
-                      "testata":  "New York Times",
-                      "titolo":  "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-                      "url":  "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
-                      "data":  "2026-12-04"
-                  },
-                  {
-                      "testata":  "CNBC",
-                      "titolo":  "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-                      "url":  "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-                      "data":  "2026-12-05"
-                  },
-                  {
-                      "testata":  "Investing.com",
-                      "titolo":  "Bitcoin tumbles 16% to lowest since Jan 2024 on quantum fears, liquidations",
-                      "url":  "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
-                      "data":  "2026-12-05"
-                  },
-                  {
-                      "testata":  "CoinDesk",
-                      "titolo":  "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-                      "url":  "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-                      "data":  "2026-12-04"
-                  },
-                  {
-                      "testata":  "CNBC",
-                      "titolo":  "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-                      "url":  "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-                      "data":  "2026-12-03"
-                  },
-                  {
-                      "testata":  "Investing.com",
-                      "titolo":  "Iran says U.S. achieved none of its war aims, claims F-16 downed by own side",
-                      "url":  "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681",
-                      "data":  "2026-12-05"
-                  },
-                  {
-                      "testata":  "CNBC",
-                      "titolo":  "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-                      "url":  "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-                      "data":  "2026-12-04"
+                      "testata":  "Bloomberg",
+                      "titolo":  "Emerging-Market Stocks Decline for Second Day on Tech Concerns",
+                      "url":  "https://www.bloomberg.com/news/articles/2026-12-07/emerging-market-stocks-decline-for-second-day-on-tech-concerns",
+                      "data":  "2026-12-07"
                   },
                   {
                       "testata":  "Handelsblatt",
-                      "titolo":  "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
-                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
-                      "data":  "2026-12-05"
+                      "titolo":  "Auftakt des 23-Stunden-Handels an der Wall Street in Asien – Nvidia-Aktie fällt",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/asien-auftakt-des-23-stunden-handels-an-der-wall-street-nvidia-faellt/100275506.html",
+                      "data":  "2026-12-07"
                   },
                   {
-                      "testata":  "ANSA",
-                      "titolo":  "Al Kaabi, \u0027il Qatar potrebbe estendere di 3 anni la forza maggiore sul Gnl\u0027",
-                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/05/al-kaabi-il-qatar-potrebbe-estendere-di-3-anni-la-forza-maggiore-sul-gnl_4e189fcc-9f8b-4e89-a392-6e3e109accb9.html",
-                      "data":  "2026-12-05"
+                      "testata":  "Seeking Alpha",
+                      "titolo":  "Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data",
+                      "url":  "https://seekingalpha.com/news/4679819-asian-stocks-mostly-lower-as-ai-jitters-linger-eyes-on-china-trade-and-inflation-data?utm_source=feed_news_all\u0026utm_medium=referral\u0026feed_item_type=news",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+                      "url":  "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+                      "data":  "2026-12-07"
                   },
                   {
                       "testata":  "CoinDesk",
-                      "titolo":  "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-                      "url":  "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-                      "data":  "2026-12-04"
+                      "titolo":  "Bitcoin jumps 2% after steepest weekly slide since Three Arrows\u0027 collapse",
+                      "url":  "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+                      "data":  "2026-12-07"
                   },
                   {
-                      "testata":  "The Economist",
-                      "titolo":  "Is OPEC about to implode?",
-                      "url":  "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+                      "testata":  "CNBC",
+                      "titolo":  "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+                      "url":  "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "New York Times",
+                      "titolo":  "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+                      "url":  "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
                       "data":  "2026-12-03"
                   },
                   {
+                      "testata":  "The Economist",
+                      "titolo":  "The stock market has become impossible to value",
+                      "url":  "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+                      "data":  "2026-12-06"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Borsa: Tokyo, apertura in rialzo (+1,04%)",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/07/borsa-tokyo-apertura-in-rialzo-104_f691f677-48c4-44ab-971f-7257b4f27bbe.html",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "China Politburo vows more proactive fiscal, monetary policies for 2027",
+                      "url":  "https://www.investing.com/news/stock-market-news/chinas-politburo-vows-more-proactive-fiscal-monetary-policies-for-2027-5070031",
+                      "data":  "2026-12-07"
+                  },
+                  {
                       "testata":  "MarketWatch",
-                      "titolo":  "Here\u0027s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett",
-                      "url":  "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f",
-                      "data":  "2026-12-05"
+                      "titolo":  "Micron stock set to fall as Bernstein warns its memory-chip advantage could flip",
+                      "url":  "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+                      "data":  "2026-12-07"
                   }
               ],
-    "limiti":  "Oggi e\u0027 domenica: Borse chiuse, nessun nuovo prezzo; il feed mercati.json non contiene notizie piu\u0027 recenti di ieri. Le ricerche web non hanno dato fonti affidabili e verificate per il 5-6 dicembre (risultati misti con anni precedenti e prezzi dell\u0027oro in contrasto tra loro), quindi sono state riusate le fonti gia\u0027 lette ieri. I rendimenti USA sono del 03/12. Articoli a pagamento non aperti; non letti WSJ, Barron\u0027s, Reuters e altre testate italiane."
+    "limiti":  "Ricerche web su indici e spread BTP-Bund di oggi senza risultati utili: non letti livelli di Borsa Milano, spread, petrolio e oro. I rendimenti USA sono del 03/12. Articoli a pagamento letti solo da titolo; WSJ, Barron\u0027s, Reuters e altre testate italiane non raggiungibili o feed non aggiornati."
 }
