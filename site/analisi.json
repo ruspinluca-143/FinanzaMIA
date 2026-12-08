@@ -1,1 +1,336 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-08T00:17:44","data":"2026-12-08","titolo":"Mercati cauti tra pressioni sui tassi e debolezza dei titoli tecnologici","sintesi":"I mercati finanziari avviano la settimana all'insegna della prudenza in vista della decisione sui tassi della Federal Reserve del 9 dicembre. Il comparto tecnologico statunitense soffre le forti vendite su Nvidia e l'arresto delle trattative di fusione tra Tesla e SpaceX. Parallelamente, i segnali di ulteriori rialzi dei tassi da parte di Fed e BCE spingono i rendimenti obbligazionari, con il decennale USA al 5,01%. Nel mondo delle criptovalute si registra una situazione di estrema paura, mentre sul fronte delle materie prime il gas scende ai minimi da ottobre. Per i piccoli risparmiatori con piani di accumulo, la parola d'ordine resta la disciplina e il bilanciamento del portafoglio.","umore":{"valore":-1,"etichetta":"Cauto"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Cauto","perche":"Il settore tecnologico statunitense arretra vistosamente con l'indice di settore XLK a -2,23% e Nvidia in calo del 6% in scia alle indagini sul bilancio. In Europa i listini chiudono in flessione per le vendite su tech e industria, mentre nei futures sull'S&P 500 le posizioni nette si posizionano a -41.410 contratti.","mossa":"Mantenere attivi i piani di accumulo automatici sul mercato azionario globale senza farsi condizionare dalla volatilità del settore tech.","fonti":[1,2,3,4]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Neutrale","perche":"I rendimenti governativi restano elevati con il decennale USA al 5,01% e il BTP decennale al 4,20% con spread a 99,4 punti base. Le indicazioni di ulteriori rialzi dei tassi da parte dei banchieri centrali mantengono alta la tensione sui prezzi dei titoli di Stato.","mossa":"Privilegiare ETF obbligazionari diversificati a medio-breve termine o governativi a cedola sostenibile.","fonti":[1,5,6,7]},{"classe":"Liquidita","giudizio":1,"etichetta":"Favorevole","perche":"L'imminenza delle decisioni della Fed e l'incertezza sui listini azionari rendono preziosa una scorta monetaria remunerata sui tassi correnti. Nei futures il posizionamento netto sull'indice del dollaro è positivo per il +23,7%.","mossa":"Mantenere una quota di liquidità in strumenti monetari per sfruttare eventuali correzioni di mercato.","fonti":[1,7]},{"classe":"Crypto","giudizio":-2,"etichetta":"Molto prudente","perche":"L'indice Crypto Fear & Greed scende a quota 6 nella classe Extreme Fear. Pesano i timori legati alla vulnerabilità verso i computer quantistici e lo sblocco di Bitcoin storicamente dormienti.","mossa":"Evitare acquisti emotivi su asset digitali altamente speculativi in questa fase di incertezza tecnica e sistemica.","fonti":[8,9]},{"classe":"Materie prime","giudizio":0,"etichetta":"Neutrale","perche":"I future sul gas in Europa arretrano a 75,4 euro grazie alle forniture di GNL statunitense e alle stime meteo favorevoli. L'oro mostra forza tra i futures con posizioni nette ampiamente positive (+43,2% sull'open interest).","mossa":"Mantenere un'eventuale quota residuale di materie prime per la protezione dall'inflazione all'interno di un portafoglio bilanciato.","fonti":10}],"temi":[{"titolo":"Prospettive di stretta monetaria da Fed e BCE","giudizio":-1,"perche":"I banchieri centrali aprono alla possibilità di nuovi aumenti dei tassi di interesse per frenare l'inflazione, determinando maggiori costi di indebitamento per gli Stati e i consumatori.","fonti":[1,11,12,6,7]},{"titolo":"Tensioni e scivoloni sul comparto Big Tech","giudizio":-1,"perche":"Le incertezze sui bilanci di Nvidia (-6%) e lo stop alle trattative di fusione tra Tesla e SpaceX trascinano al ribasso il Nasdaq e l'intero settore tecnologico.","fonti":[3,13,4,14,15]},{"titolo":"Allarme sicurezza quantistica ed Extreme Fear sulle Crypto","giudizio":-2,"perche":"Gli exchange accelerano l'adozione di crittografia post-quantistica a seguito dei moniti della NSA, mentre l'indice di sentiment crypto tocca il livello minimo di 6.","fonti":[8,9]},{"titolo":"Flessione dei prezzi del gas europeo","giudizio":1,"perche":"I contratti future sul gas scendono a 75,4 euro al megawattora sostenuti dalle previsioni meteorologiche e dai flussi di GNL provenienti dagli Stati Uniti.","fonti":10}],"attenzione":[{"titolo":"Riunione Fed del 9 dicembre","perche":"La decisione ufficiale sui tassi d'interesse determinerà la direzione dei mercati azionari e obbligazionari nella parte finale dell'anno."},{"titolo":"Verifiche sui bilanci del settore semiconduttori","perche":"Le indagini e le fragilità nei controlli interni su Nvidia stanno condizionando l'intero comparto dei chip a livello globale."},{"titolo":"Sicurezza informatica nella filiera produttiva","perche":"Gli attacchi hacker a fornitori strategici come LG Energy Solution evidenziano rischi operativi per il settore automotive ed elettrico."}],"idee":[{"classe":"Azioni","isin":"IE00BK5BQT80","perche":"Consente di proseguire il piano di accumulo azionario sul mercato globale in modo ampiamente diversificato, riducendo l'impatto dei ribassi dei singoli colossi tech."},{"classe":"Obbligazioni","isin":"LU0378818131","perche":"Fornisce esposizione ai titoli di Stato globali con copertura del rischio di cambio in Euro, beneficiando dei rendimenti governativi attualmente elevati."},{"classe":"Monetario","isin":"LU0290358497","perche":"Strumento ideale per la gestione della liquidità a breve termine al tasso overnight dell'Eurozona, proteggendo il capitale durante le fasi di volatilità sui mercati."}],"indicatori":[{"nome":"Tasso USA 10 Anni","valore":"5.01%","nota":"Rendimento costante con spread 2-10 anni a +0,22%"},{"nome":"Crypto Fear & Greed Index","valore":"6","nota":"Stato di Extreme Fear in peggioramento rispetto a 8 del giorno precedente"},{"nome":"Spread BTP-Bund","valore":"99.4 pb","nota":"BTP decennale al 4,20% e Bund al 3,20%"},{"nome":"Future Gas Naturale Europa","valore":"75.4 €/MWh","nota":"Ai minimi da ottobre per maggiori importazioni di GNL dagli USA"},{"nome":"Futures Oro - Posizione Netta","valore":"+43.2%","nota":"Netto positivo di 151.238 contratti a supporto dell'asset rifugio"}],"fonti":[{"testata":"ANSA","titolo":"La Fed verso l'aumento dei tassi, Trump alla finestra","url":"https://www.ansa.it/sito/notizie/economia/2026/12/07/la-fed-verso-laumento-dei-tassi-trump-alla-finestra_1967b504-ef40-44b8-9346-4a4f0057f65e.html","data":"2026-12-07"},{"testata":"ANSA","titolo":"Borsa: Europa volatile, in chiusura arretra con tecnologici e industria","url":"https://www.ansa.it/sito/notizie/economia/2026/12/07/borsa-europa-volatile-in-chiusura-arretra-con-tecnologici-e-industria_27b4698d-034f-42e4-98da-9987c405cdce.html","data":"2026-12-07"},{"testata":"Il Sole 24 Ore","titolo":"Borse, i tech agitano ancora listini mondiali. A Wall Street in rosso Nvidia","url":"https://www.ilsole24ore.com/art/borsa-taiwan-perde-47percento-le-vendite-massicce-semiconduttori-AJVPSAeC","data":"2026-12-07"},{"testata":"Financial Times","titolo":"Nvidia shares fall 6% after delay to quarterly report","url":"https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1","data":"2026-12-07"},{"testata":"ANSA","titolo":"Lo spread Btp-Bund a 99,4 punti","url":"https://www.ansa.it/sito/notizie/economia/2026/12/07/lo-spread-btp-bund-a-994-punti_e59d5686-0121-4eed-85a4-1e54edd5dc0b.html","data":"2026-12-07"},{"testata":"la Repubblica","titolo":"Bce, de Cos: “Sì al rialzo dei tassi. I Paesi ad alto debito rispettino le regole di bilancio”","url":"https://www.repubblica.it/economia/2026/12/07/news/bce_de_cos_tassi_debito_pubblico_bilancio_parlamento_europeo-425778855/?rss","data":"2026-12-07"},{"testata":"Money.it","titolo":"Borse, Fed BCE e Bank of England pronte a nuovi rialzi. Quanto possono scendere ancora i mercati?","url":"https://www.money.it/borse-fed-bce-e-bank-of-england-pronte-a-nuovi-rialzi-quanto-possono-scendere-ancora-i-mercati","data":""},{"testata":"Money.it","titolo":"Bitcoin, allarme computer quantistici. Perché i veterani stanno mettendo al sicuro i propri patrimoni","url":"https://www.money.it/bitcoin-allarme-computer-quantistici-perche-i-veterani-stanno-mettendo-al-sicuro-i-propri-patrimoni","data":""},{"testata":"Financial Times","titolo":"Crypto companies accelerate plans to tackle AI security threat","url":"https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1","data":"2026-12-07"},{"testata":"ANSA","titolo":"I future sul gas a 75,4 euro, i minimi da ottobre","url":"https://www.ansa.it/sito/notizie/economia/2026/12/07/i-future-sul-gas-a-754-euro-i-minimi-da-ottobre_bc7028d4-f08d-423d-b490-eb3b7756e67e.html","data":"2026-12-07"},{"testata":"ANSA","titolo":"Giorgetti, aumento tassi non è indolore, pagheremo già quest'anno 14 miliardi in più","url":"https://www.ansa.it/sito/notizie/economia/2026/12/07/giorgetti-aumento-tassi-non-e-indolore-pagheremo-gia-questanno-14-miliardi-in-piu_ace4e082-321a-4ed2-b32a-c202fde39502.html","data":"2026-12-07"},{"testata":"la Repubblica","titolo":"L’allarme di Giorgetti: “Con la bolla dell’IA rischiamo una crisi. Sul Superbonus paghiamo tutto”","url":"https://www.repubblica.it/economia/2026/12/07/news/bolla_ia_giorgetti_superbonus_debito-425779514/?rss","data":"2026-12-07"},{"testata":"la Repubblica","titolo":"Niente accordo tra SpaceX e Tesla: salta la fusione in casa Musk","url":"https://www.repubblica.it/economia/2026/12/07/news/spacex_e_tesla_salta_fusione_musk-425778391/?rss","data":"2026-12-07"},{"testata":"BBC Business","titolo":"Elon Musk's Tesla and SpaceX call off talks over mega-merger","url":"https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss","data":"2026-12-07"},{"testata":"Investing.com","titolo":"Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties","url":"https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808","data":"2026-12-07"}],"limiti":"Non è stato possibile consultare l'esito della decisione della Fed del 9 dicembre in quanto evento futuro rispetto alla data delle rilevazioni. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+    "app":  "finanze-analisi",
+    "versione":  1,
+    "generato":  "2026-12-08T12:51:25+01:00",
+    "data":  "2026-12-08",
+    "titolo":  "Vigilia della Fed: tech ancora fragile, petrolio in calo, crypto in paura estrema",
+    "sintesi":  "Alla vigilia della Fed (domani, rialzo già previsto) restano i dubbi sull\u0027intelligenza artificiale: ieri Dax e Wall Street in calo con Nvidia in forte discesa, stamattina Tokyo in ribasso ma con un lieve rimbalzo atteso in Europa. Il petrolio scende e le crypto restano in paura estrema. Con calma: acquisti graduali e un cuscinetto di liquidità, in attesa del messaggio della Fed sul 2027.",
+    "umore":  {
+                  "valore":  -1,
+                  "etichetta":  "Cauto"
+              },
+    "classi":  [
+                   {
+                       "classe":  "Azioni",
+                       "giudizio":  -1,
+                       "etichetta":  "Tecnologia ancora fragile",
+                       "perche":  "Il Dax ha chiuso ieri a 25.799 punti (circa -0,5%) dopo quattro rialzi, sotto la media a 200 giorni; a Wall Street Nvidia è crollata di nuovo e il settore tecnologico USA ha perso circa il 2,2% (Handelsblatt, Sole 24 Ore). Stamattina Tokyo ha aperto a -1,06% (ANSA), JPMorgan taglia del 42% l\u0027obiettivo sulla Borsa coreana per i dubbi sull\u0027IA (Bloomberg) e i future USA e il Dax prima dell\u0027apertura sembrano in lieve rimbalzo. Giudizio invariato a -1. Caso contrario: dopo cali netti i rimbalzi sono frequenti e The Economist nota che le Borse ignorano le minacce sui dazi.",
+                       "mossa":  "Continua con acquisti a rate su ETF globali diversificati, senza inseguire cali o rimbalzi.",
+                       "fonti":  [
+                                     2,
+                                     3,
+                                     4,
+                                     5,
+                                     15,
+                                     16,
+                                     17
+                                 ]
+                   },
+                   {
+                       "classe":  "Obbligazioni",
+                       "giudizio":  0,
+                       "etichetta":  "Tassi alti, Fed domani",
+                       "perche":  "Rendimenti USA letti il 07/12: 4,79% a 2 anni, 5,01% a 10 anni, 5,37% a 30 anni, quasi fermi in attesa della Fed (CNBC). Il rialzo di domani è già nei prezzi; il vero test sono le previsioni sul 2027 (CoinDesk, NYT). I grandi fondi restano molto corti sui Treasury (-14% a 10 anni, -26% a 2 anni). Giudizio invariato a 0. Caso contrario: toni più morbidi sul 2027 farebbero scendere i rendimenti e salire i prezzi.",
+                       "mossa":  "Preferisci scadenze brevi e medie e aggiungi con calma dopo la riunione della Fed.",
+                       "fonti":  [
+                                     0,
+                                     1,
+                                     9,
+                                     12
+                                 ]
+                   },
+                   {
+                       "classe":  "Crypto",
+                       "giudizio":  -2,
+                       "etichetta":  "Rimbalzo fragile",
+                       "perche":  "Capitalizzazione totale a circa 1.725 miliardi di dollari (-4,1% in 24 ore) e indice paura/avidità a 7, paura estrema; le stablecoin calano del 3,7% in 30 giorni. Quattro società hanno venduto o ceduto circa 1.100 bitcoin per ripagare prestiti (CoinDesk) e cresce la paura sul calcolo quantistico, con Binance e un minatore storico che spostano grandi somme (CNBC). Giudizio invariato a -2. Caso contrario: la paura estrema segna spesso minimi tecnici e i rimbalzi possono essere violenti.",
+                       "mossa":  "Non rincorrere il rimbalzo; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
+                       "fonti":  [
+                                     9,
+                                     10,
+                                     11
+                                 ]
+                   },
+                   {
+                       "classe":  "Materie prime",
+                       "giudizio":  0,
+                       "etichetta":  "Petrolio in calo, oro affollato",
+                       "perche":  "Il petrolio scende: WTI a 81,13 dollari (ANSA) perché il timore di eccesso di offerta pesa più dei rischi su Hormuz, nonostante nuovi attacchi alle petroliere (Investing, Bloomberg). I grandi fondi sono molto lunghi sull\u0027oro (+43% degli interessi aperti), posizione affollata; il prezzo dell\u0027oro di oggi non l\u0027ho letto. Giudizio invariato a 0. Caso contrario: una nuova escalation nel Golfo farebbe risalire il petrolio in fretta.",
+                       "mossa":  "Oro come piccola quota di protezione, non come previsione di breve.",
+                       "fonti":  [
+                                     6,
+                                     7,
+                                     8
+                                 ]
+                   },
+                   {
+                       "classe":  "Liquidità",
+                       "giudizio":  1,
+                       "etichetta":  "Cuscinetto prezioso",
+                       "perche":  "Con volatilità alta su tecnologia e crypto, la Fed domani e la BCE il 17 dicembre, un cuscinetto remunerato evita vendite forzate in perdita. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d\u0027acquisto e lascia fuori dai rimbalzi.",
+                       "mossa":  "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+                       "fonti":  [
+                                     0,
+                                     18
+                                 ]
+                   }
+               ],
+    "temi":  [
+                 {
+                     "titolo":  "Fed domani: rialzo già previsto",
+                     "giudizio":  -1,
+                     "perche":  "Tutti si aspettano un altro rialzo il 9 dicembre; conta il messaggio sul ritmo del 2027. Una sorpresa \u0027dura\u0027 pesa su azioni e obbligazioni lunghe, una più morbida le aiuta.",
+                     "fonti":  [
+                                   0,
+                                   1,
+                                   9,
+                                   12
+                               ]
+                 },
+                 {
+                     "titolo":  "Paure sull\u0027IA: Nvidia e Asia",
+                     "giudizio":  -1,
+                     "perche":  "Nvidia perde ancora terreno anche per le vicende legate al suo capo e a un ritardo nei conti; JPMorgan taglia il target sulla Borsa coreana. Il tema IA resta il motore, in senso negativo, dei listini.",
+                     "fonti":  [
+                                   3,
+                                   15,
+                                   16
+                               ]
+                 },
+                 {
+                     "titolo":  "Cina: esportazioni record",
+                     "giudizio":  1,
+                     "perche":  "Le esportazioni cinesi crescono di circa il 30% annuo e il surplus commerciale tocca un record di 1.160 miliardi di dollari, trainato dalla domanda legata all\u0027IA. Rischio: più tensioni commerciali con UE e USA.",
+                     "fonti":  [
+                                   13
+                               ]
+                 },
+                 {
+                     "titolo":  "Petrolio: offerta abbondante contro rischio Hormuz",
+                     "giudizio":  0,
+                     "perche":  "Il prezzo scende (WTI 81,13 dollari) malgrado gli attacchi alle petroliere: il mercato punta sull\u0027eccesso di offerta.",
+                     "fonti":  [
+                                   6,
+                                   7,
+                                   8
+                               ]
+                 },
+                 {
+                     "titolo":  "Crypto: paura quantistica e vendite forzate",
+                     "giudizio":  -2,
+                     "perche":  "Il timore che i computer quantistici minaccino la sicurezza del bitcoin e le vendite per ripagare prestiti mantengono il mercato in paura estrema.",
+                     "fonti":  [
+                                   10,
+                                   11
+                               ]
+                 },
+                 {
+                     "titolo":  "Banche centrali: pausa in Australia, BCE verso il 17",
+                     "giudizio":  0,
+                     "perche":  "La banca centrale australiana lascia i tassi al massimo da 18 anni, segnale di crescita che rallenta. In Europa il futuro capo della BCE promette fermezza contro l\u0027inflazione.",
+                     "fonti":  [
+                                   14,
+                                   18
+                               ]
+                 }
+             ],
+    "attenzione":  [
+                       {
+                           "titolo":  "Fed del 9 dicembre",
+                           "perche":  "Un tono più duro sul 2027 potrebbe far salire ancora i rendimenti e pesare sulle azioni."
+                       },
+                       {
+                           "titolo":  "Dax sotto la media a 200 giorni",
+                           "perche":  "Se resta sotto per alcuni giorni, gli analisti tecnici lo leggono come avvio di una fase più debole."
+                       },
+                       {
+                           "titolo":  "Tensioni nel Golfo",
+                           "perche":  "Attacchi alle petroliere vicino a Hormuz possono far risalire all\u0027improvviso il petrolio."
+                       },
+                       {
+                           "titolo":  "Crypto e leva",
+                           "perche":  "Vendite forzate per ripagare prestiti possono amplificare i cali."
+                       }
+                   ],
+    "idee":  [
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00B4L5Y983",
+                     "perche":  "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate."
+                 },
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00BK5BQT80",
+                     "perche":  "ETF sull\u0027intero mondo, adatto a un piano regolare senza puntare su un solo tema."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437018598",
+                     "perche":  "Titoli di Stato dell\u0027area euro: da comprare a rate con cautela."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437024729",
+                     "perche":  "Obbligazioni globali miste, più diversificate di un singolo Paese."
+                 },
+                 {
+                     "classe":  "Liquidità",
+                     "isin":  "FR0010510800",
+                     "perche":  "ETF monetario: segue i tassi a breve, utile come cuscinetto."
+                 },
+                 {
+                     "classe":  "Materie prime",
+                     "isin":  "IE00B4ND3602",
+                     "perche":  "Oro fisico: piccola quota come protezione, non come previsione."
+                 }
+             ],
+    "indicatori":  [
+                       {
+                           "nome":  "Treasury USA 10 anni",
+                           "valore":  "5,01%",
+                           "nota":  "Dato del 07/12, invariato sul giorno prima"
+                       },
+                       {
+                           "nome":  "Treasury USA 2 anni",
+                           "valore":  "4,79%",
+                           "nota":  "Dato del 07/12"
+                       },
+                       {
+                           "nome":  "Dax chiusura 07/12",
+                           "valore":  "25.799 punti",
+                           "nota":  "Circa -0,5%, sotto la media a 200 giorni (Handelsblatt)"
+                       },
+                       {
+                           "nome":  "Petrolio WTI",
+                           "valore":  "81,13 dollari",
+                           "nota":  "In calo (ANSA)"
+                       },
+                       {
+                           "nome":  "Paura/avidità crypto",
+                           "valore":  "7",
+                           "nota":  "Paura estrema (ieri 6)"
+                       },
+                       {
+                           "nome":  "Capitalizzazione crypto",
+                           "valore":  "circa 1.725 miliardi di dollari",
+                           "nota":  "-4,1% in 24 ore"
+                       }
+                   ],
+    "fonti":  [
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "Treasury yields little changed ahead of Fed\u0027s December meeting",
+                      "url":  "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "The Fed\u0027s looming interest rate increase is the easy part. What comes next will be harder",
+                      "url":  "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Börse am 8. Dezember: Sieben Punkte, die für Anleger heute wichtig sind",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sieben-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Wall Street schließt im Minus – Nvidia-Aktie bricht erneut ein",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-nvidia-aktie-bricht-erneut-ein/100275666.html",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Dax schließt im Minus und entfernt sich von 26.000-Punkte-Marke",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-unterhalb-der-26.000-punkte-marke/100275554.html",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Borsa: Tokyo, apertura in ribasso (-1,06%)",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/08/borsa-tokyo-apertura-in-ribasso-106_53ca0ba5-ae61-41b8-938e-4218a784a577.html",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Il prezzo del petrolio in ribasso, Wti a 81,13 dollari al barile",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/08/il-prezzo-del-petrolio-in-ribasso-wti-a-8113-dollari-al-barile_69686d01-263f-4f40-9cee-8904bc644cbd.html",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+                      "url":  "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "Bloomberg",
+                      "titolo":  "Oil Holds Decline Even as Tankers Attacked Near Hormuz",
+                      "url":  "https://www.bloomberg.com/news/videos/2026-12-08/oil-holds-decline-even-as-tankers-attacked-near-hormuz-video",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "CoinDesk",
+                      "titolo":  "Fed\u0027s December rate hike is priced in. Projections for 2027 are the real test",
+                      "url":  "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "CoinDesk",
+                      "titolo":  "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+                      "url":  "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+                      "url":  "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "New York Times",
+                      "titolo":  "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+                      "url":  "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "China\u0027s trade surplus hits record $1.16 trillion as AI demand powers exports",
+                      "url":  "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+                      "url":  "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "Bloomberg",
+                      "titolo":  "JPMorgan Cuts Korea\u0027s Kospi Target by 42% as AI Trade Stutters",
+                      "url":  "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+                      "data":  "2026-12-08"
+                  },
+                  {
+                      "testata":  "Il Sole 24 Ore",
+                      "titolo":  "Borse, i tech agitano ancora listini mondiali. A Wall Street in rosso Nvidia",
+                      "url":  "https://www.ilsole24ore.com/art/borsa-taiwan-perde-47percento-le-vendite-massicce-semiconduttori-AJVPSAeC",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "The Economist",
+                      "titolo":  "Stock markets are tuning out Trump on tariffs",
+                      "url":  "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+                      "data":  "2026-12-07"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Designierter EZB-Chef will entschlossen gegen Inflation vorgehen",
+                      "url":  "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-designierter-ezb-chef-will-entschlossen-gegen-inflation-vorgehen/100275799.html",
+                      "data":  "2026-12-07"
+                  }
+              ],
+    "limiti":  "Non ho potuto leggere Investing.com e Seeking Alpha (accesso bloccato), né gli articoli completi di ANSA, FT, Bloomberg, WSJ e Sole 24 Ore (a pagamento o limitati): uso titoli e brevi estratti. Prezzo di oro e spread BTP-Bund di oggi non letti; la ricerca web non ha restituito cronache di Borsa di oggi per l\u0027Italia."
+}
