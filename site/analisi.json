@@ -1,1 +1,329 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-10T01:23:11","data":"2026-12-10","titolo":"Fed alza i tassi al 4,25% e gela i mercati sul 2027: Nvidia rimbalza dopo il bilancio","sintesi":"La Federal Reserve ha alzato i tassi dello 0,25%, portandoli nella forchetta 4%-4,25% e preannunciando altri due aumenti nel 2027, nonostante i forti attacchi di Donald Trump. Sul fronte azionario, Wall Street e i futures provano a rimbalzare dopo che Nvidia ha depositato il modulo 10-Q e il CEO Huang si e' tagliato lo stipendio a un dollaro, pur segnalando indagini in corso. Nel reddito fisso, il rendimento del Treasury decennale scende al 4,92% ma restano pesanti posizioni corte degli operatori. Nel comparto crypto persiste una paura estrema con l'indice fermo a quota 5 e masse di stablecoin in diminuzione. L'esperto di credito Gundlach avverte sui primi segnali di deterioramento del credito legati alla stretta monetaria.","umore":{"valore":-1,"etichetta":"Cauto"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Prudente","perche":"La Fed ha alzato i tassi dello 0,25% portandoli al 4%-4,25% e stimando altri due aumenti nel 2027. Anche se i futures e i listini tentano il rimbalzo con Nvidia dopo il deposito del 10-Q, pesano i timori di contrazione del credito segnalati da Jeffrey Gundlach e le incertezze su politica e dazi. I mercati asiatici hanno inoltre chiuso in calo con Hong Kong a -1,09%.","mossa":"Mantenere regolarita' nei piani di accumulo globali senza inseguire le oscillazioni di breve termine sui titoli tecnologici.","fonti":[1,2,3,4,5,6,7,8]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Neutrale","perche":"Il rendimento del titolo di Stato USA a 10 anni si attesta al 4,92% rispetto al 5,01% precedente, con il 2 anni al 4,78%. La fermezza della Fed sull'inflazione e la prospettiva di tassi piu' alti piu' a lungo mantengono alta la volatilita' sul reddito fisso. Nei futures decennali USA i grandi operatori conservano una forte posizione corta netta pari a -880.046 contratti.","mossa":"Privilegiare scadenze brevi o intermedie di elevata qualita' per limitare le oscillazioni di prezzo.","fonti":[1,9,2,10]},{"classe":"Liquidita","giudizio":1,"etichetta":"Favorevole","perche":"Con i tassi USA saliti fino al 4,25% e il presidente Warsh determinato a garantire la stabilita' dei prezzi, gli strumenti monetari offrono una remunerazione interessante a rischio capitale quasi nullo. La prospettiva di ulteriori strette monetarie nel 2027 conferma la validita' di un cuscinetto liquido.","mossa":"Utilizzare ETF monetari o conti remunerati per custodire la riserva per imprevisti e attendere opportunita'.","fonti":[1,9,2,10]},{"classe":"Crypto","giudizio":-2,"etichetta":"Molto prudente","perche":"L'indice Crypto Fear & Greed si trova inchiodato a quota 5 su 100, indicando paura estrema. La capitalizzazione complessiva sale lievemente a 1.827 miliardi di dollari (+1,44%), ma le riserve di stablecoin scendono a 280,2 miliardi con una flessione del 3,36% a 30 giorni, evidenziando uscite di capitale dal sistema.","mossa":"Mantenere un atteggiamento estremamente difensivo ed evitare decisioni affrettate su questa classe di attivi.","fonti":null},{"classe":"Materie prime","giudizio":0,"etichetta":"Neutrale","perche":"Il petrolio WTI a New York ha registrato un calo dello 0,34% fermandosi a 82,01 dollari, mentre il gas naturale TTF ad Amsterdam e' sceso a 76,5 euro per megawattora con un ribasso del 3,6%. Sui futures, l'oro mostra posizioni nette lunghe molto consistenti pari al 43,2% dell'open interest, fungendo da presidio difensivo.","mossa":"Mantenere un'esposizione bilanciata senza sovrappesare le componenti energetiche soggette a debolezza dei prezzi.","fonti":[11,12,13]}],"temi":[{"titolo":"Rialzo Fed e scontro istituzionale con Trump","giudizio":-1,"perche":"La Federal Reserve ha alzato i tassi dello 0,25% al 4%-4,25% e prevede altri due aumenti nel 2027. La Casa Bianca ha reagito duramente tramite Donald Trump accusando la banca centrale di voler distruggere l'economia.","fonti":[1,2,14,3,10,15]},{"titolo":"Dossier Nvidia tra 10-Q e tagli agli stipendi","giudizio":0,"perche":"Nvidia ha finalmente depositato la trimestrale 10-Q ritardata, segnalando indagini e possibili sanzioni sulle esportazioni, mentre il CEO Huang ha tagliato la sua retribuzione a un dollaro; le azioni e i futures registrano un recupero.","fonti":[16,4,17,18,7,19,8]},{"titolo":"Allarme deterioramento del credito di Gundlach","giudizio":-1,"perche":"Jeffrey Gundlach di DoubleLine ha lanciato un avvertimento sui segnali classici di deterioramento del credito dopo che la banca centrale americana ha proiettato tassi piu' elevati per il 2027.","fonti":6}],"attenzione":[{"titolo":"Pressioni politiche sull'indipendenza della banca centrale","perche":"I continui attacchi pubblici di Trump a Warsh e al board della Fed rischiano di aumentare la volatilita' e l'incertezza sul costo del denaro futuro."},{"titolo":"Ripetersi di attacchi informatici su aziende strategiche","perche":"I casi recenti di cyber attacchi a LG Energy Solution e alla piattaforma Hargreaves Lansdown evidenziano rischi operativi rilevanti per industria e finanza."}],"idee":[{"classe":"Liquidita","isin":"LU0290358497","perche":"Offre esposizione al tasso monetario europeo a brevissimo termine, garantendo protezione del capitale e rendimenti allineati al ciclo di tassi alti."},{"classe":"Azioni","isin":"IE00BK5BQT80","perche":"Permette di mantenere attivo il piano di accumulo azionario con massima diversificazione globale tra paesi e settori, mitigando i rischi specifici legati ai singoli titoli."},{"classe":"Obbligazioni","isin":"FR0010754200","perche":"Consente di investire su titoli governativi a brevissima scadenza (0-6 mesi), riducendo la sensibilita' alle fluttuazioni dei rendimenti a medio-lungo termine."}],"indicatori":[{"nome":"Tasso USA 10 anni","valore":"4.92%","nota":"In calo rispetto al 5.01% della seduta precedente; spread 2-10 anni a 0.14"},{"nome":"Tasso USA 2 anni","valore":"4.78%","nota":"In discesa rispetto al 4.83% della rilevazione precedente"},{"nome":"Crypto Fear and Greed","valore":"5","nota":"Fermo su livelli di Extreme Fear come il giorno precedente"},{"nome":"Petrolio WTI","valore":"82.01 USD","nota":"Chiusura in ribasso a New York con una variazione di -0.34%"},{"nome":"Gas naturale TTF","valore":"76.5 EUR/MWh","nota":"Contratti in calo del 3.6% sulla piazza di Amsterdam"}],"fonti":[{"testata":"ANSA","titolo":"La Fed rialza i tassi. La furia di Trump: 'Vuole distruggere l'economia'","url":"https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html","data":"2026-12-09"},{"testata":"ANSA","titolo":"La Fed rialza i tassi dello 0,25% malgrado le pressioni di Trump","url":"https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump_97977992-370d-4e16-969f-892fd019584e.html","data":"2026-12-09"},{"testata":"la Repubblica","titolo":"La Fed alza i tassi dello 0,25%. Warsh delude Trump che attacca: “Vogliono distruggere l’economia”","url":"https://www.repubblica.it/economia/2026/12/09/news/fed_alza_tassi_stati_uniti_warsh_trump-425783679/?rss","data":"2026-12-09"},{"testata":"Investing.com Italia","titolo":"I futures azionari USA salgono dopo il 10-Q di Nvidia e il rialzo Fed","url":"https://it.investing.com/news/stock-market-news/i-futures-azionari-usa-salgono-dopo-il-10q-di-nvidia-e-il-rialzo-fed-3683393","data":"2026-12-10"},{"testata":"Wall Street Italia","titolo":"Borse asiatiche in calo: Hong Kong cede l’1,09% tra cautela sull’AI e attesa per la Fed","url":"https://www.wallstreetitalia.com/news/borse-asiatiche-in-calo-hong-kong-cede-l109-tra-cautela-sullai-e-attesa-per-la-fed/","data":"2026-12-09"},{"testata":"CNBC","titolo":"DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead","url":"https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html","data":"2026-12-09"},{"testata":"Investing.com","titolo":"U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates","url":"https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878","data":"2026-12-10"},{"testata":"Investing.com","titolo":"Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang’s pay","url":"https://www.investing.com/news/stock-market-news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay-5077739","data":"2026-12-09"},{"testata":"ANSA","titolo":"Warsh, 'l'inflazione rimane elevata, garantiremo la stabilità dei prezzi'","url":"https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-linflazione-rimane-elevata-garantiremo-la-stabilita-dei-prezzi_5d83fb2e-1de9-492b-8f5a-6520c8cd4ded.html","data":"2026-12-09"},{"testata":"Money.it","titolo":"La Fed alza i tassi e annuncia altri due rialzi nel 2027, nonostante il pressing di Trump","url":"https://www.money.it/la-fed-alza-i-tassi-e-ne-annuncia-altri-due-rialzi-nel-2027-nonostante-il-pressing-di-trump","data":""},{"testata":"ANSA","titolo":"Il petrolio chiude in calo a New York a 82,01 dollari","url":"https://www.ansa.it/sito/notizie/economia/2026/12/09/il-petrolio-chiude-in-calo-a-new-york-a-8201-dollari_666ddbc4-5862-47c9-ba7f-c7a3491e1303.html","data":"2026-12-09"},{"testata":"ANSA","titolo":"Il prezzo del gas viaggia in calo a 76,5 euro al megawattora","url":"https://www.ansa.it/sito/notizie/economia/2026/12/09/il-prezzo-del-gas-viaggia-in-calo-a-765-euro-al-megawattora_31d794c3-1c55-4031-8858-6cc5241592d9.html","data":"2026-12-09"},{"testata":"Financial Times","titolo":"US pleads with shipowners to take more risk to get oil through Strait of Hormuz","url":"https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1","data":"2026-12-09"},{"testata":"ANSA","titolo":"Da Powell a Lisa Cook e Kevin Warsh, gli attacchi di Trump alla Fed","url":"https://www.ansa.it/sito/notizie/economia/2026/12/09/da-powell-a-lisa-cook-e-kevin-warsh-gli-attacchi-di-trump-alla-fed_2189c501-ba01-4013-9da0-893f26584ca0.html","data":"2026-12-09"},{"testata":"BBC Business","titolo":"Federal Reserve hikes US interest rate and signals further rises likely in 2027","url":"https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss","data":"2026-12-09"},{"testata":"la Repubblica","titolo":"Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni","url":"https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss","data":"2026-12-10"},{"testata":"Financial Times","titolo":"Nvidia says it was subpoenaed over Megaspeed in delayed financial filing","url":"https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1","data":"2026-12-09"},{"testata":"BBC Business","titolo":"Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal","url":"https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss","data":"2026-12-09"},{"testata":"Investing.com","titolo":"Nvidia flags probes, lawsuits, possible export penalties in delayed filing","url":"https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582","data":"2026-12-09"}],"limiti":"Non e' possibile analizzare l'andamento completo della seduta azionaria odierna ne' disporre di aggiornamenti macroeconomici in tempo reale successivi alle decisioni della Fed. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+    "app":  "finanze-analisi",
+    "versione":  1,
+    "generato":  "2026-12-10T12:48:32+01:00",
+    "data":  "2026-12-10",
+    "titolo":  "Dopo il rialzo della Fed, Wall Street piatta e Asia in rialzo; crypto ancora in paura estrema",
+    "sintesi":  "La Fed ha alzato i tassi e segnala altri rialzi nel 2027, ma Wall Street ha chiuso poco mossa e stamattina le Borse asiatiche salgono, aiutate dai conti di TSMC. Pesano il software (Adobe) e i dubbi sull\u0027IA dopo il caso Nvidia; il bitcoin torna intorno a 49.000 dollari prima del dato USA sull\u0027inflazione. Con calma: acquisti graduali, cuscinetto di liquidità, nessuna fretta di inseguire i movimenti.",
+    "umore":  {
+                  "valore":  -1,
+                  "etichetta":  "Cauto"
+              },
+    "classi":  [
+                   {
+                       "classe":  "Azioni",
+                       "giudizio":  -1,
+                       "etichetta":  "Calma dopo la Fed",
+                       "perche":  "Dopo il rialzo i listini USA hanno chiuso poco variati (Handelsblatt) e le Borse asiatiche stamattina salgono; Taiwan +0,96% con i ricavi TSMC di novembre +63,5% annuo per la domanda di chip IA. Ma il Financial Times parlava di futures in calo per le previsioni di altri rialzi, Microsoft ha avuto la peggior giornata da giugno e Adobe cede per le prospettive deboli del software. Giudizio invariato a -1. Caso contrario: se l\u0027inflazione di oggi sorprende al ribasso, il timore sui tassi può attenuarsi e i listini recuperare.",
+                       "mossa":  "Continua con acquisti a rate su ETF globali diversificati, senza inseguire i singoli movimenti.",
+                       "fonti":  [
+                                     0,
+                                     1,
+                                     3,
+                                     11,
+                                     12,
+                                     17
+                                 ]
+                   },
+                   {
+                       "classe":  "Obbligazioni",
+                       "giudizio":  0,
+                       "etichetta":  "Tassi in salita",
+                       "perche":  "I rendimenti USA del 9/12: 4,78% a 2 anni, 4,92% a 10 anni, 5,31% a 30 anni (ieri 4,83%, 5,01%): in lieve calo dopo la decisione. La Fed ha alzato i tassi e indica altri rialzi nel 2027 (BBC); Gundlach (DoubleLine) vede segnali classici di deterioramento del credito. Giudizio invariato a 0. Caso contrario: se la crescita rallenta (vendite di case ai minimi dal 2010) i rendimenti possono scendere e i prezzi salire.",
+                       "mossa":  "Preferisci scadenze brevi e medie e aggiungi con calma.",
+                       "fonti":  [
+                                     2,
+                                     13,
+                                     14
+                                 ]
+                   },
+                   {
+                       "classe":  "Crypto",
+                       "giudizio":  -2,
+                       "etichetta":  "Paura estrema",
+                       "perche":  "L\u0027indice paura/avidità resta a 5 (Paura estrema) e la capitalizzazione è circa 1.793 miliardi di dollari (-0,6% in 24 ore); il bitcoin è tornato intorno a 49.000 dollari prima del dato USA sull\u0027inflazione (CoinDesk). Le stablecoin calano del 2,9% in 30 giorni. Pesa anche lo stop di Nscale a un grande centro dati, che ha mandato giù i mercati più rischiosi. Giudizio invariato a -2. Caso contrario: la paura estrema segna spesso minimi tecnici e i rimbalzi possono essere violenti.",
+                       "mossa":  "Non rincorrere il rimbalzo; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
+                       "fonti":  [
+                                     8,
+                                     15,
+                                     16
+                                 ]
+                   },
+                   {
+                       "classe":  "Materie prime",
+                       "giudizio":  0,
+                       "etichetta":  "Oro debole, petrolio calmo",
+                       "perche":  "Il petrolio WTI ha chiuso a 82,01 dollari a New York (ANSA), in calo. L\u0027oro va verso il peggior anno dal 2013 e il mercato cerca un minimo (CNBC); i grandi fondi restano però molto lunghi sull\u0027oro (+43% degli interessi aperti all\u00271/12), posizione affollata. Tensioni nel Golfo restano un rischio per energia e gas. Giudizio invariato a 0. Caso contrario: una escalation nel Golfo farebbe salire in fretta energia e petrolio.",
+                       "mossa":  "Oro solo come piccola quota di protezione, senza aspettarsi rialzi rapidi.",
+                       "fonti":  [
+                                     5,
+                                     7
+                                 ]
+                   },
+                   {
+                       "classe":  "Liquidità",
+                       "giudizio":  1,
+                       "etichetta":  "Cuscinetto prezioso",
+                       "perche":  "Con tassi in rialzo e altri aumenti segnalati dalla Fed, la liquidità rende di più; la BCE decide il 17 dicembre e il dato USA sull\u0027inflazione esce oggi. Un cuscinetto evita vendite forzate in perdita. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d\u0027acquisto se l\u0027inflazione resta alta.",
+                       "mossa":  "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+                       "fonti":  [
+                                     2,
+                                     4
+                                 ]
+                   }
+               ],
+    "temi":  [
+                 {
+                     "titolo":  "Fed alza i tassi, altri rialzi nel 2027",
+                     "giudizio":  -1,
+                     "perche":  "La Fed ha rialzato i tassi e i funzionari segnalano altri aumenti; Trump ha attaccato la decisione (ANSA). Wall Street ha però chiuso poco mossa: il rialzo era atteso.",
+                     "fonti":  [
+                                   2,
+                                   6,
+                                   0
+                               ]
+                 },
+                 {
+                     "titolo":  "TSMC e IA: la domanda di chip regge",
+                     "giudizio":  1,
+                     "perche":  "I ricavi di novembre di TSMC salgono del 63,5% annuo, a conferma della domanda di chip per l\u0027IA; l\u0027Asia ne beneficia stamattina.",
+                     "fonti":  [
+                                   11,
+                                   1
+                               ]
+                 },
+                 {
+                     "titolo":  "Nvidia: conti in ritardo e pressione legale",
+                     "giudizio":  -1,
+                     "perche":  "Nvidia ha depositato il rapporto trimestrale in ritardo, avvertendo di possibili cause e multe; Huang prende 1 dollaro di stipendio. Il FT scrive che neppure l\u0027IA è \u0027troppo grande per fallire\u0027.",
+                     "fonti":  [
+                                   9,
+                                   10
+                               ]
+                 },
+                 {
+                     "titolo":  "Software sotto pressione",
+                     "giudizio":  -1,
+                     "perche":  "Adobe scende per prospettive deboli e Microsoft ha avuto la peggior giornata da giugno: il settore software è in difficoltà.",
+                     "fonti":  [
+                                   12,
+                                   17
+                               ]
+                 },
+                 {
+                     "titolo":  "Crypto in paura estrema",
+                     "giudizio":  -2,
+                     "perche":  "Bitcoin intorno a 49.000 dollari, indice di paura a 5, e lo stop di Nscale a un centro dati da 45 miliardi ha pesato sui mercati rischiosi.",
+                     "fonti":  [
+                                   8,
+                                   15,
+                                   16
+                               ]
+                 },
+                 {
+                     "titolo":  "Case USA ai minimi dal 2010",
+                     "giudizio":  -1,
+                     "perche":  "Le vendite di case a novembre sono crollate ai minimi dal 2010 per inflazione e mutui cari (NYT): segnale di rallentamento.",
+                     "fonti":  [
+                                   14
+                               ]
+                 }
+             ],
+    "attenzione":  [
+                       {
+                           "titolo":  "Inflazione USA di oggi",
+                           "perche":  "Un dato più alto del previsto rafforzerebbe le scommesse su altri rialzi e peserebbe su azioni e obbligazioni lunghe."
+                       },
+                       {
+                           "titolo":  "Altri rialzi Fed nel 2027",
+                           "perche":  "Tassi più alti raffreddano l\u0027economia e il credito: Gundlach vede segnali di deterioramento."
+                       },
+                       {
+                           "titolo":  "Settore IA e software",
+                           "perche":  "Il caso Nvidia e i conti deboli del software possono pesare sui titoli che trainano i listini."
+                       },
+                       {
+                           "titolo":  "BCE del 17 dicembre",
+                           "perche":  "Un messaggio fermo sull\u0027inflazione potrebbe tenere alti i rendimenti europei."
+                       },
+                       {
+                           "titolo":  "Crypto e liquidità",
+                           "perche":  "Con la paura estrema, vendite forzate possono amplificare i cali."
+                       }
+                   ],
+    "idee":  [
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00B4L5Y983",
+                     "perche":  "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate."
+                 },
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00BK5BQT80",
+                     "perche":  "ETF sull\u0027intero mondo, adatto a un piano regolare senza puntare su un solo tema."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437018598",
+                     "perche":  "Titoli di Stato dell\u0027area euro: da comprare a rate con cautela."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437024729",
+                     "perche":  "Obbligazioni globali miste, più diversificate di un singolo Paese."
+                 },
+                 {
+                     "classe":  "Liquidità",
+                     "isin":  "FR0010510800",
+                     "perche":  "ETF monetario: segue i tassi a breve, utile come cuscinetto."
+                 },
+                 {
+                     "classe":  "Materie prime",
+                     "isin":  "IE00B4ND3602",
+                     "perche":  "Oro fisico: piccola quota come protezione, non come previsione."
+                 }
+             ],
+    "indicatori":  [
+                       {
+                           "nome":  "Treasury USA 10 anni",
+                           "valore":  "4,92%",
+                           "nota":  "Dato del 9/12 (prima 5,01%)"
+                       },
+                       {
+                           "nome":  "Treasury USA 2 anni",
+                           "valore":  "4,78%",
+                           "nota":  "Dato del 9/12 (prima 4,83%)"
+                       },
+                       {
+                           "nome":  "Petrolio WTI",
+                           "valore":  "82,01 dollari",
+                           "nota":  "Chiusura del 9/12, in calo (ANSA)"
+                       },
+                       {
+                           "nome":  "Paura/avidità crypto",
+                           "valore":  "5",
+                           "nota":  "Paura estrema (ieri 5)"
+                       },
+                       {
+                           "nome":  "Capitalizzazione crypto",
+                           "valore":  "circa 1.793 miliardi di dollari",
+                           "nota":  "-0,6% in 24 ore"
+                       },
+                       {
+                           "nome":  "Ricavi TSMC novembre",
+                           "valore":  "+63,5% annuo",
+                           "nota":  "Domanda di chip IA (Investing.com)"
+                       }
+                   ],
+    "fonti":  [
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Wall Street: US-Börsen schließen nach Zinserhöhung wenig verändert",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-nach-zinserhoehung-wenig-veraendert/100276328.html",
+                      "data":  "2026-12-09"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Nikkei, Yen, Kospi: Asiens Börsen legen nach Fed-Zinsschritt zu",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-kospi-asiens-boersen-legen-nach-fed-zinsschritt-zu/100276592.html",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "BBC",
+                      "titolo":  "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+                      "url":  "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+                      "data":  "2026-12-09"
+                  },
+                  {
+                      "testata":  "Financial Times",
+                      "titolo":  "US stocks set to fall as forecasts show more rate rises to come",
+                      "url":  "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "Analysis-Investors brace for growth risks as Fed signals more rate hikes",
+                      "url":  "https://www.investing.com/news/economy-news/analysisinvestors-brace-for-growth-risks-as-fed-signals-more-rate-hikes-5078209",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Il petrolio chiude in calo a New York a 82,01 dollari",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/09/il-petrolio-chiude-in-calo-a-new-york-a-8201-dollari_666ddbc4-5862-47c9-ba7f-c7a3491e1303.html",
+                      "data":  "2026-12-09"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "La Fed rialza i tassi. La furia di Trump: \u0027Vuole distruggere l\u0027economia\u0027",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi.-la-furia-di-trump-vuole-distruggere-leconomia_45b630df-d655-4ee5-840a-aca82da4e6b3.html",
+                      "data":  "2026-12-09"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "Gold is heading for its worst year since 2013 with market looking for a bottom",
+                      "url":  "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "CoinDesk",
+                      "titolo":  "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
+                      "url":  "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "Financial Times",
+                      "titolo":  "Jensen Huang was not too big to fail. Neither is the AI trade",
+                      "url":  "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "Bloomberg",
+                      "titolo":  "Nvidia Files Delayed 10-Q Report, Cuts Huang’s Salary to $1",
+                      "url":  "https://www.bloomberg.com/news/videos/2026-12-10/the-asia-trade-12-10-2026-video",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "TSMC’s November revenue jumps 63.5% y/y on AI demand",
+                      "url":  "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-5078208",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "MarketWatch",
+                      "titolo":  "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+                      "url":  "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+                      "url":  "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+                      "data":  "2026-12-09"
+                  },
+                  {
+                      "testata":  "New York Times",
+                      "titolo":  "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+                      "url":  "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+                      "data":  "2026-12-09"
+                  },
+                  {
+                      "testata":  "Seeking Alpha",
+                      "titolo":  "Nscale halts key West Virginia data center construction for Anthropic amid cash crunch",
+                      "url":  "https://seekingalpha.com/news/4681051-nscale-halts-key-west-virginia-data-center-construction-for-anthropic-amid-cash-crunch",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "A Wealth of Common Sense",
+                      "titolo":  "Animal Spirits: Is Bitcoin Really Dead This Time?",
+                      "url":  "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
+                      "data":  "2026-12-09"
+                  },
+                  {
+                      "testata":  "MarketWatch",
+                      "titolo":  "Microsoft’s stock just had its worst day since June. Here’s why.",
+                      "url":  "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16",
+                      "data":  "2026-12-09"
+                  }
+              ],
+    "limiti":  "Di molte testate ho letto solo titoli ed estratti (FT, Bloomberg, NYT, BBC, Investing.com, CoinDesk): articoli a pagamento o non aperti, quindi i dettagli sul rialzo della Fed e sulla reazione dei mercati vengono da titoli e feed. La ricerca web non ha restituito cronache di oggi di Milano ed Europa, né lo spread Btp-Bund di oggi, né il prezzo di oro e petrolio di oggi (uso il WTI di ieri). Il dato USA sull\u0027inflazione di oggi non è ancora noto."
+}
