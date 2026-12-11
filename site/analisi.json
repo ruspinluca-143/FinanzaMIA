@@ -1,1 +1,316 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-11T00:32:27","data":"2026-12-11","titolo":"Wall Street crolla dopo la Fed, inflazione al 3,7% e crypto nel panico","sintesi":"La Federal Reserve ha alzato i tassi di interesse indicando almeno altri due aumenti nel 2027, mentre l'inflazione statunitense si è attestata al 3,7%. Wall Street ha subito una pesante battuta d'arresto con perdite vicine al 3% per S&P 500 e Nasdaq, trascinando al ribasso anche le borse europee. Il comparto tecnologico è risultato il più colpito, complici anche le turbolenze legate a Nvidia e le audizioni al Congresso del suo CEO. Il mercato delle criptovalute registra vendite marcate con l'indice di paura fermo su livelli estremi a 5. Per i risparmiatori italiani con piani di accumulo la strategia migliore resta mantenere la calma senza farsi prendere dall'emotività.","umore":{"valore":-1,"etichetta":"Cauto"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Prudente","perche":"Le borse registrano forti ribassi: l'S&P 500 perde il 2,95%, il Nasdaq il 3,02% e Piazza Affari scivola dell'1,3%. Negli Stati Uniti tutti i settori chiudono in negativo, guidati dal crollo della tecnologia (-4,15%) e dei materiali (-3,92%).","mossa":"Continua i versamenti programmati del PAC globale ignorando le oscillazioni di breve termine.","fonti":[1,2,3,4]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Neutrale","perche":"I rendimenti dei titoli di Stato USA restano alti, con il decennale al 4,93% e il biennale al 4,78%. La prospettiva di ulteriori strette della Fed e i segnali di deterioramento del credito suggeriscono attenzione sulla duration.","mossa":"Privilegia strumenti governativi a breve o media scadenza per proteggere il capitale.","fonti":[5,3,6]},{"classe":"Liquidita","giudizio":1,"etichetta":"Favorevole","perche":"Con tassi d'interesse elevati e mercati azionari volatili, gli strumenti monetari offrono una remunerazione interessante a fronte di rischi contenuti. La posizione netta lunga sul dollaro nei futures tocca il 23,7%.","mossa":"Conserva la liquidità necessaria per le spese previste e come cuscinetto anti-volatilità.","fonti":[1,4]},{"classe":"Crypto","giudizio":-2,"etichetta":"Molto prudente","perche":"La capitalizzazione totale scende a 1749 miliardi di dollari con un calo del 7,15% in 24 ore. L'indice Fear & Greed resta schiacciato a 5, confermando una fase di paura estrema.","mossa":"Evita entrate affrettate in attesa che il quadro mostri segnali tangibili di stabilizzazione.","fonti":7},{"classe":"Materie prime","giudizio":-1,"etichetta":"Prudente","perche":"L'oro ha perso il 16,4% nei primi undici mesi del 2026, avviandosi al peggior anno dal 2013 sotto il peso dei tassi alti. Sul petrolio WTI le posizioni dei grandi operatori sui futures mostrano un saldo netto negativo (-1,8%).","mossa":"Limita l'esposizione alle materie prime a una quota marginale del portafoglio complessivo.","fonti":8}],"temi":[{"titolo":"Stretta della Fed e inflazione USA","giudizio":-1,"perche":"L'aumento dei tassi di 25 punti base unito all'inflazione ferma al 3,7% spinge la banca centrale a prospettare almeno altri due rialzi nel 2027, inasprendo le condizioni finanziarie.","fonti":[5,3,9,10]},{"titolo":"Turbolenze nel settore tecnologico","giudizio":-1,"perche":"L'indice settoriale Tech crolla del 4,15%, appesantito dalle indagini su presunto spionaggio che coinvolgono Nvidia e dal rallentamento dei progetti legati all'intelligenza artificiale.","fonti":[11,12,13,14]},{"titolo":"Paura estrema nel settore crypto","giudizio":-2,"perche":"Il mercato subisce vendite pesanti con perdita di capitalizzazione del 7,15% su base giornaliera e un sentiment di mercato congelato al minimo storico.","fonti":7}],"attenzione":[{"titolo":"Proiezioni di rialzo tassi nel 2027","perche":"La Federal Reserve prevede un percorso restrittivo prolungato, aumentando i costi di finanziamento per le imprese e alimentando timori sul credito."},{"titolo":"Incertezze sulla catena dei chip AI","perche":"Le vicende regolatorie e politiche attorno ai chip avanzati di Nvidia generano nervosismo e vendite diffuse su tutto il comparto tecnologico."}],"idee":[{"classe":"Monetario","isin":"LU0290358497","perche":"Strumento utile per parcheggiare la liquidità di riserva traendo beneficio dagli attuali tassi monetari elevati in euro."},{"classe":"Azioni","isin":"IE00B4L5Y983","perche":"ETF azionario globale adatto a proseguire un piano di accumulo ben diversificato, sfruttando le giornate di ribasso senza cercare il market timing."}],"indicatori":[{"nome":"Tasso US 10 anni","valore":"4.93%","nota":"In leggera risalita rispetto al 4.92% precedente"},{"nome":"Inflazione USA (CPI)","valore":"3.7%","nota":"Dato annuale a novembre, core al 2.9%"},{"nome":"Settore Tecnologia USA (XLK)","valore":"-4.15%","nota":"Peggior settore della seduta americana"},{"nome":"Fear & Greed Crypto","valore":"5","nota":"Fermo su Extreme Fear"},{"nome":"Variazione 24h Crypto","valore":"-7.15%","nota":"Cap totale scesa a 1749 miliardi di dollari"}],"fonti":[{"testata":"ANSA","titolo":"Borsa: Milano scivola con l'Europa e Wall street, pesano Ai e inflazione Usa","url":"https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-milano-scivola-con-leuropa-e-wall-street-pesano-ai-e-inflazione-usa_1d8d7dcc-5d91-464f-8699-e4a9becf563f.html","data":"2026-12-10"},{"testata":"Money.it","titolo":"Wall Street chiude in forte calo: il Dow Jones perde 1.610 punti, S&P 500 e Nasdaq quasi -3%","url":"https://www.money.it/wall-street-chiusura-10-dicembre-2026-dow-jones-sp500-nasdaq-fed-ai","data":""},{"testata":"Wall Street Italia","titolo":"Wall Street in calo dopo la stretta Fed: Dow Jones cede l’1,06%","url":"https://www.wallstreetitalia.com/news/wall-street-in-calo-dopo-la-stretta-fed-dow-jones-cede-l106/","data":"2026-12-10"},{"testata":"Financial Times","titolo":"Stocks slide and dollar surges after Fed signals further rate rises","url":"https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1","data":"2026-12-10"},{"testata":"la Repubblica","titolo":"Il dollaro non riesce a consolidare i recenti forti rialzi dopo le indicazioni restrittive della Fed","url":"https://www.repubblica.it/economia/rapporti/obiettivo-capitale/mercati/2026/12/10/news/il_dollaro_non_riesce_a_consolidare_i_recenti_forti_rialzi_dopo_le_indicazioni_restrittive_della_fed-425786404/?rss","data":"2026-12-10"},{"testata":"CNBC","titolo":"DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead","url":"https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html","data":"2026-12-09"},{"testata":"Financial Times","titolo":"Keeping up with the Kwarteng","url":"https://www.ft.com/content/93b5abd9-66db-4515-a4a5-657b0790e313","data":"2026-12-10"},{"testata":"Wall Street Italia","titolo":"Oro, il 2026 è l’anno peggiore dal 2013: prezzi in calo, ma il mercato guarda già al recupero","url":"https://www.wallstreetitalia.com/oro-il-2026-e-lanno-peggiore-dal-2013-prezzi-in-calo-ma-il-mercato-guarda-gia-al-recupero/","data":"2026-12-10"},{"testata":"Wall Street Italia","titolo":"Usa, l’inflazione accelera: a novembre il dato core tocca il 2,9% annuo","url":"https://www.wallstreetitalia.com/news/usa-linflazione-accelera-a-novembre-il-dato-core-tocca-il-29-annuo/","data":"2026-12-10"},{"testata":"CNBC","titolo":"Here are the five key takeaways from the Fed rate decision and Warsh's press conference","url":"https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html","data":"2026-12-09"},{"testata":"Il Sole 24 Ore","titolo":"Nvidia, il ceo Huang di nuovo sotto torchio per la sexy story e lo spionaggio","url":"https://www.ilsole24ore.com/art/nvidia-ceo-huang-nuovo-sotto-torchio-la-sexy-story-e-spionaggio-AJyUz8cC","data":"2026-12-05"},{"testata":"la Repubblica","titolo":"Nvidia, il mea culpa di Huang al Congresso Usa: “Ho sbagliato ma ora più controlli sui chip”","url":"https://www.repubblica.it/economia/2026/12/10/news/nvidia_audizione_huang_congresso_usa_controlli_chip_spia_alice-425786827/?rss","data":"2026-12-10"},{"testata":"Money.it","titolo":"Alphabet cede oltre il 3%: pesano la Fed, l'inflazione e lo stop di Nscale al data center per Anthropic","url":"https://www.money.it/alphabet-cede-fed-inflazione-stop-nscale-data-center-anthropic-10-12-2026","data":""},{"testata":"BBC Business","titolo":"Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal","url":"https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss","data":"2026-12-10"}],"limiti":"Non sono presenti dati analitici sull'andamento dei titoli di Stato dell'area euro (BTP e Bund) né sui tassi ufficiali della BCE. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+    "app":  "finanze-analisi",
+    "versione":  1,
+    "generato":  "2026-12-11T10:08:12+01:00",
+    "data":  "2026-12-11",
+    "titolo":  "Vendite pesanti su tecnologia e IA: Borse in forte calo, petrolio e crypto in discesa, obbligazioni e dollaro in rialzo",
+    "sintesi":  "Dopo il rialzo dei tassi della Fed e i timori sul finanziamento dell\u0027intelligenza artificiale, Wall Street ha chiuso ieri in forte calo (tecnologia oltre -4%) e stamattina Asia ed Europa seguono: Milano apre a -1,9%. Il dato USA sull\u0027inflazione di novembre è risultato in calo, ma non è bastato a calmare i mercati. Il petrolio scende, i capitali si spostano sui titoli di Stato. Con calma: niente decisioni di pancia, acquisti graduali e cuscinetto di liquidità.",
+    "umore":  {
+                  "valore":  -2,
+                  "etichetta":  "Cauto, mercati sotto stress"
+              },
+    "classi":  [
+                   {
+                       "classe":  "Azioni",
+                       "giudizio":  -2,
+                       "etichetta":  "Vendite diffuse",
+                       "perche":  "Ieri a Wall Street tutti gli undici settori sono scesi, con tecnologia a -4,15%, materiali a -3,9% e industriali a -3,6% (NYT: titoli in calo per timori su inflazione e rallentamento dell\u0027IA). Stamattina l\u0027Asia chiude in netto calo e Milano apre a -1,92% (ANSA); Nvidia ha perso quasi 1.000 miliardi di capitalizzazione dal ritorno di Huang (MarketWatch) e Barclays vede altro ribasso azionario. Giudizio sceso da -1 a -2 perché il calo è generalizzato. Caso contrario: dopo cali così rapidi i rimbalzi tecnici sono frequenti e l\u0027inflazione di novembre è scesa.",
+                       "mossa":  "Niente vendite di panico né acquisti d\u0027impulso: se investi, fallo a rate piccole su ETF globali diversificati.",
+                       "fonti":  [
+                                     0,
+                                     1,
+                                     5,
+                                     10,
+                                     12
+                                 ]
+                   },
+                   {
+                       "classe":  "Obbligazioni",
+                       "giudizio":  0,
+                       "etichetta":  "Rifugio, ma tassi alti",
+                       "perche":  "Gli investitori si spostano sui titoli di Stato e i prezzi salgono (Investing.com, Bloomberg). Gli ultimi rendimenti USA disponibili (10/12): 2 anni 4,78%, 10 anni 4,93%, 30 anni 5,30%. Lo spread Btp-Bund apre a 103 punti, in lieve rialzo (ANSA). Giudizio invariato a 0. Caso contrario: la Fed segnala altri rialzi nel 2027, che penalizzerebbero le scadenze lunghe.",
+                       "mossa":  "Preferisci scadenze brevi e medie e aggiungi con calma.",
+                       "fonti":  [
+                                     3,
+                                     6,
+                                     11
+                                 ]
+                   },
+                   {
+                       "classe":  "Crypto",
+                       "giudizio":  -2,
+                       "etichetta":  "Paura estrema",
+                       "perche":  "Il bitcoin cede quasi il 5% a circa 46.700 dollari insieme ai titoli tecnologici asiatici (CoinDesk). Capitalizzazione totale circa 1.728 miliardi di dollari (-4,6% in 24 ore) e indice paura/avidità a 5, Paura estrema. Giudizio invariato a -2. Caso contrario: con paura estrema si formano spesso minimi tecnici e i rimbalzi possono essere violenti.",
+                       "mossa":  "Non rincorrere i cali; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
+                       "fonti":  [
+                                     9
+                                 ]
+                   },
+                   {
+                       "classe":  "Materie prime",
+                       "giudizio":  -1,
+                       "etichetta":  "Petrolio e oro in calo",
+                       "perche":  "Il petrolio WTI scende sotto 80 dollari e il Brent sotto 90 (ANSA, Il Sole 24 Ore), anche dopo il voto della Camera USA per frenare la guerra con l\u0027Iran; il gas scende a 76,67 euro al megawattora. L\u0027oro è in calo a circa 3.663 dollari. Giudizio sceso da 0 a -1 per il calo diffuso. Caso contrario: le tensioni nel Golfo possono far risalire in fretta energia e petrolio, e l\u0027oro tende a recuperare nelle fasi di paura.",
+                       "mossa":  "Oro solo come piccola quota di protezione, senza aspettarsi rialzi rapidi.",
+                       "fonti":  [
+                                     7,
+                                     8,
+                                     13,
+                                     14
+                                 ]
+                   },
+                   {
+                       "classe":  "Liquidità",
+                       "giudizio":  1,
+                       "etichetta":  "Cuscinetto prezioso",
+                       "perche":  "Con Borse volatili e tassi ancora alti, la liquidità rende e permette di non vendere in perdita. La BCE decide il 17 dicembre. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d\u0027acquisto se l\u0027inflazione resta alta.",
+                       "mossa":  "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+                       "fonti":  [
+                                     1,
+                                     2
+                                 ]
+                   }
+               ],
+    "temi":  [
+                 {
+                     "titolo":  "Timori sul finanziamento dell\u0027IA",
+                     "giudizio":  -2,
+                     "perche":  "Le Borse scendono per dubbi su come verranno finanziati gli investimenti in IA (Investing.com, Bloomberg); l\u0027Asia ha chiuso in netto calo.",
+                     "fonti":  [
+                                   3,
+                                   11
+                               ]
+                 },
+                 {
+                     "titolo":  "Nvidia sotto pressione",
+                     "giudizio":  -1,
+                     "perche":  "Nvidia ha cancellato i guadagni dal ritorno di Huang, quasi 1.000 miliardi persi in capitalizzazione (MarketWatch, NYT); Huang è di nuovo davanti al Congresso sul contrabbando di chip.",
+                     "fonti":  [
+                                   12
+                               ]
+                 },
+                 {
+                     "titolo":  "Inflazione USA in calo, ma diffusa",
+                     "giudizio":  0,
+                     "perche":  "Il NYT titola che l\u0027inflazione di novembre è scesa ma gli aumenti dei prezzi restano diffusi; i mercati hanno comunque temuto altri rialzi dei tassi (FT).",
+                     "fonti":  [
+                                   1,
+                                   2
+                               ]
+                 },
+                 {
+                     "titolo":  "Petrolio in calo, voto USA sull\u0027Iran",
+                     "giudizio":  0,
+                     "perche":  "La Camera USA ha avanzato una risoluzione per fermare la guerra con l\u0027Iran e il petrolio scende sotto 80 dollari (WTI).",
+                     "fonti":  [
+                                   13,
+                                   14,
+                                   8
+                               ]
+                 },
+                 {
+                     "titolo":  "Europa pesante, Milano -1,9% all\u0027apertura",
+                     "giudizio":  -1,
+                     "perche":  "Le Borse europee seguono Wall Street; il Dax è sotto pressione (Handelsblatt), lo spread Btp-Bund sale appena a 103 punti.",
+                     "fonti":  [
+                                   4,
+                                   5,
+                                   6,
+                                   15
+                               ]
+                 },
+                 {
+                     "titolo":  "Barclays: ancora niente rally di Natale",
+                     "giudizio":  -1,
+                     "perche":  "Barclays segnala altro ribasso possibile per le azioni, con la difesa unico punto luminoso.",
+                     "fonti":  [
+                                   10
+                               ]
+                 }
+             ],
+    "attenzione":  [
+                       {
+                           "titolo":  "Altri cali sulla tecnologia",
+                           "perche":  "Il settore pesa molto sugli indici mondiali: ulteriori vendite su IA e chip si trasmetterebbero a tutti gli ETF azionari globali."
+                       },
+                       {
+                           "titolo":  "Tassi ancora in salita",
+                           "perche":  "La Fed ha rialzato i tassi e indica altri aumenti nel 2027: rendimenti alti penalizzano azioni e obbligazioni lunghe."
+                       },
+                       {
+                           "titolo":  "BCE del 17 dicembre",
+                           "perche":  "Un messaggio fermo sull\u0027inflazione potrebbe tenere alti i rendimenti europei."
+                       },
+                       {
+                           "titolo":  "Vendite forzate sulle crypto",
+                           "perche":  "Con la paura estrema, le liquidazioni di posizioni possono amplificare i cali."
+                       },
+                       {
+                           "titolo":  "Tensioni Iran e shutdown USA",
+                           "perche":  "Il rischio di blocco del governo USA e le tensioni nel Golfo aggiungono incertezza."
+                       }
+                   ],
+    "idee":  [
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00B4L5Y983",
+                     "perche":  "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate, utile nei momenti di calo."
+                 },
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00BK5BQT80",
+                     "perche":  "ETF sull\u0027intero mondo, adatto a un piano regolare senza puntare su un solo tema."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437018598",
+                     "perche":  "Titoli di Stato dell\u0027area euro: da comprare a rate con cautela."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437024729",
+                     "perche":  "Obbligazioni globali miste, più diversificate di un singolo Paese."
+                 },
+                 {
+                     "classe":  "Liquidità",
+                     "isin":  "FR0010510800",
+                     "perche":  "ETF monetario: segue i tassi a breve, utile come cuscinetto."
+                 },
+                 {
+                     "classe":  "Materie prime",
+                     "isin":  "IE00B4ND3602",
+                     "perche":  "Oro fisico: piccola quota come protezione, non come previsione."
+                 }
+             ],
+    "indicatori":  [
+                       {
+                           "nome":  "Treasury USA 10 anni",
+                           "valore":  "4,93%",
+                           "nota":  "Dato del 10/12 (prima 4,92%)"
+                       },
+                       {
+                           "nome":  "Treasury USA 2 anni",
+                           "valore":  "4,78%",
+                           "nota":  "Dato del 10/12, invariato"
+                       },
+                       {
+                           "nome":  "Spread Btp-Bund",
+                           "valore":  "103 punti",
+                           "nota":  "Apertura dell\u002711/12 (ANSA)"
+                       },
+                       {
+                           "nome":  "Bitcoin",
+                           "valore":  "circa 46.700 dollari",
+                           "nota":  "Quasi -5% (CoinDesk)"
+                       },
+                       {
+                           "nome":  "Paura/avidità crypto",
+                           "valore":  "5",
+                           "nota":  "Paura estrema (ieri 5)"
+                       },
+                       {
+                           "nome":  "Settore tecnologico USA",
+                           "valore":  "-4,15%",
+                           "nota":  "Variazione giornaliera (XLK), il peggiore degli 11 settori"
+                       }
+                   ],
+    "fonti":  [
+                  {
+                      "testata":  "New York Times",
+                      "titolo":  "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+                      "url":  "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "New York Times",
+                      "titolo":  "Inflation Eased in November, but Price Increases Remain Widespread",
+                      "url":  "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "Financial Times",
+                      "titolo":  "Stock markets and oil fall on fears of further US rate rises",
+                      "url":  "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "Stocks slide on AI financing worries, boosting US bonds",
+                      "url":  "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "Il Sole 24 Ore",
+                      "titolo":  "Borse, Europa pesante in scia a crollo Wall Street. Giù il petrolio",
+                      "url":  "https://www.ilsole24ore.com/art/petrolio-crollano-prezzi-brent-scende-sotto-soglia-90-dollari-AJmCfmiC",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Borsa: Milano apre in calo dell\u00271,92%",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-milano-apre-in-calo-dell192_9c27d6d1-b271-4d74-a0b1-38c068e6ec3a.html",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Lo spread tra Btp e Bund apre in rialzo a 103 punti",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/11/lo-spread-tra-btp-e-bund-apre-in-rialzo-a-103-punti_9f52fc22-0c4e-48d0-b181-604c0a4a3913.html",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Prezzo oro in calo, Spot scambiato a 3.663 dollari",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/11/prezzo-oro-in-calo-spot-scambiato-a-3.663-dollari_79d1870e-8f7e-4624-b6e8-5883f39374a0.html",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Prezzo petrolio in deciso calo, Wti scambiato sotto gli 80 dollari",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/11/prezzo-petrolio-in-deciso-calo-wti-scambiato-sotto-gli-80-dollari_d59a3bdc-65f8-40d5-8474-a030352b5aa6.html",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "CoinDesk",
+                      "titolo":  "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+                      "url":  "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "No Santa rally yet: Barclays flags more equity downside, defence bright spot",
+                      "url":  "https://www.investing.com/news/stock-market-news/no-santa-rally-yet-barclays-flags-more-equity-downside-defence-bright-spot-5081244",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "Bloomberg",
+                      "titolo":  "Asian Stocks Hit Hard as AI Financing Risks Shake Markets",
+                      "url":  "https://www.bloomberg.com/news/videos/2026-12-11/insight-with-haslinda-amin-12-11-2026-video",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "MarketWatch",
+                      "titolo":  "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u0027s return",
+                      "url":  "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4",
+                      "data":  "2026-12-10"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+                      "url":  "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "U.S. House advances resolution to halt Iran war as government shutdown looms",
+                      "url":  "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+                      "data":  "2026-12-11"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Dax aktuell: Verluste an der Wall Street drücken den Dax",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-verluste-an-der-wall-street-druecken-den-dax/100277000.html",
+                      "data":  "2026-12-11"
+                  }
+              ],
+    "limiti":  "Ho letto solo titoli ed estratti dai feed (FT, Bloomberg, NYT, Investing.com, CoinDesk sono spesso a pagamento o non aperti): i dettagli su dati di inflazione, livelli degli indici di chiusura e motivi del calo vengono da titoli. Non ho potuto leggere gli articoli completi, né avere la chiusura di Borse europee e Milano di oggi, né il valore preciso del dato di inflazione USA. Il VIX non e\u0027 disponibile."
+}
