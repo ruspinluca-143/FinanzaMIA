@@ -83,6 +83,7 @@
     {"nome":"Leonardo SpA","classe":"Azioni","fonte":"onvista","id":"IT0003856405","tipo":"STOCK","onvista":"12547456"},
     {"nome":"Vanguard FTSE All-World UCITS ETF USD Acc (VWCE)","classe":"Azioni","fonte":"borsa_italiana","id":"IE00BK5BQT80","tipo":"etf"},
     {"nome":"Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Dist (VGWD)","classe":"Azioni","fonte":"borsa_italiana","id":"IE00B8GKDB10","tipo":"etf"},
-    {"nome":"Stellantis","classe":"Azioni","fonte":"onvista","id":"NL00150001Q9","tipo":"STOCK","onvista":"86200"}
+    {"nome":"Stellantis","classe":"Azioni","fonte":"onvista","id":"NL00150001Q9","tipo":"STOCK","onvista":"86200"},
+    {"nome":"Ferrari","classe":"Azioni","fonte":"onvista","id":"NL0011585146","tipo":"STOCK","onvista":"98576230"}
   ]
 }
