@@ -1,1 +1,300 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-14T02:22:10","data":"2026-12-14","titolo":"Pressione sui mercati tra timori di rialzi dei tassi e crollo dell'energia","sintesi":"I mercati azionari affrontano una fase complessa a causa dell'atteggiamento restrittivo delle banche centrali, con la BCE pronta a un nuovo rialzo di 25 punti base e la Fed orientata a ulteriori strette monetarie. I rendimenti obbligazionari americani restano elevati, con il decennale al 4,88% e il biennale al 4,74%, riflettendo aspettative di tassi alti a lungo. Il settore energetico segna una forte flessione giornaliera (-4,81%), mentre il greggio WTI vede posizioni nette corte tra i grandi investitori. Il comparto delle criptovalute resta depresso con una capitalizzazione scesa del 4,41% nelle 24 ore e un indice di paura a quota 6, livello di paura estrema. Per i risparmiatori con piani di accumulo, mantenere un approccio disciplinato e privilegiare la liquidità remunerata o l'azionario globale diversificato rappresenta la scelta più equilibrata.","umore":{"valore":-1,"etichetta":"Prudente"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Prudente","perche":"I listini globali risentono delle prospettive di nuovi rialzi da parte della BCE e della Fed falco [3, 8]. Sul fronte dei derivati, i grandi operatori mantengono un netto negativo sullo S&P 500 pari a -68.495 contratti (-3,2% dell'open interest). A livello settoriale si registrano forti dispersioni negli USA, con l'energia a -4,81% e le utility a -2,50%, a fronte di un rimbalzo parziale dei tecnologici a +1,21%.","mossa":"Mantenere i piani di accumulo su indici globali ben diversificati senza anticipare ingressi straordinari.","fonti":[1,2]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Neutrale","perche":"I rendimenti dei titoli di Stato USA restano alti, con il biennale al 4,74% e il decennale al 4,88%, con uno spread 2-10 anni a 0,14. Tra i grandi operatori prevale il pessimismo sui bond USA decennali, con un posizionamento netto di -826.190 contratti (-13,1% dell'open interest). La BCE si appresta a un rialzo di 25 punti base [3], limitando i guadagni in conto capitale.","mossa":"Privilegiare scadenze a breve o media durata per beneficiare di cedole elevate riducendo la sensibilita ai tassi.","fonti":[1,3]},{"classe":"Liquidita","giudizio":1,"etichetta":"Favorevole","perche":"Le condizioni monetarie restrittive garantiscono tassi a breve termine ancora molto interessanti. Gli strumenti monetari e i conti di deposito offrono rendimenti competitivi a fronte di una volatilità di mercato persistente. Tenere una quota liquida protegge il portafoglio in vista delle imminenti riunioni di BCE e Fed [3, 18].","mossa":"Parcheggiare la liquidita in strumenti monetari in euro in attesa di maggiore chiarezza sui tassi.","fonti":[1,4,5]},{"classe":"Crypto","giudizio":-2,"etichetta":"Molto prudente","perche":"Il sentiment sul comparto crypto e' in profonda contrazione, con l'indice di paura e avidita sceso a 6, classificato come Extreme Fear. Nelle ultime 24 ore la capitalizzazione complessiva e diminuita del 4,41% a 1.735 miliardi di dollari. Sui futures del Bitcoin le posizioni dei grandi investitori sono nette corte (-226 contratti), mentre cresce l'attenzione normativa sull'uso di stablecoin [57].","mossa":"Evitare nuove esposizioni e mantenere massima cautela su asset ad alta volatilita.","fonti":6},{"classe":"Materie prime","giudizio":-1,"etichetta":"Prudente","perche":"I prezzi energetici restano deboli, con il gas in calo a 75,75 euro/MWh e il petrolio in sofferenza nonostante le tensioni in Medio Oriente [8, 47]. Il posizionamento sui futures del greggio WTI mostra un saldo netto negativo di -24.903 contratti. Di contro, l'oro continua a beneficiare di acquisti difensivi, con posizioni lunghe nette pari al 45,5% dell'open interest.","mossa":"Evitare sovraponderazioni su commodity cicliche ed energetiche, mantenendo al limite una modesta quota in oro.","fonti":[2,7,8]}],"temi":[{"titolo":"Rialzi dei tassi centrali in arrivo","giudizio":-1,"perche":"La BCE prepara un rialzo di 25 punti base e la Fed mantiene un'impostazione rigida sui tassi a causa dell'inflazione legata a boom AI e servizi [3, 4, 73].","fonti":[1,9,10]},{"titolo":"Pressione sul comparto energetico","giudizio":-1,"perche":"Il settore energia USA ha perso il 4,81% in una seduta e il petrolio frena sui timori legati alla domanda globale nonostante le rotte a rischio [8, 47].","fonti":[2,7]},{"titolo":"Cibericurezza e rischi informatici","giudizio":-1,"perche":"Numerosi attacchi hacker hanno colpito societa aeree come Ryanair e Jet2 con il furto di dati di centinaia di migliaia di passeggeri e aziende industriali [14, 21, 69].","fonti":[11,12,13]}],"attenzione":[{"titolo":"Decisione sui tassi BCE del 17 dicembre","perche":"L'istituto di Francoforte decidera il nuovo livello del costo del denaro con un probabile incremento di 25 punti base [3, 18]."},{"titolo":"Scadenze fiscali italiane imminenti","perche":"Il 15 e il 16 dicembre scadono i termini per l'adesione alla rottamazione delle cartelle e il saldo dell'Imu [2, 5]."}],"idee":[{"classe":"Liquidita","isin":"LU0290358497","perche":"Consente di sfruttare i rendimenti a breve termine del mercato monetario dell'area euro a rischio contenutissimo."},{"classe":"Azioni","isin":"IE00BK5BQT80","perche":"Garantisce un'ampia diversificazione globale azionaria ideale per proseguire i versamenti periodici del PAC senza speculazioni."}],"indicatori":[{"nome":"Rendimento Treasury USA 10 anni","valore":"4.88%","nota":"In calo rispetto al 4.93% precedente, ma ancora su livelli elevati."},{"nome":"Spread tassi USA 2-10 anni","valore":"0.14","nota":"Curva leggermente positiva con biennale al 4.74%."},{"nome":"Crypto Fear and Greed Index","valore":"6","nota":"Condizione di estrema paura (Extreme Fear), ieri a quota 7."},{"nome":"Variazione giornaliera settore Energia USA (XLE)","valore":"-4.81%","nota":"Peggior settore dell'indice azionario statunitense."},{"nome":"Posizioni nette futures Oro","valore":"160260 contratti","nota":"Forte propensione rialzista pari al 45.5% dell'open interest."}],"fonti":[{"testata":"ANSA","titolo":">>>ANSA/ La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027","url":"https://www.ansa.it/sito/notizie/economia/2026/12/13/ansa-la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del_6a1213cf-c5d8-4747-9c1b-84002175feff.html","data":"2026-12-13"},{"testata":"Il Sole 24 Ore","titolo":"Borse, Europa in rosso nella settimana della Fed. Milano (-1,3%) limita danni con la difesa. WS contrastata","url":"https://www.ilsole24ore.com/art/petrolio-crollano-prezzi-brent-scende-sotto-soglia-90-dollari-AJmCfmiC","data":"2026-12-11"},{"testata":"CNBC","titolo":"'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility","url":"https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html","data":"2026-12-12"},{"testata":"la Repubblica","titolo":"Manovra verso la stretta finale. Occhi puntati su G20 e banche centrali","url":"https://www.repubblica.it/economia/2026/12/13/news/manovra_verso_la_stretta_finale_faro_su_g20_e_banche_centrali-425792217/?rss","data":"2026-12-13"},{"testata":"Wall Street Italia","titolo":"Scalable Capital lancia in Italia il conto deposito vincolato: fino al 4,50% annuo","url":"https://www.wallstreetitalia.com/news/scalable-capital-lancia-in-italia-il-conto-deposito-vincolato-fino-al-450-annuo/","data":"2026-12-11"},{"testata":"Financial Times","titolo":"Kremlin-backed fintech laundered $10bn using Tether","url":"https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1","data":"2026-12-13"},{"testata":"Wall Street Italia","titolo":"Petrolio e gas in calo nonostante le tensioni in Medio Oriente: cosa frena i prezzi","url":"https://www.wallstreetitalia.com/petrolio-e-gas-in-calo-nonostante-le-tensioni-in-medio-oriente-cosa-frena-i-prezzi/","data":"2026-12-11"},{"testata":"Financial Times","titolo":"Iran expands attacks to throttle Gulf oil exports","url":"https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1","data":"2026-12-12"},{"testata":"ANSA","titolo":"La Bce prepara un altro rialzo dei tassi e guarda al 'rebus' del 2027","url":"https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html","data":"2026-12-13"},{"testata":"CNBC","titolo":"Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes","url":"https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html","data":"2026-12-11"},{"testata":"Il Sole 24 Ore","titolo":"LG, attacco hacker alla divisione che produce le batterie per Tesla e GM","url":"https://www.ilsole24ore.com/art/lg-attacco-hacker-divisione-che-produce-batterie-tesla-e-gm-AJx6NGeC","data":"2026-12-07"},{"testata":"la Repubblica","titolo":"Voli di Natale vittime degli hacker. Nel mirino Ryanair, Jet2, Wizz Air, Lot e lo scalo di Singapore","url":"https://www.repubblica.it/economia/2026/12/13/news/voli_di_natale_vittime_degli_hacker_nel_mirino_ryanair_jet2_wizz_air_lot_e_lo_scalo_di_singapore-425792110/?rss","data":"2026-12-13"},{"testata":"BBC Business","titolo":"Ryanair and Jet2 hit by data breach on 575,000 passengers","url":"https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss","data":"2026-12-12"}],"limiti":"Non e stato possibile consultare gli articoli del Corriere della Sera poiche riferiti a dati storici del 2024 non pertinenti con la data corrente del 2026. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+  "app": "finanze-analisi",
+  "versione": 1,
+  "generato": "2026-12-14T09:16:46+01:00",
+  "data": "2026-12-14",
+  "titolo": "Rimbalzo cauto: tecnologia in recupero e petrolio in calo, ma tassi in salita (Fed, BCE, Bank of England) e crypto in paura estrema",
+  "sintesi": "Dopo le vendite di giovedì, venerdì Wall Street ha recuperato: tecnologia e comunicazioni in rialzo, energia in forte calo con il petrolio sotto 80 dollari. Stamattina le Borse asiatiche rimbalzano e il Financial Times parla di speranze per un rally di Natale. Restano però il peso dei tassi (la Fed discute altri rialzi, la BCE ne prepara uno giovedì 17), le tensioni con l'Iran e l'attesa per l'incontro Trump-Xi. Con calma: nessuna fretta, acquisti graduali e un cuscinetto di liquidità.",
+  "umore": {
+    "valore": -1,
+    "etichetta": "Cauto, rimbalzo fragile"
+  },
+  "classi": [
+    {
+      "classe": "Azioni",
+      "giudizio": -1,
+      "etichetta": "Rimbalzo fragile",
+      "perche": "Venerdì la tecnologia USA ha guadagnato +1,21% e le comunicazioni +1,32%, mentre energia (-4,81%) e utility (-2,5%) hanno ceduto; stamattina l'Asia rimbalza (Seeking Alpha) e il FT riporta speranze di un rally di Natale. Ma un analista invita Nvidia a tagliare le stime per aiutare il settore chip a trovare un minimo, e Janus Henderson avverte di un possibile rallentamento della crescita. Giudizio migliorato da -2 a -1 solo perché il calo si è fermato, non perché il quadro sia cambiato. Caso contrario: se il rimbalzo regge e la BCE non sorprende, dicembre potrebbe chiudere in recupero.",
+      "mossa": "Niente acquisti d'impulso né vendite di panico: se investi, a rate piccole su ETF globali diversificati.",
+      "fonti": [
+        0,
+        2,
+        3,
+        11
+      ]
+    },
+    {
+      "classe": "Obbligazioni",
+      "giudizio": 0,
+      "etichetta": "Tassi ancora alti",
+      "perche": "I rendimenti USA di venerdì: 2 anni 4,74%, 10 anni 4,88%, 30 anni 5,26%, un poco più bassi di giovedì (4,78% e 4,93%). Lo spread Btp-Bund era a circa 104 punti venerdì con Bund al 3,12% e Btp al 4,16% (QuiFinanza). Fed, BCE e Bank of England sono orientate a rialzi e Gundlach vede segnali di deterioramento del credito. Giudizio invariato a 0. Caso contrario: se l'inflazione cala, i rendimenti attuali diventano interessanti e i prezzi possono salire.",
+      "mossa": "Preferisci scadenze brevi e medie, aggiungendo con calma.",
+      "fonti": [
+        1,
+        4,
+        5,
+        9,
+        13
+      ]
+    },
+    {
+      "classe": "Crypto",
+      "giudizio": -2,
+      "etichetta": "Paura estrema",
+      "perche": "La capitalizzazione totale è circa 1.736 miliardi di dollari (-5,5% in 24 ore) e l'indice paura/avidità è a 6 su 100, Paura estrema (ieri 7). Un analista citato da CoinDesk sostiene che le vendite forzate siano finite, ma è un'opinione, non un dato. Giudizio invariato a -2. Caso contrario: con la paura così estrema si formano spesso minimi e i rimbalzi possono essere rapidi.",
+      "mossa": "Non rincorrere i cali; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
+      "fonti": [
+        6
+      ]
+    },
+    {
+      "classe": "Materie prime",
+      "giudizio": -1,
+      "etichetta": "Petrolio in calo, tensioni",
+      "perche": "L'energia è stata il settore peggiore venerdì (-4,81%) con il petrolio sotto 80 dollari, ma Trump dice che gli USA potrebbero passare all'offensiva contro l'Iran (CNBC): il rischio di rimbalzo è reale. I grandi operatori sono molto posizionati al rialzo sull'oro (netto +45% dell'interesse aperto all'8/12) e le terre rare sono al centro dell'incontro Trump-Xi (NYT). Giudizio invariato a -1. Caso contrario: uno scontro nel Golfo può far salire in fretta petrolio e oro.",
+      "mossa": "Oro solo come piccola quota di protezione, senza aspettarsi rialzi rapidi.",
+      "fonti": [
+        7,
+        8
+      ]
+    },
+    {
+      "classe": "Liquidità",
+      "giudizio": 1,
+      "etichetta": "Cuscinetto prezioso",
+      "perche": "Con i rialzi dei tassi in corso, la liquidità rende e permette di non vendere in perdita nei momenti di calo. Giovedì 17 dicembre la BCE decide sui tassi. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d'acquisto se l'inflazione resta alta.",
+      "mossa": "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+      "fonti": [
+        1,
+        4
+      ]
+    }
+  ],
+  "temi": [
+    {
+      "titolo": "Rimbalzo tecnologico dopo la caduta",
+      "giudizio": 0,
+      "perche": "Venerdì tecnologia +1,21% e comunicazioni +1,32%; stamattina l'Asia sale su tecnologia e petrolio più basso (Seeking Alpha). Il FT titola sulla speranza di un rally di Natale.",
+      "fonti": [
+        0,
+        2
+      ]
+    },
+    {
+      "titolo": "Chip e Nvidia: attese da ridimensionare",
+      "giudizio": -1,
+      "perche": "Un analista di Klay Group suggerisce che Nvidia tagli la guidance per aiutare il settore a trovare un minimo, mentre altri riducono le stime sugli utili.",
+      "fonti": [
+        3
+      ]
+    },
+    {
+      "titolo": "Tassi: Fed, BCE e Bank of England",
+      "giudizio": -1,
+      "perche": "Goolsbee (Fed) teme che l'inflazione stia peggiorando e Waller spinge per altri rialzi; la BCE si prepara a un altro rialzo e guarda al 2027 (ANSA); la Bank of England è attesa a rialzare ancora (Investing.com).",
+      "fonti": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "titolo": "Iran e petrolio",
+      "giudizio": -1,
+      "perche": "Il petrolio scende sotto 80 dollari ma Trump parla di possibile offensiva; il rischio di nuove tensioni nel Golfo resta alto.",
+      "fonti": [
+        7
+      ]
+    },
+    {
+      "titolo": "Incontro Trump-Xi e terre rare",
+      "giudizio": 0,
+      "perche": "Il NYT segnala che le carenze di terre rare aumentano la posta in gioco dell'incontro; un accordo ridurrebbe le tensioni commerciali, un fallimento le aumenterebbe.",
+      "fonti": [
+        8,
+        2
+      ]
+    },
+    {
+      "titolo": "Più controlli sui fondi speculativi",
+      "giudizio": 0,
+      "perche": "Gli enti di regolazione globali aumentano il controllo sui fondi che operano sui titoli di Stato (Bloomberg): è un tema di stabilità più che di breve termine.",
+      "fonti": [
+        10
+      ]
+    }
+  ],
+  "attenzione": [
+    {
+      "titolo": "BCE del 17 dicembre",
+      "perche": "Un rialzo e un tono fermo sull'inflazione manterrebbero alti i rendimenti e peserebbero su azioni e obbligazioni lunghe."
+    },
+    {
+      "titolo": "Altri rialzi della Fed",
+      "perche": "Goolsbee e Waller discutono di inflazione in peggioramento: tassi alti più a lungo sono il rischio principale per i mercati."
+    },
+    {
+      "titolo": "Deterioramento del credito",
+      "perche": "Gundlach (DoubleLine) vede segnali classici di peggioramento: un problema del credito si trasmetterebbe a tutti i mercati."
+    },
+    {
+      "titolo": "Tensioni Iran",
+      "perche": "Dichiarazioni su un'offensiva possono far risalire petrolio e volatilità in poche ore."
+    },
+    {
+      "titolo": "Crypto in paura estrema",
+      "perche": "Liquidazioni e vendite forzate possono amplificare i cali anche dopo un rimbalzo."
+    }
+  ],
+  "idee": [
+    {
+      "classe": "Azioni",
+      "isin": "IE00B4L5Y983",
+      "perche": "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate."
+    },
+    {
+      "classe": "Azioni",
+      "isin": "IE00BK5BQT80",
+      "perche": "ETF sull'intero mondo, adatto a un piano regolare senza puntare su un solo tema."
+    },
+    {
+      "classe": "Obbligazioni",
+      "isin": "LU1437018598",
+      "perche": "Titoli di Stato dell'area euro: da comprare a rate con cautela."
+    },
+    {
+      "classe": "Obbligazioni",
+      "isin": "LU1437024729",
+      "perche": "Obbligazioni globali miste, più diversificate di un singolo Paese."
+    },
+    {
+      "classe": "Liquidità",
+      "isin": "FR0010510800",
+      "perche": "ETF monetario: segue i tassi a breve, utile come cuscinetto."
+    },
+    {
+      "classe": "Materie prime",
+      "isin": "IE00B4ND3602",
+      "perche": "Oro fisico: piccola quota come protezione, non come previsione."
+    }
+  ],
+  "indicatori": [
+    {
+      "nome": "Treasury USA 10 anni",
+      "valore": "4,88%",
+      "nota": "Dato dell'11/12 (prima 4,93%)"
+    },
+    {
+      "nome": "Treasury USA 2 anni",
+      "valore": "4,74%",
+      "nota": "Dato dell'11/12 (prima 4,78%)"
+    },
+    {
+      "nome": "Paura/avidità crypto",
+      "valore": "6",
+      "nota": "Paura estrema (ieri 7)"
+    },
+    {
+      "nome": "Capitalizzazione crypto",
+      "valore": "1.736 mld $",
+      "nota": "-5,5% in 24 ore"
+    },
+    {
+      "nome": "Tecnologia USA (XLK)",
+      "valore": "+1,21%",
+      "nota": "Ultima seduta"
+    },
+    {
+      "nome": "Energia USA (XLE)",
+      "valore": "-4,81%",
+      "nota": "Peggior settore dell'ultima seduta"
+    }
+  ],
+  "fonti": [
+    {
+      "testata": "Financial Times",
+      "titolo": "Stocks rise as traders hold out hope for Santa rally",
+      "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "CNBC",
+      "titolo": "Fed Goolsbee worries that inflation is getting worse; Waller presses case for more hikes",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "data": "2026-12-11"
+    },
+    {
+      "testata": "Seeking Alpha",
+      "titolo": "Asian stocks rebound on tech recovery and lower oil ahead of Trump-Xi meeting",
+      "url": "https://seekingalpha.com/news/4681962-asian-stocks-rebound-on-tech-recovery-and-lower-oil-ahead-of-trumpxi-meeting",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "CNBC",
+      "titolo": "Nvidia should do the chip sector a favor and cut its guidance, analyst says",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "ANSA",
+      "titolo": "La Bce prepara un altro rialzo dei tassi e guarda al rebus del 2027",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/13/la-bce-prepara-un-altro-rialzo-dei-tassi-e-guarda-al-rebus-del-2027_62401fdb-8351-43e5-af3c-8da33edf67f9.html",
+      "data": "2026-12-13"
+    },
+    {
+      "testata": "Investing.com",
+      "titolo": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+      "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "CoinDesk",
+      "titolo": "Bitcoin forced selling is over, says analyst who called the crash from $126,000",
+      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "CNBC",
+      "titolo": "Trump says U.S. could go on the offensive against Iran",
+      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "New York Times",
+      "titolo": "Rare Earth Shortages Raise the Stakes for Trump Meeting With Xi",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "CNBC",
+      "titolo": "DoubleLine Gundlach warns of classic signs of credit deterioration",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "data": "2026-12-09"
+    },
+    {
+      "testata": "Bloomberg",
+      "titolo": "Hedge Funds Basis Trades Risk More Scrutiny Under FSB Proposals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "CNBC",
+      "titolo": "Janus Henderson delivers bull market warning as growth scare concerns climb",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "data": "2026-12-12"
+    },
+    {
+      "testata": "Handelsblatt",
+      "titolo": "Börse am 14. Dezember: Fünf Punkte, die für Anleger heute wichtig sind",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-fuenf-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+      "data": "2026-12-14"
+    },
+    {
+      "testata": "QuiFinanza",
+      "titolo": "Lo spread risale a 104 ma i rendimenti calano ancora: oggi l ultima asta dell anno",
+      "url": "https://quifinanza.it/economia/finanza/spread-btp-bund-11-dicembre-2026/1027609/",
+      "data": "2026-12-11"
+    }
+  ],
+  "limiti": "Ho letto solo titoli e link dai feed e dalle ricerche (FT, Bloomberg, NYT, Investing.com, CoinDesk sono spesso a pagamento): non ho potuto leggere gli articoli completi. La ricerca web non ha restituito dati di oggi su Borse europee e Milano, quindi mancano le aperture odierne; lo spread è dell'11/12. Mancano VIX e livello preciso dell'oro. I dati dei settori USA sono dell'ultima seduta disponibile nel feed."
+}
