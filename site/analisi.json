@@ -1,1 +1,291 @@
-{"app":"finanze-analisi","versione":1,"generato":"2026-12-15T03:41:55","data":"2026-12-15","titolo":"Cautela sui mercati: il calo dell'energia e le tensioni sui tassi pesano sui listini","sintesi":"I mercati finanziari mostrano un clima d'incertezza, appesantiti dalla debolezza del settore tecnologico a Wall Street e a Tokyo. La Cina segnala dati macroeconomici fiacchi a novembre, sia per la produzione industriale che per le vendite al dettaglio. Nel frattempo, i prezzi del petrolio scendono ai minimi da quattro mesi per l'abbondanza di offerta, e il gas europeo cede il 6% scendendo sotto i 70 euro. I toni rigidi di alcuni membri della Fed sui tassi d'interesse mantengono alti i rendimenti obbligazionari reali. Nel comparto delle criptovalute si registra una fase di estrema cautela con il sentiment precipitato a livello di paura estrema.","umore":{"valore":-1,"etichetta":"Cauto"},"classi":[{"classe":"Azioni","giudizio":-1,"etichetta":"Cautela","perche":"Wall Street ha chiuso in calo trascinata dai ribassi dei settori tecnologici come XLK a -1,85% e comunicazioni XLC a -1,92%. Tokyo apre a -0,61% e i dati su produzione e vendite in Cina deludono a novembre. Le posizioni nette sui futures S&P 500 registrano un saldo negativo pari a -3,2%.","mossa":"Mantenere i piani di accumulo (PAC) su indici globali ben diversificati senza farsi condizionare dalla volatilità di breve termine.","fonti":[1,2,3,4]},{"classe":"Obbligazioni","giudizio":0,"etichetta":"Neutrale","perche":"I rendimenti dei titoli USA a 10 anni si attestano al 4,86% con la Fed che mantiene toni restrittivi. Lo spread BTP/Bund in Italia rimane calmo a 102 punti base con rendimenti al 4,11%. Nel Regno Unito il rendimento decennale scende sotto il 5% guidato dal calo del prezzo del petrolio.","mossa":"Mantenere la quota obbligazionaria di qualità a scadenze medie per stabilizzare il portafoglio.","fonti":[5,6,7]},{"classe":"Liquidita","giudizio":1,"etichetta":"Favorevole","perche":"I rendimenti dei tassi a breve termine restano interessanti, con il 2 anni USA al 4,72%. L'aumento dei rendimenti reali rende la liquidità remunerata una valida riserva tattica contro le oscillazioni dei mercati azionari.","mossa":"Utilizzare strumenti monetari per proteggere il capitale destinato a spese di breve termine.","fonti":[8,7]},{"classe":"Crypto","giudizio":-2,"etichetta":"Molto cauto","perche":"L'indice Paura e Avidità scende a 5 nella fascia di Extreme Fear, in calo rispetto al 6 di ieri. La capitalizzazione di mercato arretra del 4,08% in 24 ore e il netto dei futures su Bitcoin rimane negativo (-1,2%).","mossa":"Evitare acquisti d'impulso e restare molto prudenti in attesa di segnali di stabilizzazione.","fonti":null},{"classe":"Materie prime","giudizio":-1,"etichetta":"Cautela","perche":"Il petrolio scivola verso i minimi da 4 mesi a causa dell'eccesso di offerta globale e il gas europeo cede il 6% scendendo sotto i 70 euro/MWh. Oro e argento risentono della pressione dei rendimenti reali elevati, pur mantenendo posizioni speculative nette ancora positive.","mossa":"Mantenere un'esposizione contenuta alle materie prime evitando concentrazioni sui comparti energetici.","fonti":[9,10,8,11]}],"temi":[{"titolo":"Rallentamento dei dati economici in Cina","giudizio":-1,"perche":"La produzione industriale e le vendite al dettaglio cinesi deludono le attese a novembre, segnalando la continuità della debolezza economica nel Paese.","fonti":[2,4]},{"titolo":"Flessione dei prezzi di gas e petrolio","giudizio":-1,"perche":"L'eccesso di offerta spinge il petrolio vicino ai minimi di 4 mesi, mentre il gas europeo torna sotto i 70 euro al Megawattora dopo mesi.","fonti":[12,9,10,11]},{"titolo":"Toni rigidi della Fed sui tassi","giudizio":-1,"perche":"Alcuni esponenti della Federal Reserve sottolineano la necessità di ulteriori rialzi dei tassi per controllare l'inflazione, frenando gli azionari.","fonti":[3,7]}],"attenzione":[{"titolo":"Stellantis e settore automotive","perche":"Il titolo Stellantis scivola del 6% a Piazza Affari in seguito all'annuncio di stop produttivi in 9 stabilimenti nordamericani nel 2027."},{"titolo":"Debolezza del comparto tecnologico","perche":"Gli etf settoriali tech USA segnano cali vistosi (-1,85%) con listini asiatici ed europei condizionati dalle incertezze sulle valutazioni aziendali."},{"titolo":"Sentiment ai minimi sulle Crypto","perche":"L'indice di Fear & Greed tocca quota 5, evidenziando una fase di marcata sfiducia su tutti gli asset digitali."}],"idee":[{"classe":"Azioni","isin":"IE00B4L5Y983","perche":"Un ETF su azionario globale ampio permette di proseguire i Piani di Accumulo mantenendo l'esposizione diversificata su più paesi e settori."},{"classe":"Monetario","isin":"LU0290358497","perche":"Strumento utile per la gestione della liquidità remunerata a breve termine in una fase di tassi d'interesse elevati."},{"classe":"Obbligazioni","isin":"LU0378818131","perche":"Soluzione obbligazionaria governativa globale con copertura dal rischio cambio per bilanciare la volatilità dell'azionario."}],"indicatori":[{"nome":"Tasso USA 10 anni","valore":"4.86%","nota":"Rendimento in leggero calo rispetto al 4.88% precedente"},{"nome":"Spread BTP / Bund","valore":"102 bps","nota":"Rendimento del BTP decennale al 4.11%"},{"nome":"Paura & Avidità Crypto","valore":"5 / 100","nota":"Classe Extreme Fear (Paura Estrema)"},{"nome":"Gas Naturale Europa","valore":"< 70 €/MWh","nota":"Calo del 6% nella seduta"},{"nome":"Settore Tech USA (XLK)","valore":"-1.85%","nota":"Variazione giornaliera del settore tecnologico S&P 500"}],"fonti":[{"testata":"ANSA","titolo":"Borsa: Tokyo, apertura in ribasso (-0,61%)","url":"https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html","data":"2026-12-15"},{"testata":"Investing.com Italia","titolo":"Produzione industriale cinese delude a novembre, vendite al dettaglio fiacche","url":"https://it.investing.com/news/economic-indicators/produzione-industriale-cinese-delude-a-novembre-vendite-al-dettaglio-fiacche-3688663","data":"2026-12-15"},{"testata":"Financial Times","titolo":"US stocks sink as ‘Santa rally’ fades","url":"https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1","data":"2026-12-14"},{"testata":"CNBC","titolo":"China's economy shows continued weakness in November as key economic indicators disappoint","url":"https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html","data":"2026-12-15"},{"testata":"ANSA","titolo":"Lo spread tra Btp e Bund chiude calmo a 102 punti base","url":"https://www.ansa.it/sito/notizie/economia/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_ab047460-0ce5-4988-9c8d-3d4b313ecc85.html","data":"2026-12-14"},{"testata":"Financial Times","titolo":"UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally","url":"https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1","data":"2026-12-14"},{"testata":"CNBC","titolo":"St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation","url":"https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html","data":"2026-12-14"},{"testata":"la Repubblica","titolo":"La debolezza di oro e argento causata dai rendimenti reali più elevati","url":"https://www.repubblica.it/economia/rapporti/obiettivo-capitale/mercati/2026/12/14/news/la_debolezza_di_oro_e_argento_causata_dai_rendimenti_reali_piu_elevati-425795190/?rss","data":"2026-12-14"},{"testata":"ANSA","titolo":"Il gas scivola (-6%) sotto i 70 euro al Megawattora","url":"https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html","data":"2026-12-14"},{"testata":"la Repubblica","titolo":"Petrolio, giù il prezzo. Cala anche la benzina: “Tendenza al ribasso”","url":"https://www.repubblica.it/economia/2026/12/15/news/carburanti_calo_prezzo_benzina_diesel_petrolio-425795121/?rss","data":"2026-12-15"},{"testata":"Investing.com Italia","titolo":"Il petrolio resta vicino ai minimi di 4 mesi, l’eccesso di offerta pesa sui prezzi","url":"https://it.investing.com/news/commodities-news/il-petrolio-resta-vicino-ai-minimi-di-4-mesi-leccesso-di-offerta-pesa-sui-prezzi-3688660","data":"2026-12-15"},{"testata":"ANSA","titolo":"Borsa: l'Europa piatta con Wall street, scivolano Stellantis e Ferrari","url":"https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html","data":"2026-12-14"}],"limiti":"Non è stato possibile analizzare gli articoli completi protetti da abbonamento o i dettagli sull'inflazione USA in corso di pubblicazione. Scritta dall'AI Gemini leggendo i titoli e i riassunti dei giornali, non gli articoli interi.","autore":"Gemini (cloud)"}
+{
+    "app":  "finanze-analisi",
+    "versione":  1,
+    "generato":  "2026-12-15T08:17:41+01:00",
+    "data":  "2026-12-15",
+    "titolo":  "Il rimbalzo si spegne: tecnologia ancora in calo, Asia ai minimi di 3 settimane, rame ai minimi da un anno e la Fed parla di altri rialzi",
+    "sintesi":  "Il recupero di venerdì non ha retto: lunedì la tecnologia USA ha perso quasi il 2% e Wall Street ha chiuso in ribasso, mentre l\u0027Europa è rimasta piatta. Oracle ha battuto le attese ma l\u0027Asia resta vicina ai minimi di tre settimane per i dubbi sulla spesa in intelligenza artificiale, e la Cina delude ancora sui dati di novembre. Pesa anche la Fed (un altro dirigente vede \u0027ancora alcuni rialzi\u0027) in attesa della BCE di giovedì 17. Con calma: niente mosse d\u0027impulso, acquisti molto graduali e un cuscinetto di liquidità.",
+    "umore":  {
+                  "valore":  -1,
+                  "etichetta":  "Cauto, rimbalzo fallito"
+              },
+    "classi":  [
+                   {
+                       "classe":  "Azioni",
+                       "giudizio":  -1,
+                       "etichetta":  "Pressione sulla tecnologia",
+                       "perche":  "Lunedì tecnologia (-1,85%) e comunicazioni (-1,92%) sono stati i settori peggiori negli USA, seguiti da materiali (-1,52%) e finanza (-1,2%); Wall Street ha chiuso in ribasso e l\u0027Europa è rimasta piatta. Oracle ha battuto le stime ma l\u0027Asia resta vicino ai minimi di tre settimane per i dubbi sull\u0027AI, e MarketWatch scrive che la correzione potrebbe non aver ancora toccato il fondo. Giudizio invariato a -1: il rimbalzo di venerdì è svanito, ma non c\u0027è panico. Caso contrario: Handelsblatt nota che i titoli dei semiconduttori sono molto a buon mercato dopo il calo, e i conti di Oracle possono rassicurare.",
+                       "mossa":  "Niente acquisti d\u0027impulso né vendite di panico: se investi, a rate piccole su ETF globali diversificati.",
+                       "fonti":  [
+                                     0,
+                                     5,
+                                     6,
+                                     9,
+                                     11
+                                 ]
+                   },
+                   {
+                       "classe":  "Obbligazioni",
+                       "giudizio":  0,
+                       "etichetta":  "Tassi ancora alti",
+                       "perche":  "I rendimenti USA di lunedì: 2 anni 4,72%, 10 anni 4,86%, 30 anni 5,24%, appena sotto venerdì. Lo spread Btp-Bund è calmo a 102 punti base (ANSA). Fed e BCE restano orientate ai rialzi (Musalem vede \u0027ancora alcuni\u0027 rialzi) e CoinDesk segnala che il mercato dei titoli di Stato manda un messaggio che gli asset rischiosi potrebbero non gradire. Giudizio invariato a 0. Caso contrario: se l\u0027inflazione frena e la crescita rallenta, i rendimenti attuali diventano interessanti e i prezzi possono salire.",
+                       "mossa":  "Preferisci scadenze brevi e medie, aggiungendo con calma.",
+                       "fonti":  [
+                                     1,
+                                     4,
+                                     7
+                                 ]
+                   },
+                   {
+                       "classe":  "Crypto",
+                       "giudizio":  -2,
+                       "etichetta":  "Paura estrema",
+                       "perche":  "La capitalizzazione totale è circa 1.696 miliardi di dollari (-4,35% in 24 ore) e l\u0027indice paura/avidità è a 5 su 100, Paura estrema (ieri 6). Le stablecoin restano attorno a 281 miliardi (-1,9% in 30 giorni), segno di capitali che non entrano. CoinDesk ricorda che dopo un minimo il recupero storicamente può richiedere mesi. Giudizio invariato a -2. Caso contrario: con la paura così estrema si formano spesso minimi e i rimbalzi possono essere rapidi.",
+                       "mossa":  "Non rincorrere i cali; se proprio, quote piccole e a rate, accettando di poter perdere tutto.",
+                       "fonti":  [
+                                     7
+                                 ]
+                   },
+                   {
+                       "classe":  "Materie prime",
+                       "giudizio":  -1,
+                       "etichetta":  "Rame e petrolio deboli",
+                       "perche":  "Il rame è sceso ai minimi da un anno per i dubbi sulla spesa in AI e i rialzi della Fed (Bloomberg); il petrolio scivola per timori di eccesso di offerta nonostante il taglio dell\u0027Arabia Saudita (Investing.com) e il gas europeo è sceso sotto 70 euro al megawattora. L\u0027oro resta molto posizionato al rialzo tra i grandi operatori (netto +45% dell\u0027interesse aperto all\u00278/12), il che lo rende più esposto a vendite improvvise. Giudizio invariato a -1. Caso contrario: tensioni geopolitiche possono far risalire in fretta petrolio e oro.",
+                       "mossa":  "Oro solo come piccola quota di protezione, senza aspettarsi rialzi rapidi.",
+                       "fonti":  [
+                                     2,
+                                     3,
+                                     12
+                                 ]
+                   },
+                   {
+                       "classe":  "Liquidità",
+                       "giudizio":  1,
+                       "etichetta":  "Cuscinetto prezioso",
+                       "perche":  "Con i tassi alti e in possibile salita, la liquidità rende e permette di non vendere in perdita nei momenti di calo. Giovedì 17 dicembre la BCE decide sui tassi. Giudizio invariato a +1. Caso contrario: troppa liquidità perde potere d\u0027acquisto se l\u0027inflazione resta alta.",
+                       "mossa":  "Tieni un cuscinetto di 3-6 mesi di spese; il resto investilo con regolarità.",
+                       "fonti":  [
+                                     1
+                                 ]
+                   }
+               ],
+    "temi":  [
+                 {
+                     "titolo":  "Oracle batte le attese, ma l\u0027AI resta sotto esame",
+                     "giudizio":  0,
+                     "perche":  "Oracle ha superato attese e previsioni con i ricavi cloud in crescita dell\u002780%, ma prevede flusso di cassa negativo nella seconda metà dell\u0027anno fiscale; l\u0027Asia resta vicino ai minimi di tre settimane e un dirigente JPMorgan avverte che la spesa in infrastrutture AI potrebbe toccare un tetto.",
+                     "fonti":  [
+                                   0,
+                                   6,
+                                   13
+                               ]
+                 },
+                 {
+                     "titolo":  "Fed: ancora rialzi in vista",
+                     "giudizio":  -1,
+                     "perche":  "Il presidente della Fed di St. Louis Musalem vede \u0027ancora alcuni\u0027 rialzi per frenare l\u0027inflazione; il rame ai minimi di un anno riflette anche questo timore.",
+                     "fonti":  [
+                                   1,
+                                   2
+                               ]
+                 },
+                 {
+                     "titolo":  "Cina deludente",
+                     "giudizio":  -1,
+                     "perche":  "I dati di novembre sono sotto le attese: produzione industriale meno forte del previsto e vendite al dettaglio deboli (CNBC, Investing.com); questo pesa su materie prime e sulla fiducia globale.",
+                     "fonti":  [
+                                   8
+                               ]
+                 },
+                 {
+                     "titolo":  "Europa piatta, gas in calo",
+                     "giudizio":  0,
+                     "perche":  "Le Borse europee chiudono incerte (Londra -0,2%) con Stellantis e Ferrari in calo; il gas scende sotto 70 euro, utile per famiglie e imprese.",
+                     "fonti":  [
+                                   10,
+                                   12
+                               ]
+                 },
+                 {
+                     "titolo":  "Spread Btp-Bund calmo",
+                     "giudizio":  1,
+                     "perche":  "Lo spread chiude a 102 punti base, tranquillo; S\u0026P ha alzato il rating di UniCredit ad \u0027A\u0027.",
+                     "fonti":  [
+                                   4
+                               ]
+                 }
+             ],
+    "attenzione":  [
+                       {
+                           "titolo":  "BCE del 17 dicembre",
+                           "perche":  "Un rialzo e un tono fermo sull\u0027inflazione manterrebbero alti i rendimenti e peserebbero su azioni e obbligazioni lunghe."
+                       },
+                       {
+                           "titolo":  "Altri rialzi della Fed",
+                           "perche":  "Musalem e altri dirigenti parlano di nuovi rialzi: tassi alti più a lungo sono il rischio principale."
+                       },
+                       {
+                           "titolo":  "Dubbi sull\u0027intelligenza artificiale",
+                           "perche":  "Se la spesa in AI rallenta, tecnologia e materie prime legate (come il rame) possono soffrire ancora."
+                       },
+                       {
+                           "titolo":  "Cina in rallentamento",
+                           "perche":  "Dati deboli e rischi commerciali possono frenare la crescita globale."
+                       },
+                       {
+                           "titolo":  "Crypto in paura estrema",
+                           "perche":  "Vendite forzate possono amplificare i cali anche dopo un rimbalzo."
+                       }
+                   ],
+    "idee":  [
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00B4L5Y983",
+                     "perche":  "ETF sul mondo sviluppato a costo basso: base diversificata da accumulare a rate."
+                 },
+                 {
+                     "classe":  "Azioni",
+                     "isin":  "IE00BK5BQT80",
+                     "perche":  "ETF sull\u0027intero mondo, adatto a un piano regolare senza puntare su un solo tema."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437018598",
+                     "perche":  "Titoli di Stato dell\u0027area euro: da comprare a rate con cautela."
+                 },
+                 {
+                     "classe":  "Obbligazioni",
+                     "isin":  "LU1437024729",
+                     "perche":  "Obbligazioni globali miste, più diversificate di un singolo Paese."
+                 },
+                 {
+                     "classe":  "Liquidità",
+                     "isin":  "FR0010510800",
+                     "perche":  "ETF monetario: segue i tassi a breve, utile come cuscinetto."
+                 },
+                 {
+                     "classe":  "Materie prime",
+                     "isin":  "IE00B4ND3602",
+                     "perche":  "Oro fisico: piccola quota come protezione, non come previsione."
+                 }
+             ],
+    "indicatori":  [
+                       {
+                           "nome":  "Treasury USA 10 anni",
+                           "valore":  "4,86%",
+                           "nota":  "Dato del 14/12 (prima 4,88%)"
+                       },
+                       {
+                           "nome":  "Treasury USA 2 anni",
+                           "valore":  "4,72%",
+                           "nota":  "Dato del 14/12 (prima 4,74%)"
+                       },
+                       {
+                           "nome":  "Spread Btp-Bund",
+                           "valore":  "102 punti",
+                           "nota":  "Chiusura del 14/12, calmo (ANSA)"
+                       },
+                       {
+                           "nome":  "Paura/avidità crypto",
+                           "valore":  "5",
+                           "nota":  "Paura estrema (ieri 6)"
+                       },
+                       {
+                           "nome":  "Tecnologia USA (XLK)",
+                           "valore":  "-1,85%",
+                           "nota":  "Ultima seduta"
+                       },
+                       {
+                           "nome":  "Energia USA (XLE)",
+                           "valore":  "-0,92%",
+                           "nota":  "Ultima seduta"
+                       }
+                   ],
+    "fonti":  [
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+                      "url":  "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+                      "data":  "2026-12-15"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "St. Louis Fed President Musalem sees \u0027a few more\u0027 rate hikes to control inflation",
+                      "url":  "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "Bloomberg",
+                      "titolo":  "Copper Falls to One-Year Low on AI Spending Doubts, Fed Hikes",
+                      "url":  "https://www.bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes",
+                      "data":  "2026-12-15"
+                  },
+                  {
+                      "testata":  "Investing.com",
+                      "titolo":  "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+                      "url":  "https://www.investing.com/news/commodities-news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-5086101",
+                      "data":  "2026-12-15"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Lo spread tra Btp e Bund chiude calmo a 102 punti base",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_ab047460-0ce5-4988-9c8d-3d4b313ecc85.html",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "Il Sole 24 Ore",
+                      "titolo":  "Borse nervose prima dell\u0027Oracle, nuovo test per la tenuta dell\u0027AI. WS negativa",
+                      "url":  "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-lunedi-14-dicembre-2026-AJRsXMlC",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "MarketWatch",
+                      "titolo":  "Why Oracle\u0027s earnings beat could bring good news for the AI trade",
+                      "url":  "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288",
+                      "data":  "2026-12-15"
+                  },
+                  {
+                      "testata":  "CoinDesk",
+                      "titolo":  "The bond market is trying to tell us something. Risk assets may not like it",
+                      "url":  "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "China\u0027s economy shows continued weakness in November as key economic indicators disappoint",
+                      "url":  "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+                      "data":  "2026-12-15"
+                  },
+                  {
+                      "testata":  "Handelsblatt",
+                      "titolo":  "Wall Street schließt mit Verlusten – Bristol Myers Squibb enttäuscht Anleger",
+                      "url":  "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-mit-verlusten/100277649.html",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Borsa: l\u0027Europa piatta con Wall street, scivolano Stellantis e Ferrari",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "MarketWatch",
+                      "titolo":  "Why this stock-market correction still hasn\u0027t hit bottom",
+                      "url":  "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "ANSA",
+                      "titolo":  "Il gas scivola (-6%) sotto i 70 euro al Megawattora",
+                      "url":  "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html",
+                      "data":  "2026-12-14"
+                  },
+                  {
+                      "testata":  "CNBC",
+                      "titolo":  "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M\u0026A chief says",
+                      "url":  "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+                      "data":  "2026-12-14"
+                  }
+              ],
+    "limiti":  "Ho usato i feed di mercati.json (titoli e link, nessun articolo completo: FT, Bloomberg, Il Sole 24 Ore sono spesso a pagamento) e non ho fatto ricerche web aggiuntive. Mancano VIX, livello preciso dell\u0027oro e variazioni numeriche degli indici europei e di Milano; i dati dei settori USA sono dell\u0027ultima seduta (14/12)."
+}
