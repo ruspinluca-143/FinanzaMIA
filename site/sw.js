@@ -3,6 +3,15 @@ const VELOCI = ['prezzi.json', 'mercati.json', 'analisi.json'];          // picc
 const LENTI = ['storico-prezzi.csv', 'aziende.json', 'catalogo.json', 'grandi-soldi.json', 'classifiche.json', 'storico-mercato.json', 'arena.json'];          // grandi: si aprono subito dalla copia e si aggiornano in sottofondo
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CORE).then(() => Promise.all(VELOCI.concat(LENTI).map(f => c.add(f).catch(() => {}))))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('push', e => {          // notifica vera dal server (DOGsitterini): titolo, testo e link; nessun importo viaggia mai qui
+  let d = {}; try { d = e.data ? e.data.json() : {}; } catch (_) { d = {}; }
+  e.waitUntil(self.registration.showNotification(String(d.title || 'Finanze').slice(0, 100), { body: String(d.body || '').slice(0, 400), icon: 'icon-192.png', badge: 'icon-192.png', data: { url: String(d.url || '') } }));
+});
+self.addEventListener('notificationclick', e => {          // al tocco apre l'app sulla scheda giusta, ma SOLO indirizzi di questo sito
+  e.notification.close();
+  let dest = self.registration.scope; try { const u = new URL((e.notification.data && e.notification.data.url) || '', self.registration.scope); if (u.origin === location.origin && u.href.indexOf(self.registration.scope) === 0) dest = u.href; } catch (_) { /* resta la pagina iniziale */ }
+  e.waitUntil(clients.matchAll({ type: 'window', includeUncontrolled: true }).then(ws => { const w = ws.find(c => c.url.indexOf(self.registration.scope) === 0); return w ? w.focus().then(c => (c && c.navigate ? c.navigate(dest) : null)) : clients.openWindow(dest); }));
+});
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin || u.searchParams.has('nc') || u.pathname.indexOf('/anteprima/') >= 0) return;          // l'anteprima passa sempre dalla rete e non finisce mai nella copia        // solo file di questo sito; con ?nc= (controllo versione) sempre dalla rete
