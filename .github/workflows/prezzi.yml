@@ -65,7 +65,8 @@ jobs:
         timeout-minutes: 10
         shell: bash
         run: |
-          if [ -f ./site/storico-mercato.json ] && [ -n "$(find ./site/storico-mercato.json -mmin -720)" ]; then echo 'Storico recente: riuso quello di prima'; else node ./storico.js ./site; fi
+          # si guarda la data scritta DENTRO il file ("generato"), non quella del file su disco: dopo il checkout il file risulta sempre di adesso e lo storico restava fermo (era fermo al 07/11)
+          if [ -f ./site/storico-mercato.json ] && node -e "const j=JSON.parse(require('fs').readFileSync('./site/storico-mercato.json','utf8'));process.exit(Date.now()-Date.parse(j.generato)<43200000?0:1)"; then echo 'Storico recente: riuso quello di prima'; else node ./storico.js ./site; fi
       - name: Catalogo dei prezzi di tutti gli ETF, ETC, BTP, obbligazioni e crypto principali
         id: catalogo
         continue-on-error: true
